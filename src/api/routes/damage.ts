@@ -1,0 +1,127 @@
+import { Router, Request, Response, NextFunction } from 'express';
+import { parseBattleQuery } from '../../claude/parser';
+import { calculateDamage } from '../../calculator/engine';
+import {
+  DamageQueryRequest,
+  RawDamageRequest,
+  DamageResponseData,
+  ApiSuccessResponse,
+} from '../../types/api';
+
+export const damageRouter = Router();
+
+/**
+ * POST /api/damage
+ * 自然语言 → Claude 解析 → 伤害计算
+ */
+damageRouter.post('/', async (
+  req: Request<object, object, DamageQueryRequest>,
+  res: Response,
+  next: NextFunction
+): Promise<void> => {
+  try {
+    const { query } = req.body;
+
+    if (!query || typeof query !== 'string' || query.trim().length === 0) {
+      res.status(400).json({
+        success: false,
+        error: '请提供有效的查询字符串（query 字段不能为空）',
+      });
+      return;
+    }
+
+    console.log(`[damage] 收到查询: "${query}"`);
+
+    // 1. Claude 解析自然语言
+    const parseStart = Date.now();
+    const parseResult = await parseBattleQuery(query.trim());
+    const parseTimeMs = Date.now() - parseStart;
+
+    console.log(`[damage] Claude 解析完成 (${parseTimeMs}ms, cacheHit: ${parseResult.cacheHit})`);
+    console.log(`[damage] 解析结果:`, JSON.stringify(parseResult.params, null, 2));
+
+    // 2. 计算伤害
+    const calcStart = Date.now();
+    const calcResult = await calculateDamage(parseResult.params);
+    const calcTimeMs = Date.now() - calcStart;
+
+    console.log(`[damage] 计算完成 (${calcTimeMs}ms):`, calcResult.description);
+
+    const data: DamageResponseData = {
+      damage: calcResult.damage,
+      description: calcResult.description,
+      isImmune: calcResult.isImmune,
+      parsed: parseResult.params,
+      meta: {
+        parseTimeMs,
+        calcTimeMs,
+        generation: parseResult.params.generation ?? 9,
+        cacheHit: parseResult.cacheHit,
+      },
+    };
+
+    const response: ApiSuccessResponse<DamageResponseData> = {
+      success: true,
+      data,
+    };
+
+    res.json(response);
+  } catch (err) {
+    next(err);
+  }
+});
+
+/**
+ * POST /api/damage/raw
+ * 结构化参数 → 直接计算（跳过 Claude）
+ */
+damageRouter.post('/raw', async (
+  req: Request<object, object, RawDamageRequest>,
+  res: Response,
+  next: NextFunction
+): Promise<void> => {
+  try {
+    const { params } = req.body;
+
+    if (!params || !params.attacker || !params.defender || !params.move) {
+      res.status(400).json({
+        success: false,
+        error: '请提供完整的结构化参数（params.attacker, params.defender, params.move）',
+      });
+      return;
+    }
+
+    console.log(`[damage/raw] 直接计算:`, JSON.stringify(params, null, 2));
+
+    // 补充默认值
+    if (!params.generation) params.generation = 9;
+    if (!params.attacker.level) params.attacker.level = 50;
+    if (!params.defender.level) params.defender.level = 50;
+
+    const calcStart = Date.now();
+    const calcResult = await calculateDamage(params);
+    const calcTimeMs = Date.now() - calcStart;
+
+    console.log(`[damage/raw] 计算完成 (${calcTimeMs}ms):`, calcResult.description);
+
+    const data: DamageResponseData = {
+      damage: calcResult.damage,
+      description: calcResult.description,
+      isImmune: calcResult.isImmune,
+      meta: {
+        parseTimeMs: 0,
+        calcTimeMs,
+        generation: params.generation,
+      },
+    };
+
+    const response: ApiSuccessResponse<DamageResponseData> = {
+      success: true,
+      data,
+    };
+
+    res.json(response);
+  } catch (err) {
+    next(err);
+  }
+});
