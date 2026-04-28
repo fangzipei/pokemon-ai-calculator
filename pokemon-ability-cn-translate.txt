@@ -1,0 +1,318 @@
+这是所有[[特性]]在简体中文、繁体中文、日文、英文、德文、法文、意大利文、西班牙文、韩文中的[[任天堂]]译名列表。
+<i id="zhconversion-allnochange"></i>
+
+{{多譯名列表/h}}
+{{多譯名列表|{{a|恶臭}}|{{a|惡臭}}|あくしゅう|Stench|Duftnote|Puanteur|Tanfo|Hedor|악취}}
+{{多譯名列表|{{a|降雨}}|{{a|降雨}}|あめふらし|Drizzle|Niesel|Crachin|Piovischio|Llovizna|잔비}}
+{{多譯名列表|{{a|加速}}|{{a|加速}}|かそく|Speed Boost|Temposchub|Turbo|Acceleratore|Impulso|가속}}
+{{多譯名列表|{{a|战斗盔甲}}|{{a|戰鬥盔甲}}|カブトアーマー|Battle Armor|Kampfpanzer|Armurbaston|Lottascudo|Armadura Batalla|전투무장}}
+{{多譯名列表|{{a|结实}}|{{a|結實}}|がんじょう|Sturdy|Robustheit|Fermeté|Vigore|Robustez|옹골참}}
+{{多譯名列表|{{a|湿气}}|{{a|濕氣}}|しめりけ|Damp|Feuchtigkeit|Moiteur|Umidità|Humedad|습기}}
+{{多譯名列表|{{a|柔软}}|{{a|柔軟}}|じゅうなん|Limber|Flexibilität|Échauffement|Scioltezza|Flexibilidad|유연}}
+{{多譯名列表|{{a|沙隐}}|{{a|沙隱}}|すながくれ|Sand Veil|Sandschleier|Voile Sable|Sabbiavelo|Velo Arena|모래숨기}}
+{{多譯名列表|{{a|静电}}|{{a|靜電}}|せいでんき|Static|Statik|Statik|Statico|Elec. Estática|정전기}}
+{{多譯名列表|{{a|蓄电}}|{{a|蓄電}}|ちくでん|Volt Absorb|Voltabsorber|Absorb Volt|Assorbivolt|Absorbe Elec|축전}}
+{{多譯名列表|{{a|储水}}|{{a|儲水}}|ちょすい|Water Absorb|H2O-Absorber|Absorb Eau|Assorbacqua|Absorbe Agua|저수}}
+{{多譯名列表|{{a|迟钝}}|{{a|遲鈍}}|どんかん|Oblivious|Dösigkeit|Benêt|Indifferenza|Despiste|둔감}}
+{{多譯名列表|{{a|无关天气}}|{{a|無關天氣}}|ノーてんき|Cloud Nine|Wolke Sieben|Ciel Gris|Antimeteo|Aclimatación|날씨부정}}
+{{多譯名列表|{{a|复眼}}|{{a|複眼}}|ふくがん|Compound Eyes|Facettenauge|Œil Composé|Insettocchi|Ojo Compuesto|복안}}
+{{多譯名列表|{{a|不眠}}|{{a|不眠}}|ふみん|Insomnia|Insomnia|Insomnia|Insonnia|Insomnio|불면}}
+{{多譯名列表|{{a|变色}}|{{a|變色}}|へんしょく|Color Change|Farbwechsel|Déguisement|Cambiacolore|Cambio Color|변색}}
+{{多譯名列表|{{a|免疫}}|{{a|免疫}}|めんえき|Immunity|Immunität|Vaccin|Immunità|Inmunidad|면역}}
+{{多譯名列表|{{a|引火}}|{{a|引火}}|もらいび|Flash Fire|Feuerfänger|Torche|Fuocardore|Absorbe Fuego|타오르는불꽃}}
+{{多譯名列表|{{a|鳞粉}}|{{a|鱗粉}}|りんぷん|Shield Dust|Puderabwehr|Écran Poudre|Polvoscudo|Polvo Escudo|인분}}
+{{多譯名列表|{{a|我行我素}}|{{a|我行我素}}|マイペース|Own Tempo|Tempomacher|Tempo Perso|Mente Locale|Ritmo Propio|마이페이스}}
+{{多譯名列表|{{a|吸盘}}|{{a|吸盤}}|きゅうばん|Suction Cups|Saugnapf|Ventouse|Ventose|Ventosas|흡반}}
+{{多譯名列表|{{a|威吓}}|{{a|威嚇}}|いかく|Intimidate|Bedroher|Intimidation|Prepotenza|Intimidación|위협}}
+{{多譯名列表|{{a|踩影}}|{{a|踩影}}|かげふみ|Shadow Tag|Wegsperre|Marque Ombre|Pedinombra|Sombra Trampa|그림자밟기}}
+{{多譯名列表|{{a|粗糙皮肤}}|{{a|粗糙皮膚}}|さめはだ|Rough Skin|Rauhaut|Peau Dure|Cartavetro|Piel Tosca|까칠한피부}}
+{{多譯名列表|{{a|神奇守护}}|{{a|神奇守護}}|ふしぎなまもり|Wonder Guard|Wunderwache|Garde Mystik|Magidifesa|Superguarda|불가사의부적}}
+{{多譯名列表|{{a|飘浮}}|{{a|飄浮}}|ふゆう|Levitate|Schwebe|Lévitation|Levitazione|Levitación|부유}}
+{{多譯名列表|{{a|孢子}}|{{a|孢子}}|ほうし|Effect Spore|Sporenwirt|Pose Spore|Spargispora|Efecto Espora|포자}}
+{{多譯名列表|{{a|同步}}|{{a|同步}}|シンクロ|Synchronize|Synchro|Synchro|Sincronismo|Sincronía|싱크로}}
+{{多譯名列表|{{a|恒净之躯}}|{{a|恆淨之軀}}|クリアボディ|Clear Body|Neutraltorso|Corps Sain|Corpochiaro|Cuerpo Puro|클리어바디}}
+{{多譯名列表|{{a|自然回复}}|{{a|自然回復}}|しぜんかいふく|Natural Cure|Innere Kraft|Médic Nature|Alternacura|Cura Natural|자연회복}}
+{{多譯名列表|{{a|避雷针}}|{{a|避雷針}}|ひらいしん|Lightning Rod|Blitzfänger|Paratonnerre|Parafulmine|Pararrayos|피뢰침}}
+{{多譯名列表|{{a|天恩}}|{{a|天恩}}|てんのめぐみ|Serene Grace|Edelmut|Sérénité|Leggiadro|Dicha|하늘의은총}}
+{{多譯名列表|{{a|悠游自如}}|{{a|悠游自如}}|すいすい|Swift Swim|Wassertempo|Glissade|Nuotovelox|Nado Rápido|쓱쓱}}
+{{多譯名列表|{{a|叶绿素}}|{{a|葉綠素}}|ようりょくそ|Chlorophyll|Chlorophyll|Chlorophylle|Clorofilla|Clorofila|엽록소}}
+{{多譯名列表|{{a|发光}}|{{a|發光}}|はっこう|Illuminate|Erleuchtung|Lumiattirance|Risplendi|Iluminación|발광}}
+{{多譯名列表|{{a|复制}}|{{a|複製}}|トレース|Trace|Fährte|Calque|Traccia|Rastro|트레이스}}
+{{多譯名列表|{{a|大力士}}|{{a|大力士}}|ちからもち|Huge Power|Kraftkoloss|Coloforce|Macroforza|Potencia|천하장사}}
+{{多譯名列表|{{a|毒刺}}|{{a|毒刺}}|どくのトゲ|Poison Point|Giftdorn|Point Poison|Velenopunto|Punto Tóxico|독가시}}
+{{多譯名列表|{{a|精神力}}|{{a|精神力}}|せいしんりょく|Inner Focus|Konzentrator|Attention|Forza Interiore|Foco Interno|정신력}}
+{{多譯名列表|{{a|熔岩铠甲}}|{{a|熔岩鎧甲}}|マグマのよろい|Magma Armor|Magmapanzer|Armumagma|Magmascudo|Escudo Magma|마그마의무장}}
+{{多譯名列表|{{a|水幕}}|{{a|水幕}}|みずのベール|Water Veil|Aquahülle|Ignifu-Voile|Idrovelo|Velo Agua|수의베일}}
+{{多譯名列表|{{a|磁力}}|{{a|磁力}}|じりょく|Magnet Pull|Magnetfalle|Magnépiège|Magnetismo|Imán|자력}}
+{{多譯名列表|{{a|隔音}}|{{a|隔音}}|ぼうおん|Soundproof|Lärmschutz|Anti-Bruit|Antisuono|Insonorizar|방음}}
+{{多譯名列表|{{a|雨盘}}|{{a|雨盤}}|あめうけざら|Rain Dish|Regengenuss|Cuvette|Copripioggia|Cura Lluvia|젖은접시}}
+{{多譯名列表|{{a|扬沙}}|{{a|揚沙}}|すなおこし|Sand Stream|Sandsturm|Sable Volant|Sabbiafiume|Chorro Arena|모래날림}}
+{{多譯名列表|{{a|压迫感}}|{{a|壓迫感}}|プレッシャー|Pressure|Erzwinger|Pression|Pressione|Presión|프레셔}}
+{{多譯名列表|{{a|厚脂肪}}|{{a|厚脂肪}}|あついしぼう|Thick Fat|Speckschicht|Isograisse|Grassospesso|Sebo|두꺼운지방}}
+{{多譯名列表|{{a|早起}}|{{a|早起}}|はやおき|Early Bird|Frühwecker|Matinal|Sveglialampo|Madrugar|일찍기상}}
+{{多譯名列表|{{a|火焰之躯}}|{{a|火焰之軀}}|ほのおのからだ|Flame Body|Flammkörper|Corps Ardent|Corpodifuoco|Cuerpo Llama|불꽃몸}}
+{{多譯名列表|{{a|逃跑}}|{{a|逃跑}}|にげあし|Run Away|Angsthase|Fuite|Fugafacile|Fuga|도주}}
+{{多譯名列表|{{a|锐利目光}}|{{a|銳利目光}}|するどいめ|Keen Eye|Adlerauge|Regard Vif|Sguardofermo|Vista Lince|날카로운눈}}
+{{多譯名列表|{{a|怪力钳}}|{{a|怪力鉗}}|かいりきバサミ|Hyper Cutter|Scherenmacht|Hyper Cutter|Ipertaglio|Corte Fuerte|괴력집게}}
+{{多譯名列表|{{a|捡拾}}|{{a|撿拾}}|ものひろい|Pickup|Mitnahme|Ramassage|Raccolta|Recogida|픽업}}
+{{多譯名列表|{{a|懒惰}}|{{a|懶惰}}|なまけ|Truant|Schnarchnase|Absentéisme|Pigrone|Ausente|게으름}}
+{{多譯名列表|{{a|活力}}|{{a|活力}}|はりきり|Hustle|Übereifer|Agitation|Tuttafretta|Entusiasmo|의욕}}
+{{多譯名列表|{{a|迷人之躯}}|{{a|迷人之軀}}|メロメロボディ|Cute Charm|Charmebolzen|Joli Sourire|Incantevole|Gran Encanto|헤롱헤롱바디}}
+{{多譯名列表|{{a|正电}}|{{a|正電}}|プラス|Plus|Plus|Plus|Più|Más|플러스}}
+{{多譯名列表|{{a|负电}}|{{a|負電}}|マイナス|Minus|Minus|Minus|Meno|Menos|마이너스}}
+{{多譯名列表|{{a|阴晴不定}}|{{a|陰晴不定}}|てんきや|Forecast|Prognose|Météo|Previsioni|Predicción|기분파}}
+{{多譯名列表|{{a|黏着}}|{{a|黏著}}|ねんちゃく|Sticky Hold|Wertehalter|Glue|Antifurto|Viscosidad|점착}}
+{{多譯名列表|{{a|蜕皮}}|{{a|蛻皮}}|だっぴ|Shed Skin|Expidermis|Mue|Muta|Mudar|탈피}}
+{{多譯名列表|{{a|毅力}}|{{a|毅力}}|こんじょう|Guts|Adrenalin|Cran|Dentistretti|Agallas|근성}}
+{{多譯名列表|{{a|神奇鳞片}}|{{a|神奇鱗片}}|ふしぎなうろこ|Marvel Scale|Notschutz|Écaille Spéciale|Pelledura|Escama Especial|이상한비늘}}
+{{多譯名列表|{{a|污泥浆}}|{{a|污泥漿}}|ヘドロえき|Liquid Ooze|Kloakensoße|Suintement|Melma|Lodo Líquido|해감액}}
+{{多譯名列表|{{a|茂盛}}|{{a|茂盛}}|しんりょく|Overgrow|Notdünger|Engrais|Erbaiuto|Espesura|심록}}
+{{多譯名列表|{{a|猛火}}|{{a|猛火}}|もうか|Blaze|Großbrand|Brasier|Aiutofuoco|Mar Llamas|맹화}}
+{{多譯名列表|{{a|激流}}|{{a|激流}}|げきりゅう|Torrent|Sturzbach|Torrent|Acquaiuto|Torrente|급류}}
+{{多譯名列表|{{a|虫之预感}}|{{a|蟲之預感}}|むしのしらせ|Swarm|Hexaplaga|Essaim|Aiutinsetto|Enjambre|벌레의알림}}
+{{多譯名列表|{{a|坚硬脑袋}}|{{a|堅硬腦袋}}|いしあたま|Rock Head|Steinhaupt|Tête de Roc|Testadura|Cabeza Roca|돌머리}}
+{{多譯名列表|{{a|日照}}|{{a|日照}}|ひでり|Drought|Dürre|Sécheresse|Siccità|Sequía|가뭄}}
+{{多譯名列表|{{a|沙穴}}|{{a|沙穴}}|ありじごく|Arena Trap|Ausweglos|Piège Sable|Trappoarena|Trampa Arena|개미지옥}}
+{{多譯名列表|{{a|干劲}}|{{a|幹勁}}|やるき|Vital Spirit|Munterkeit|Esprit Vital|Spiritovivo|Espíritu Vital|의기양양}}
+{{多譯名列表|{{a|白色烟雾}}|{{a|白色煙霧}}|しろいけむり|White Smoke|Pulverrauch|Écran Fumée|Fumochiaro|Humo Blanco|하얀연기}}
+{{多譯名列表|{{a|瑜伽之力}}|{{a|瑜伽之力}}|ヨガパワー|Pure Power|Mentalkraft|Force Pure|Forzapura|Energía Pura|순수한힘}}
+{{多譯名列表|{{a|硬壳盔甲}}|{{a|硬殼盔甲}}|シェルアーマー|Shell Armor|Panzerhaut|Coque Armure|Guscioscudo|Caparazón|조가비갑옷}}
+{{多譯名列表|{{a|气闸}}|{{a|氣閘}}|エアロック|Air Lock|Klimaschutz|Air Lock|Riparo|Bucle Aire|에어록}}
+{{多譯名列表|{{a|蹒跚}}|{{a|蹣跚}}|ちどりあし|Tangled Feet|Fußangel|Pieds Confus|Intricopiedi|Tumbos|갈지자걸음}}
+{{多譯名列表|{{a|电气引擎}}|{{a|電氣引擎}}|でんきエンジン|Motor Drive|Starthilfe|Motorisé|Elettrorapid|Electromotor|전기엔진}}
+{{多譯名列表|{{a|斗争心}}|{{a|鬥爭心}}|とうそうしん|Rivalry|Rivalität|Rivalité|Antagonismo|Rivalidad|투쟁심}}
+{{多譯名列表|{{a|不屈之心}}|{{a|不屈之心}}|ふくつのこころ|Steadfast|Felsenfest|Impassible|Cuordeciso|Impasible|불굴의마음}}
+{{多譯名列表|{{a|雪隐}}|{{a|雪隱}}|ゆきがくれ|Snow Cloak|Schneemantel|Rideau Neige|Mantelneve|Manto Níveo|눈숨기}}
+{{多譯名列表|{{a|贪吃鬼}}|{{a|貪吃鬼}}|くいしんぼう|Gluttony|Völlerei|Gloutonnerie|Voracità|Gula|먹보}}
+{{多譯名列表|{{a|愤怒穴位}}|{{a|憤怒穴位}}|いかりのつぼ|Anger Point|Kurzschluss|Colérique|Grancollera|Irascible|분노의경혈}}
+{{多譯名列表|{{a|轻装}}|{{a|輕裝}}|かるわざ|Unburden|Entlastung|Délestage|Agiltecnica|Liviano|곡예}}
+{{多譯名列表|{{a|耐热}}|{{a|耐熱}}|たいねつ|Heatproof|Hitzeschutz|Ignifugé|Antifuoco|Ignífugo|내열}}
+{{多譯名列表|{{a|单纯}}|{{a|單純}}|たんじゅん|Simple|Wankelmut|Simple|Disinvoltura|Simple|단순}}
+{{多譯名列表|{{a|干燥皮肤}}|{{a|乾燥皮膚}}|かんそうはだ|Dry Skin|Trockenheit|Peau Sèche|Pellearsa|Piel Seca|건조피부}}
+{{多譯名列表|{{a|下载}}|{{a|下載}}|ダウンロード|Download|Download|Télécharge|Download|Descarga|다운로드}}
+{{多譯名列表|{{a|铁拳}}|{{a|鐵拳}}|てつのこぶし|Iron Fist|Eisenfaust|Poing de Fer|Ferropugno|Puño Férreo|철주먹}}
+{{多譯名列表|{{a|毒疗}}|{{a|毒療}}|ポイズンヒール|Poison Heal|Aufheber|Soin Poison|Velencura|Antídoto|포이즌힐}}
+{{多譯名列表|{{a|适应力}}|{{a|適應力}}|てきおうりょく|Adaptability|Anpassung|Adaptabilité|Adattabilità|Adaptable|적응력}}
+{{多譯名列表|{{a|连续攻击}}|{{a|連續攻擊}}|スキルリンク|Skill Link|Wertelink|Multi-Coups|Abillegame|Encadenado|스킬링크}}
+{{多譯名列表|{{a|湿润之躯}}|{{a|濕潤之軀}}|うるおいボディ|Hydration|Hydration|Hydratation|Idratazione|Hidratación|촉촉바디}}
+{{多譯名列表|{{a|太阳之力}}|{{a|太陽之力}}|サンパワー|Solar Power|Solarkraft|Force Soleil|Solarpotere|Poder Solar|선파워}}
+{{多譯名列表|{{a|飞毛腿}}|{{a|飛毛腿}}|はやあし|Quick Feet|Rasanz|Pied Véloce|Piedisvelti|Pies Rápidos|속보}}
+{{多譯名列表|{{a|一般皮肤}}|{{a|一般皮膚}}|ノーマルスキン|Normalize|Regulierung|Normalise|Normalità|Normalidad|노말스킨}}
+{{多譯名列表|{{a|狙击手}}|{{a|狙擊手}}|スナイパー|Sniper|Superschütze|Sniper|Cecchino|Francotirador|스나이퍼}}
+{{多譯名列表|{{a|魔法防守}}|{{a|魔法防守}}|マジックガード|Magic Guard|Magieschild|Garde Magik|Magicscudo|Muro Mágico|매직가드}}
+{{多譯名列表|{{a|无防守}}|{{a|無防守}}|ノーガード|No Guard|Schildlos|Annule Garde|Nullodifesa|Indefenso|노가드}}
+{{多譯名列表|{{a|慢出}}|{{a|慢出}}|あとだし|Stall|Zeitspiel|Frein|Rallentatore|Rezagado|시간벌기}}
+{{多譯名列表|{{a|技术高手}}|{{a|技術高手}}|テクニシャン|Technician|Techniker|Technicien|Tecnico|Experto|테크니션}}
+{{多譯名列表|{{a|叶子防守}}|{{a|葉子防守}}|リーフガード|Leaf Guard|Floraschild|Feuille Garde|Fogliamanto|Defensa Hoja|리프가드}}
+{{多譯名列表|{{a|笨拙}}|{{a|笨拙}}|ぶきよう|Klutz|Tollpatsch|Maladresse|Impaccio|Zoquete|서투름}}
+{{多譯名列表|{{a|破格}}|{{a|破格}}|かたやぶり|Mold Breaker|Überbrückung|Brise Moule|Rompiforma|Rompemoldes|틀깨기}}
+{{多譯名列表|{{a|超幸运}}|{{a|超幸運}}|きょううん|Super Luck|Glückspilz|Chanceux|Supersorte|Afortunado|대운}}
+{{多譯名列表|{{a|引爆}}|{{a|引爆}}|ゆうばく|Aftermath|Finalschlag|Boom Final|Scoppio|Resquicio|유폭}}
+{{多譯名列表|{{a|危险预知}}|{{a|危險預知}}|きけんよち|Anticipation|Vorahnung|Anticipation|Presagio|Anticipación|위험예지}}
+{{多譯名列表|{{a|预知梦}}|{{a|預知夢}}|よちむ|Forewarn|Vorwarnung|Prédiction|Premonizione|Alerta|예지몽}}
+{{多譯名列表|{{a|纯朴}}|{{a|純樸}}|てんねん|Unaware|Unkenntnis|Inconscient|Imprudenza|Ignorante|천진}}
+{{多譯名列表|{{a|有色眼镜}}|{{a|有色眼鏡}}|いろめがね|Tinted Lens|Aufwertung|Lentiteintée|Lentifumé|Cromolente|색안경}}
+{{多譯名列表|{{a|过滤}}|{{a|過濾}}|フィルター|Filter|Filter|Filtre|Filtro|Filtro|필터}}
+{{多譯名列表|{{a|慢启动}}|{{a|慢啟動}}|スロースタート|Slow Start|Saumselig|Début Calme|Lentoinizio|Inicio Lento|슬로스타트}}
+{{多譯名列表|{{a|胆量}}|{{a|膽量}}|きもったま|Scrappy|Rauflust|Querelleur|Nervisaldi|Intrépido|배짱}}
+{{多譯名列表|{{a|引水}}|{{a|引水}}|よびみず|Storm Drain|Sturmsog|Lavabo|Acquascolo|Colector|마중물}}
+{{多譯名列表|{{a|冰冻之躯}}|{{a|冰凍之軀}}|アイスボディ|Ice Body|Eishaut|Corps Gel|Corpogelo|Gélido|아이스바디}}
+{{多譯名列表|{{a|坚硬岩石}}|{{a|堅硬岩石}}|ハードロック|Solid Rock|Felskern|Solide Roc|Solidroccia|Roca Sólida|하드록}}
+{{多譯名列表|{{a|降雪}}|{{a|降雪}}|ゆきふらし|Snow Warning|Hagelalarm|Alerte Neige|Scendineve|Nevada|눈퍼뜨리기}}
+{{多譯名列表|{{a|采蜜}}|{{a|採蜜}}|みつあつめ|Honey Gather|Honigmaul|Cherche Miel|Mielincetta|Recogemiel|꿀모으기}}
+{{多譯名列表|{{a|察觉}}|{{a|察覺}}|おみとおし|Frisk|Schnüffler|Fouille|Indagine|Cacheo|통찰}}
+{{多譯名列表|{{a|舍身}}|{{a|捨身}}|すてみ|Reckless|Achtlos|Téméraire|Temerarietà|Audaz|이판사판}}
+{{多譯名列表|{{a|多属性}}|{{a|多屬性}}|マルチタイプ|Multitype|Variabilität|Multi-Type|Multitipo|Multitipo|멀티타입}}
+{{多譯名列表|{{a|花之礼}}|{{a|花之禮}}|フラワーギフト|Flower Gift|Pflanzengabe|Don Floral|Regalfiore|Don Floral|플라워기프트}}
+{{多譯名列表|{{a|梦魇}}|{{a|夢魘}}|ナイトメア|Bad Dreams|Alptraum|Mauvais Rêve|Sogniamari|Mal Sueño|나이트메어}}
+{{多譯名列表|{{a|顺手牵羊}}|{{a|順手牽羊}}|わるいてぐせ|Pickpocket|Langfinger|Pickpocket|Arraffalesto|Hurto|나쁜손버릇}}
+{{多譯名列表|{{a|强行}}|{{a|強行}}|ちからずく|Sheer Force|Rohe Gewalt|Sans Limite|Forzabruta|Potencia Bruta|우격다짐}}
+{{多譯名列表|{{a|唱反调}}|{{a|唱反調}}|あまのじゃく|Contrary|Umkehrung|Contestation|Inversione|Respondón|심술꾸러기}}
+{{多譯名列表|{{a|紧张感}}|{{a|緊張感}}|きんちょうかん|Unnerve|Anspannung|Tension|Agitazione|Nerviosismo|긴장감}}
+{{多譯名列表|{{a|不服输}}|{{a|不服輸}}|まけんき|Defiant|Siegeswille|Acharné|Agonismo|Competitivo|오기}}
+{{多譯名列表|{{a|软弱}}|{{a|軟弱}}|よわき|Defeatist|Schwächling|Défaitiste|Sconforto|Flaqueza|무기력}}
+{{多譯名列表|{{a|诅咒之躯}}|{{a|詛咒之軀}}|のろわれボディ|Cursed Body|Tastfluch|Corps Maudit|Corpofunesto|Cuerpo Maldito|저주받은바디}}
+{{多譯名列表|{{a|治愈之心}}|{{a|治癒之心}}|いやしのこころ|Healer|Heilherz|Cœur Soin|Curacuore|Alma Cura|치유의마음}}
+{{多譯名列表|{{a|友情防守}}|{{a|友情防守}}|フレンドガード|Friend Guard|Freundeshut|Garde Amie|Amicoscudo|Compiescolta|프렌드가드}}
+{{多譯名列表|{{a|碎裂铠甲}}|{{a|碎裂鎧甲}}|くだけるよろい|Weak Armor|Bruchrüstung|Armurouillée|Sottilguscio|Armadura Frágil|깨어진갑옷}}
+{{多譯名列表|{{a|重金属}}|{{a|重金屬}}|ヘヴィメタル|Heavy Metal|Schwermetall|Heavy Metal|Metalpesante|Metal Pesado|헤비메탈}}
+{{多譯名列表|{{a|轻金属}}|{{a|輕金屬}}|ライトメタル|Light Metal|Leichtmetall|Light Metal|Metalleggero|Metal Liviano|라이트메탈}}
+{{多譯名列表|{{a|多重鳞片}}|{{a|多重鱗片}}|マルチスケイル|Multiscale|Multischuppe|Multiécaille|Multisquame|Compensación|멀티스케일}}
+{{多譯名列表|{{a|中毒激升}}|{{a|中毒激升}}|どくぼうそう|Toxic Boost|Giftwahn|Rage Poison|Velenimpeto|Ímpetu Tóxico|독폭주}}
+{{多譯名列表|{{a|受热激升}}|{{a|受熱激升}}|ねつぼうそう|Flare Boost|Hitzewahn|Rage Brûlure|Bruciaimpeto|Ímpetu Ardiente|열폭주}}
+{{多譯名列表|{{a|收获}}|{{a|收穫}}|しゅうかく|Harvest|Reiche Ernte|Récolte|Coglibacche|Cosecha|수확}}
+{{多譯名列表|{{a|心灵感应}}|{{a|心靈感應}}|テレパシー|Telepathy|Telepathie|Télépathe|Telepatia|Telepatía|텔레파시}}
+{{多譯名列表|{{a|心情不定}}|{{a|心情不定}}|ムラっけ|Moody|Gefühlswippe|Lunatique|Altalena|Veleta|변덕쟁이}}
+{{多譯名列表|{{a|防尘}}|{{a|防塵}}|ぼうじん|Overcoat|Wetterfest|Envelocape|Copricapo|Funda|방진}}
+{{多譯名列表|{{a|毒手}}|{{a|毒手}}|どくしゅ|Poison Touch|Giftgriff|Toxitouche|Velentocco|Toque Tóxico|독수}}
+{{多譯名列表|{{a|再生力}}|{{a|再生力}}|さいせいりょく|Regenerator|Belebekraft|Régé-Force|Rigenergia|Regeneración|재생력}}
+{{多譯名列表|{{a|健壮胸肌}}|{{a|健壯胸肌}}|はとむね|Big Pecks|Brustbieter|Cœur de Coq|Pettinfuori|Sacapecho|부풀린가슴}}
+{{多譯名列表|{{a|拨沙}}|{{a|撥沙}}|すなかき|Sand Rush|Sandscharrer|Baigne Sable|Remasabbia|Ímpetu Arena|모래헤치기}}
+{{多譯名列表|{{a|奇迹皮肤}}|{{a|奇跡皮膚}}|ミラクルスキン|Wonder Skin|Wunderhaut|Peau Miracle|Splendicute|Piel Milagro|미라클스킨}}
+{{多譯名列表|{{a|分析}}|{{a|分析}}|アナライズ|Analytic|Analyse|Analyste|Ponderazione|Cálculo Final|애널라이즈}}
+{{多譯名列表|{{a|幻觉}}|{{a|幻覺}}|イリュージョン|Illusion|Trugbild|Illusion|Illusione|Ilusión|일루전}}
+{{多譯名列表|{{a|变身者}}|{{a|變身者}}|かわりもの|Imposter|Doppelgänger|Imposteur|Sosia|Impostor|괴짜}}
+{{多譯名列表|{{a|穿透}}|{{a|穿透}}|すりぬけ|Infiltrator|Schwebedurch|Infiltration|Intrapasso|Allanamiento|틈새포착}}
+{{多譯名列表|{{a|木乃伊}}|{{a|木乃伊}}|ミイラ|Mummy|Mumie|Momie|Mummia|Momia|미라}}
+{{多譯名列表|{{a|自信过度}}|{{a|自信過度}}|じしんかじょう|Moxie|Hochmut|Impudence|Arroganza|Autoestima|자기과신}}
+{{多譯名列表|{{a|正义之心}}|{{a|正義之心}}|せいぎのこころ|Justified|Redlichkeit|Cœur Noble|Giustizia|Justiciero|정의의마음}}
+{{多譯名列表|{{a|胆怯}}|{{a|膽怯}}|びびり|Rattled|Hasenfuß|Phobique|Paura|Cobardía|주눅}}
+{{多譯名列表|{{a|魔法镜}}|{{a|魔法鏡}}|マジックミラー|Magic Bounce|Magiespiegel|Miroir Magik|Magispecchio|Espejo Mágico|매직미러}}
+{{多譯名列表|{{a|食草}}|{{a|食草}}|そうしょく|Sap Sipper|Vegetarier|Herbivore|Mangiaerba|Herbívoro|초식}}
+{{多譯名列表|{{a|恶作剧之心}}|{{a|惡作劇之心}}|いたずらごころ|Prankster|Strolch|Farceur|Burla|Bromista|짓궂은마음}}
+{{多譯名列表|{{a|沙之力}}|{{a|沙之力}}|すなのちから|Sand Force|Sandgewalt|Force Sable|Silicoforza|Poder Arena|모래의힘}}
+{{多譯名列表|{{a|铁刺}}|{{a|鐵刺}}|てつのトゲ|Iron Barbs|Eisenstachel|Épine de Fer|Spineferrate|Punta Acero|철가시}}
+{{多譯名列表|{{a|达摩模式}}|{{a|達摩模式}}|ダルマモード|Zen Mode|Trance-Modus|Mode Transe|Stato Zen|Modo Daruma|달마모드}}
+{{多譯名列表|{{a|胜利之星}}|{{a|勝利之星}}|しょうりのほし|Victory Star|Triumphstern|Victorieux|Vittorstella|Tinovictoria|승리의별}}
+{{多譯名列表|{{a|涡轮火焰}}|{{a|渦輪火焰}}|ターボブレイズ|Turboblaze|Turbobrand|TurboBrasier|Piroturbina|Turbollama|터보블레이즈}}
+{{多譯名列表|{{a|兆级电压}}|{{a|兆級電壓}}|テラボルテージ|Teravolt|Teravolt|Téra-Voltage|Teravolt|Terravoltaje|테라볼티지}}
+{{多譯名列表|{{a|芳香幕}}|{{a|芳香幕}}|アロマベール|Aroma Veil|Dufthülle|Aroma-Voile|Aromavelo|Velo Aroma|아로마베일}}
+{{多譯名列表|{{a|花幕}}|{{a|花幕}}|フラワーベール|Flower Veil|Blütenhülle|Flora-Voile|Fiorvelo|Velo Flor|플라워베일}}
+{{多譯名列表|{{a|颊囊}}|{{a|頰囊}}|ほおぶくろ|Cheek Pouch|Backentaschen|Bajoues|Guancegonfie|Carrillo|볼주머니}}
+{{多譯名列表|{{a|变幻自如}}|{{a|變幻自如}}|へんげんじざい|Protean|Wandlungskunst|Protéen|Mutatipo|Mutatipo|변환자재}}
+{{多譯名列表|{{a|毛皮大衣}}|{{a|毛皮大衣}}|ファーコート|Fur Coat|Fellkleid|Toison Épaisse|Foltopelo|Pelaje Recio|퍼코트}}
+{{多譯名列表|{{a|魔术师}}|{{a|魔術師}}|マジシャン|Magician|Zauberer|Magicien|Prestigiatore|Prestidigitador|매지션}}
+{{多譯名列表|{{a|防弹}}|{{a|防彈}}|ぼうだん|Bulletproof|Kugelsicher|Pare-Balles|Antiproiettile|Antibalas|방탄}}
+{{多譯名列表|{{a|好胜}}|{{a|好勝}}|かちき|Competitive|Unbeugsamkeit|Battant|Tenacia|Tenacidad|승기}}
+{{多譯名列表|{{a|强壮之颚}}|{{a|強壯之顎}}|がんじょうあご|Strong Jaw|Titankiefer|Prognathe|Ferromascella|Mandíbula Fuerte|옹골찬턱}}
+{{多譯名列表|{{a|冰冻皮肤}}|{{a|冰凍皮膚}}|フリーズスキン|Refrigerate|Frostschicht|Peau Gelée|Pellegelo|Piel Helada|프리즈스킨}}
+{{多譯名列表|{{a|甜幕}}|{{a|甜幕}}|スイートベール|Sweet Veil|Zuckerhülle|Gluco-Voile|Dolcevelo|Velo Dulce|스위트베일}}
+{{多譯名列表|{{a|战斗切换}}|{{a|戰鬥切換}}|バトルスイッチ|Stance Change|Taktikwechsel|Déclic Tactique|Accendilotta|Cambio Táctico|배틀스위치}}
+{{多譯名列表|{{a|疾风之翼}}|{{a|疾風之翼}}|はやてのつばさ|Gale Wings|Orkanschwingen|Ailes Bourrasque|Aliraffica|Alas Vendaval|질풍날개}}
+{{多譯名列表|{{a|超级发射器}}|{{a|超級發射器}}|メガランチャー|Mega Launcher|Megawumme|Méga Blaster|Megalancio|Megadisparador|메가런처}}
+{{多譯名列表|{{a|草之毛皮}}|{{a|草之毛皮}}|くさのけがわ|Grass Pelt|Pflanzenpelz|Toison Herbue|Peloderba|Manto Frondoso|풀모피}}
+{{多譯名列表|{{a|共生}}|{{a|共生}}|きょうせい|Symbiosis|Nutznießer|Symbiose|Simbiosi|Simbiosis|공생}}
+{{多譯名列表|{{a|硬爪}}|{{a|硬爪}}|かたいツメ|Tough Claws|Krallenwucht|Griffe Dure|Unghiedure|Garra Dura|단단한발톱}}
+{{多譯名列表|{{a|妖精皮肤}}|{{a|妖精皮膚}}|フェアリースキン|Pixilate|Feenschicht|Peau Féérique|Pellefolletto|Piel Feérica|페어리스킨}}
+{{多譯名列表|{{a|黏滑}}|{{a|黏滑}}|ぬめぬめ|Gooey|Viskosität|Poisseux|Viscosità|Baba|미끈미끈}}
+{{多譯名列表|{{a|飞行皮肤}}|{{a|飛行皮膚}}|スカイスキン|Aerilate|Zenithaut|Peau Céleste|Pellecielo|Piel Celeste|스카이스킨}}
+{{多譯名列表|{{a|亲子爱}}|{{a|親子愛}}|おやこあい|Parental Bond|Familienbande|Amour Filial|Amorefiliale|Amor Filial|부자유친}}
+{{多譯名列表|{{a|暗黑气场}}|{{a|暗黑氣場}}|ダークオーラ|Dark Aura|Dunkelaura|Aura Ténébreuse|Auratetra|Aura Oscura|다크오라}}
+{{多譯名列表|{{a|妖精气场}}|{{a|妖精氣場}}|フェアリーオーラ|Fairy Aura|Feenaura|Aura Féérique|Aurafolletto|Aura Feérica|페어리오라}}
+{{多譯名列表|{{a|气场破坏}}|{{a|氣場破壞}}|オーラブレイク|Aura Break|Aura-Umkehr|Aura Inversée|Frangiaura|Rompeaura|오라브레이크}}
+{{多譯名列表|{{a|始源之海}}|{{a|始源之海}}|はじまりのうみ|Primordial Sea|Urmeer|Mer Primaire|Mare Primordiale|Mar del Albor|시작의바다}}
+{{多譯名列表|{{a|终结之地}}|{{a|終結之地}}|おわりのだいち|Desolate Land|Endland|Terre Finale|Terra Estrema|Tierra del Ocaso|끝의대지}}
+{{多譯名列表|{{a|德尔塔气流}}|{{a|德爾塔氣流}}|デルタストリーム|Delta Stream|Delta-Wind|Souffle Delta|Flusso Delta|Ráfaga Delta|델타스트림}}
+{{多譯名列表|{{a|持久力}}|{{a|持久力}}|じきゅうりょく|Stamina|Zähigkeit|Endurance|Sopportazione|Firmeza|지구력}}
+{{多譯名列表|{{a|跃跃欲逃}}|{{a|躍躍欲逃}}|にげごし|Wimp Out|Reißaus|Escampette|Fuggifuggi|Huida|도망태세}}
+{{多譯名列表|{{a|危险回避}}|{{a|危險迴避}}|ききかいひ|Emergency Exit|Rückzug|Repli Tactique|Passoindietro|Retirada|위기회피}}
+{{多譯名列表|{{a|遇水凝固}}|{{a|遇水凝固}}|みずがため|Water Compaction|Verklumpen|Sable Humide|Idrorinforzo|Hidrorrefuerzo|꾸덕꾸덕굳기}}
+{{多譯名列表|{{a|不仁不义}}|{{a|不仁不義}}|ひとでなし|Merciless|Quälerei|Cruauté|Spietatezza|Ensañamiento|무도한행동}}
+{{多譯名列表|{{a|界限盾壳}}|{{a|界限盾殼}}|リミットシールド|Shields Down|Limitschild|Bouclier-Carcan|Scudosoglia|Escudo Limitado|리밋실드}}
+{{多譯名列表|{{a|蹲守}}|{{a|監視}}|はりこみ|Stakeout|Beschattung|Filature|Sorveglianza|Vigilante|잠복}}
+{{多譯名列表|{{a|水泡}}|{{a|水泡}}|すいほう|Water Bubble|Wasserblase|Aquabulle|Bolladacqua|Pompa|수포}}
+{{多譯名列表|{{a|钢能力者}}|{{a|鋼能力者}}|はがねつかい|Steelworker|Stahlprofi|Expert Acier|Tempracciaio|Acero Templado|강철술사}}
+{{多譯名列表|{{a|怒火冲天}}|{{a|怒火沖天}}|ぎゃくじょう|Berserk|Wutausbruch|Dracolère|Furore|Cólera|발끈}}
+{{多譯名列表|{{a|拨雪}}|{{a|撥雪}}|ゆきかき|Slush Rush|Schneescharrer|Chasse-Neige|Spalaneve|Quitanieves|눈치우기}}
+{{多譯名列表|{{a|远隔}}|{{a|遠隔}}|えんかく|Long Reach|Langstrecke|Longue Portée|Distacco|Remoto|원격}}
+{{多譯名列表|{{a|湿润之声}}|{{a|濕潤之聲}}|うるおいボイス|Liquid Voice|Plätscherstimme|Hydrata-Son|Idrovoce|Voz Fluida|촉촉보이스}}
+{{多譯名列表|{{a|先行治疗}}|{{a|先行治療}}|ヒーリングシフト|Triage|Heilwandel|Prioguérison|Primacura|Primer Auxilio|힐링시프트}}
+{{多譯名列表|{{a|电气皮肤}}|{{a|電氣皮膚}}|エレキスキン|Galvanize|Elektrohaut|Peau Électrique|Pellelettro|Piel Eléctrica|일렉트릭스킨}}
+{{多譯名列表|{{a|冲浪之尾}}|{{a|衝浪之尾}}|サーフテール|Surge Surfer|Surf-Schweif|Surf Caudal|Codasurf|Cola Surf|서핑테일}}
+{{多譯名列表|{{a|鱼群}}|{{a|魚群}}|ぎょぐん|Schooling|Fischschwarm|Banc|Banco|Banco|어군}}
+{{多譯名列表|{{a|画皮}}|{{a|畫皮}}|ばけのかわ|Disguise|Kostümspuk|Fantômasque|Fantasmanto|Disfraz|탈}}
+{{多譯名列表|{{a|牵绊变身}}|{{a|牽絆變身}}|きずなへんげ|Battle Bond|Freundschaftsakt|Synergie|Morfosintonia|Fuerte Afecto|유대변화}}
+{{多譯名列表|{{a|群聚变形}}|{{a|群聚變形}}|スワームチェンジ|Power Construct|Scharwandel|Rassemblement|Sciamefusione|Agrupamiento|스웜체인지}}
+{{多譯名列表|{{a|腐蚀}}|{{a|腐蝕}}|ふしょく|Corrosion|Korrosion|Corrosion|Corrosione|Corrosión|부식}}
+{{多譯名列表|{{a|绝对睡眠}}|{{a|絕對睡眠}}|ぜったいねむり|Comatose|Dauerschlaf|Hypersommeil|Sonno Assoluto|Letargo Perenne|절대안깸}}
+{{多譯名列表|{{a|女王的威严}}|{{a|女王的威嚴}}|じょおうのいげん|Queenly Majesty|Majestät|Prestance Royale|Regalità|Regia Presencia|여왕의위엄}}
+{{多譯名列表|{{a|飞出的内在物}}|{{a|飛出的內在物}}|とびだすなかみ|Innards Out|Magenkrempler|Expuls'Organes|Espellinterno|Revés|내용물분출}}
+{{多譯名列表|{{a|舞者}}|{{a|舞者}}|おどりこ|Dancer|Tänzer|Danseuse|Sincrodanza|Pareja de Baile|무희}}
+{{多譯名列表|{{a|蓄电池}}|{{a|蓄電池}}|バッテリー|Battery|Batterie|Batterie|Batteria|Batería|배터리}}
+{{多譯名列表|{{a|毛茸茸}}|{{a|毛茸茸}}|もふもふ|Fluffy|Flauschigkeit|Boule de Poils|Morbidone|Peluche|복슬복슬}}
+{{多譯名列表|{{a|鲜艳之躯}}|{{a|鮮艷之軀}}|ビビッドボディ|Dazzling|Buntkörper|Corps Coloré|Corposgargiante|Cuerpo Vívido|비비드바디}}
+{{多譯名列表|{{a|魂心}}|{{a|魂心}}|ソウルハート|Soul-Heart|Seelenherz|Animacœur|Cuoreanima|Coránima|소울하트}}
+{{多譯名列表|{{a|卷发}}|{{a|捲髮}}|カーリーヘアー|Tangling Hair|Lockenkopf|Mèche Rebelle|Boccolidoro|Rizos Rebeldes|컬리헤어}}
+{{多譯名列表|{{a|接球手}}|{{a|接球手}}|レシーバー|Receiver|Receiver|Receveur|Ricezione|Receptor|리시버}}
+{{多譯名列表|{{a|化学之力}}|{{a|化學之力}}|かがくのちから|Power of Alchemy|Chemiekraft|Osmose|Forza Chimica|Reacción Química|과학의힘}}
+{{多譯名列表|{{a|异兽提升}}|{{a|異獸提升}}|ビーストブースト|Beast Boost|Bestien-Boost|Boost Chimère|Ultraboost|Ultraimpulso|비스트부스트}}
+{{多譯名列表|{{a|ＡＲ系统}}|{{a|ＡＲ系統}}|ＡＲシステム|RKS System|Alpha-System|Système Alpha|Sistema Primevo|Sistema Alfa|AR시스템}}
+{{多譯名列表|{{a|电气制造者}}|{{a|電氣製造者}}|エレキメイカー|Electric Surge|Elektro-Erzeuger|Créa-Élec|Elettrogenesi|Electrogénesis|일렉트릭메이커}}
+{{多譯名列表|{{a|精神制造者}}|{{a|精神製造者}}|サイコメイカー|Psychic Surge|Psycho-Erzeuger|Créa-Psy|Psicogenesi|Psicogénesis|사이코메이커}}
+{{多譯名列表|{{a|薄雾制造者}}|{{a|薄霧製造者}}|ミストメイカー|Misty Surge|Nebel-Erzeuger|Créa-Brume|Nebbiogenesi|Nebulogénesis|미스트메이커}}
+{{多譯名列表|{{a|青草制造者}}|{{a|青草製造者}}|グラスメイカー|Grassy Surge|Gras-Erzeuger|Créa-Herbe|Erbogenesi|Herbogénesis|그래스메이커}}
+{{多譯名列表|{{a|金属防护}}|{{a|金屬防護}}|メタルプロテクト|Full Metal Body|Metallprotektor|Métallo-Garde|Metalprotezione|Guardia Metálica|메탈프로텍트}}
+{{多譯名列表|{{a|幻影防守}}|{{a|幻影防守}}|ファントムガード|Shadow Shield|Phantomschutz|Spectro-Bouclier|Spettroguardia|Guardia Espectro|스펙터가드}}
+{{多譯名列表|{{a|棱镜装甲}}|{{a|稜鏡裝甲}}|プリズムアーマー|Prism Armor|Prismarüstung|Prisme-Armure|Scudoprisma|Armadura Prisma|프리즘아머}}
+{{多譯名列表|{{a|脑核之力}}|{{a|腦核之力}}|ブレインフォース|Neuroforce|Zerebralmacht|Cérébro-Force|Cerebroforza|Fuerza Cerebral|브레인포스}}
+{{多譯名列表|{{a|不挠之剑}}|{{a|不撓之劍}}|ふとうのけん|Intrepid Sword|Kühnes Schwert|Lame Indomptable|Spada Indomita|Espada Indómita|불요의검}}
+{{多譯名列表|{{a|不屈之盾}}|{{a|不屈之盾}}|ふくつのたて|Dauntless Shield|Wackerer Schild|Égide Inflexible|Scudo Saldo|Escudo Recio|불굴의방패}}
+{{多譯名列表|{{a|自由者}}|{{a|自由者}}|リベロ|Libero|Libero|Libéro|Libero|Líbero|리베로}}
+{{多譯名列表|{{a|捡球}}|{{a|撿球}}|たまひろい|Ball Fetch|Apport|Ramasse Ball|Raccattapalle|Recogebolas|볼줍기}}
+{{多譯名列表|{{a|棉絮}}|{{a|棉絮}}|わたげ|Cotton Down|Wollflaum|Effilochage|Lanugine|Pelusa|솜털}}
+{{多譯名列表|{{a|螺旋尾鳍}}|{{a|螺旋尾鰭}}|スクリューおびれ|Propeller Tail|Schraubflosse|Propulseur|Elicopinna|Hélice Caudal|스크루지느러미}}
+{{多譯名列表|{{a|镜甲}}|{{a|鏡甲}}|ミラーアーマー|Mirror Armor|Spiegelrüstung|Armure Miroir|Blindospecchio|Coraza Reflejo|미러아머}}
+{{多譯名列表|{{a|一口导弹}}|{{a|一口飛彈}}|うのミサイル|Gulp Missile|Würggeschoss|Dégobage|Inghiottimissile|Tragamisil|그대로꿀꺽미사일}}
+{{多譯名列表|{{a|坚毅}}|{{a|堅毅}}|すじがねいり|Stalwart|Stahlrückgrat|Nerfs d’Acier|Volontà di Ferro|Acérrimo|굳건한신념}}
+{{多譯名列表|{{a|蒸汽机}}|{{a|蒸汽機}}|じょうききかん|Steam Engine|Dampfantrieb|Turbine|Vapormacchina|Combustible|증기기관}}
+{{多譯名列表|{{a|庞克摇滚}}|{{a|龐克搖滾}}|パンクロック|Punk Rock|Punk Rock|Punk Rock|Punk Rock|Punk Rock|펑크록}}
+{{多譯名列表|{{a|吐沙}}|{{a|吐沙}}|すなはき|Sand Spit|Sandspeier|Expul’Sable|Sputasabbia|Expulsarena|모래뿜기}}
+{{多譯名列表|{{a|冰鳞粉}}|{{a|冰鱗粉}}|こおりのりんぷん|Ice Scales|Eisflügelstaub|Écailles Glacées|Geloscaglie|Escama de Hielo|얼음인분}}
+{{多譯名列表|{{a|熟成}}|{{a|熟成}}|じゅくせい|Ripen|Heranreifen|Mûrissement|Maturazione|Maduración|숙성}}
+{{多譯名列表|{{a|结冻头}}|{{a|結凍頭}}|アイスフェイス|Ice Face|Tiefkühlkopf|Tête de Gel|Gelofaccia|Cara de Hielo|아이스페이스}}
+{{多譯名列表|{{a|能量点}}|{{a|能量點}}|パワースポット|Power Spot|Kraftquelle|Cercle d’Énergie|Fonte Energetica|Fuente Energía|파워스폿}}
+{{多譯名列表|{{a|拟态}}|{{a|擬態}}|ぎたい|Mimicry|Mimese|Mimétisme|Mimetismo|Mimetismo|의태}}
+{{多譯名列表|{{a|除障}}|{{a|除障}}|バリアフリー|Screen Cleaner|Hemmungslos|Brise-Barrière|Annullabarriere|Antibarrera|배리어프리}}
+{{多譯名列表|{{a|钢之意志}}|{{a|鋼之意志}}|はがねのせいしん|Steely Spirit|Stählerner Wille|Boost Acier|Spiritoferreo|Alma Acerada|강철정신}}
+{{多譯名列表|{{a|灭亡之躯}}|{{a|滅亡之軀}}|ほろびのボディ|Perish Body|Unheilskörper|Corps Condamné|Ultimotocco|Cuerpo Mortal|멸망의바디}}
+{{多譯名列表|{{a|游魂}}|{{a|遊魂}}|さまようたましい|Wandering Spirit|Rastlose Seele|Âme Vagabonde|Anima Errante|Alma Errante|떠도는영혼}}
+{{多譯名列表|{{a|一猩一意}}|{{a|一猩一意}}|ごりむちゅう|Gorilla Tactics|Affenfokus|Entêtement|Vigorilla|Monotema|무아지경}}
+{{多譯名列表|{{a|化学变化气体}}|{{a|化學變化氣體}}|かがくへんかガス|Neutralizing Gas|Reaktionsgas|Gaz Inhibiteur|Gas Reagente|Gas Reactivo|화학변화가스}}
+{{多譯名列表|{{a|粉彩护幕}}|{{a|粉彩護幕}}|パステルベール|Pastel Veil|Pastellhülle|Voile Pastel|Pastelvelo|Velo Pastel|파스텔베일}}
+{{多譯名列表|{{a|饱了又饿}}|{{a|飽了又餓}}|はらぺこスイッチ|Hunger Switch|Heißhunger|Déclic Fringale|Pancialterna|Mutapetito|꼬르륵스위치}}
+{{多译名列表|{{a|速击}}|{{a|速擊}}|クイックドロウ|Quick Draw|Schnellschuss|Tir Vif|Colpolesto|Mano Rápida|퀵드로}}
+{{多译名列表|{{a|无形拳}}|{{a|無形拳}}|ふかしのこぶし|Unseen Fist|Verborgene Faust|Poing Invisible|Pugni Invisibili|Puño Invisible|보이지않는주먹}}
+{{多译名列表|{{a|怪药}}|{{a|怪藥}}|きみょうなくすり|Curious Medicine|Kuriose Arznei|Breuvage Suspect|Stranofarmaco|Medicina Extraña|기묘한약}}
+{{多译名列表|{{a|电晶体}}|{{a|電晶體}}|トランジスタ|Transistor|Transistor|Transistor|Transistor|Transistor|트랜지스터}}
+{{多译名列表|{{a|龙颚}}|{{a|龍顎}}|りゅうのあぎと|Dragon’s Maw|Drachenkiefer|Dent de Dragon|Dragomascelle|Mandíbula Dragón|용의턱}}
+{{多译名列表|{{a|苍白嘶鸣}}|{{a|蒼白嘶鳴}}|しろのいななき|Chilling Neigh|Helles Wiehern|Blanche Ruade|Nitrito Bianco|Relincho Blanco|백의울음}}
+{{多译名列表|{{a|漆黑嘶鸣}}|{{a|漆黑嘶鳴}}|くろのいななき|Grim Neigh|Dunkles Wiehern|Sombre Ruade|Nitrito Nero|Relincho Negro|흑의울음}}
+{{多译名列表|{{a|人马一体}}|{{a|人馬一體}}|じんばいったい|As One|Reitgespann|Osmose Équine|Sintonia Equina|Unidad Ecuestre|혼연일체}}
+{{多譯名列表|{{a|甩不掉的气味}}|{{a|甩不掉的氣味}}|とれないにおい|Lingering Aroma|Duftschwade|Odeur Tenace|Odore Tenace|Olor Persistente|가시지않는향기}}
+{{多譯名列表|{{a|掉出种子}}|{{a|掉出種子}}|こぼれダネ|Seed Sower|Streusaat|Semencier|Spargisemi|Disemillar|넘치는씨}}
+{{多譯名列表|{{a|热交换}}|{{a|熱交換}}|ねつこうかん|Thermal Exchange|Thermowandel|Thermodynamique|Termoscambio|Termoconversión|열교환}}
+{{多譯名列表|{{a|愤怒甲壳}}|{{a|憤怒甲殼}}|いかりのこうら|Anger Shell|Wutpanzer|Courroupace|Iraguscio|Coraza Ira|분노의껍질}}
+{{多譯名列表|{{a|洁净之盐}}|{{a|潔淨之鹽}}|きよめのしお|Purifying Salt|Läutersalz|Sel Purificateur|Sale Purificante|Sal Purificadora|정화의소금}}
+{{多譯名列表|{{a|焦香之躯}}|{{a|焦香之軀}}|こんがりボディ|Well-Baked Body|Knusperkruste|Bien Cuit|Bentostato|Cuerpo Horneado|노릇노릇바디}}
+{{多譯名列表|{{a|乘风}}|{{a|乘風}}|かぜのり|Wind Rider|Windreiter|Aéroporté|Vento Propizio|Surcavientos|바람타기}}
+{{多譯名列表|{{a|看门犬}}|{{a|看門犬}}|ばんけん|Guard Dog|Wachhund|Chien de Garde|Cane da Guardia|Perro Guardián|파수견}}
+{{多譯名列表|{{a|搬岩}}|{{a|搬岩}}|いわはこび|Rocky Payload|Steinträger|Porte-Roche|Portamassi|Transportarrocas|바위나르기}}
+{{多譯名列表|{{a|风力发电}}|{{a|風力發電}}|ふうりょくでんき|Wind Power|Windkraft|Turbine Éolienne|Energia Eolica|Energía Eólica|풍력발전}}
+{{多譯名列表|{{a|全能变身}}|{{a|全能變身}}|マイティチェンジ|Zero to Hero|Superwechsel|Supermutation|Supercambio|Cambio Heroico|마이티체인지}}
+{{多譯名列表|{{a|发号施令}}|{{a|發號施令}}|しれいとう|Commander|Kommandant|Commandant|Torre di Comando|Comandar|사령탑}}
+{{多譯名列表|{{a|电力转换}}|{{a|電力轉換}}|でんきにかえる|Electromorphosis|Dynamo|Grecharge|Convertivolt|Dinamo|전기로바꾸기}}
+{{多譯名列表|{{a|古代活性}}|{{a|古代活性}}|こだいかっせい|Protosynthesis|Paläosynthese|Paléosynthèse|Paleoattivazione|Paleosíntesis|고대활성}}
+{{多譯名列表|{{a|夸克充能}}|{{a|夸克充能}}|クォークチャージ|Quark Drive|Quantenantrieb|Charge Quantique|Carica Quark|Carga Cuark|쿼크차지}}
+{{多譯名列表|{{a|黄金之躯}}|{{a|黃金之軀}}|おうごんのからだ|Good as Gold|Goldkörper|Corps en Or|Corpo Aureo|Cuerpo Áureo|황금몸}}
+{{多譯名列表|{{a|灾祸之鼎}}|{{a|災禍之鼎}}|わざわいのうつわ|Vessel of Ruin|Unheilsgefäß|Urne du Fléau|Vaso Nefasto|Caldero Debacle|재앙의그릇}}
+{{多譯名列表|{{a|灾祸之剑}}|{{a|災禍之劍}}|わざわいのつるぎ|Sword of Ruin|Unheilsschwert|Épée du Fléau|Spada Nefasta|Espada Debacle|재앙의검}}
+{{多譯名列表|{{a|灾祸之简}}|{{a|災禍之簡}}|わざわいのおふだ|Tablets of Ruin|Unheilstafeln|Bois du Fléau|Amuleto Nefasto|Tablilla Debacle|재앙의목간}}
+{{多譯名列表|{{a|灾祸之玉}}|{{a|災禍之玉}}|わざわいのたま|Beads of Ruin|Unheilsjuwelen|Perles du Fléau|Monile Nefasto|Abalorio Debacle|재앙의구슬}}
+{{多譯名列表|{{a|绯红脉动}}|{{a|緋紅脈動}}|ひひいろのこどう|Orichalcum Pulse|Orichalkum-Puls|Pouls Orichalque|Ritmo d’Oricalco|Latido Oricalco|진홍빛고동}}
+{{多譯名列表|{{a|强子引擎}}|{{a|強子引擎}}|ハドロンエンジン|Hadron Engine|Hadronen-Motor|Moteur à Hadrons|Motore Adronico|Motor Hadrónico|하드론엔진}}
+{{多譯名列表|{{a|跟风}}|{{a|跟風}}|びんじょう|Opportunist|Profiteur|Opportuniste|Scrocco|Oportunista|편승}}
+{{多譯名列表|{{a|反刍}}|{{a|反芻}}|はんすう|Cud Chew|Wiederkäuer|Ruminant|Ruminante|Rumia|되새김질}}
+{{多譯名列表|{{a|锋锐}}|{{a|鋒銳}}|きれあじ|Sharpness|Scharfkantig|Incisif|Affilama|Cortante|예리함}}
+{{多譯名列表|{{a|大将}}|{{a|大將}}|そうだいしょう|Supreme Overlord|Feldherr|Général Suprême|Generale Supremo|General Supremo|총대장}}
+{{多譯名列表|{{a|同台共演}}|{{a|同台共演}}|きょうえん|Costar|Synchronauftritt|Collab|Coprotagonismo|Unísono|협연}}
+{{多譯名列表|{{a|毒满地}}|{{a|毒滿地}}|どくげしょう|Toxic Debris|Giftbelag|Dépôt Toxique|Mantossina|Capa Tóxica|독치장}}
+{{多譯名列表|{{a|尾甲}}|{{a|尾甲}}|テイルアーマー|Armor Tail|Schweifrüstung|Armure Caudale|Codarmatura|Cola Armadura|테일아머}}
+{{多譯名列表|{{a|食土}}|{{a|食土}}|どしょく|Earth Eater|Bodenschmaus|Absorbe-Terre|Mangiaterra|Geofagia|흙먹기}}
+{{多譯名列表|{{a|菌丝之力}}|{{a|菌絲之力}}|きんしのちから|Mycelium Might|Myzelienkraft|Force Fongique|Micoforza|Poder Fúngico|균사의힘}}
+{{多译名列表|{{a|款待}}|{{a|款待}}|おもてなし|Hospitality|Gastlichkeit|Aux Petits Soins|Ospitalità|Hospitalidad|대접}}
+{{多译名列表|{{a|心眼}}|{{a|心眼}}|しんがん|Mind’s Eye|Geistiges Auge|Œil Révélateur|Occhio Interiore|Ojo Mental|심안}}
+{{多译名列表|{{a|面影辉映}}|{{a|面影輝映}}|おもかげやどし|Embody Aspect|Erinnerungskraft|Force Mémorielle|Albergamemorie|Evocarrecuerdos|초상투영}}
+{{多译名列表|{{a|毒锁链}}|{{a|毒鎖鏈}}|どくのくさり|Toxic Chain|Giftkette|Chaîne Toxique|Catena Tossica|Cadena Tóxica|독사슬}}
+{{多译名列表|{{a|甘露之蜜}}|{{a|甘露之蜜}}|かんろなミツ|Supersweet Syrup|Süßer Nektar|Nectar Mielleux|Sciroppo Sublime|Néctar Dulce|감미로운꿀}}
+{{多譯名列表|{{a|太晶变形}}|{{a|太晶變形}}|テラスチェンジ|Tera Shift|Tera-Wandel|Téramorphose|Teramorfosi|Teracambio|테라체인지}}
+{{多譯名列表|{{a|太晶甲壳}}|{{a|太晶甲殼}}|テラスシェル|Tera Shell|Tera-Panzer|Téra-Carapace|Teraguscio|Teracaparazón|테라셸}}
+{{多譯名列表|{{a|归零化境}}|{{a|歸零化境}}|ゼロフォーミング|Teraform Zero|Teraforming Null|Téraformation 0|Zeroformazione|Teraformación 0|제로포밍}}
+{{多譯名列表|{{a|毒傀儡}}|{{a|毒傀儡}}|どくくぐつ|Poison Puppeteer|Giftpuppenspiel|Emprise Toxique|Malia Tossica|Títere Tóxico|독조종}}
+|}
+[[Category:译名列表]]
+
+[[de:Fähigkeiten-Liste]]
+[[en:List of Abilities in other languages]]
+[[fr:Liste des talents dans d'autres langues]]
+[[it:Elenco delle abilità in altre lingue]]
+[[ja:とくせいの外国語名一覧]]

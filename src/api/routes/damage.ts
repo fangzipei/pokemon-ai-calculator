@@ -38,24 +38,34 @@ damageRouter.post('/', async (
     const parseTimeMs = Date.now() - parseStart;
 
     console.log(`[damage] Claude 解析完成 (${parseTimeMs}ms, cacheHit: ${parseResult.cacheHit})`);
-    console.log(`[damage] 解析结果:`, JSON.stringify(parseResult.params, null, 2));
+    console.log(`[damage] 解析出 ${parseResult.scenarios.length} 个配置方案`);
 
-    // 2. 计算伤害
+    // 2. 对每个方案计算伤害
     const calcStart = Date.now();
-    const calcResult = await calculateDamage(parseResult.params);
+    const scenarioResults = await Promise.all(
+      parseResult.scenarios.map(async (scenario) => {
+        console.log(`[damage] 计算方案: ${scenario.label}`);
+        const calcResult = await calculateDamage(scenario.params);
+        console.log(`[damage]   结果: ${calcResult.description}`);
+        return {
+          label: scenario.label,
+          damage: calcResult.damage,
+          description: calcResult.description,
+          isImmune: calcResult.isImmune,
+          parsed: scenario.params,
+        };
+      })
+    );
     const calcTimeMs = Date.now() - calcStart;
 
-    console.log(`[damage] 计算完成 (${calcTimeMs}ms):`, calcResult.description);
+    console.log(`[damage] 全部计算完成 (${calcTimeMs}ms)`);
 
     const data: DamageResponseData = {
-      damage: calcResult.damage,
-      description: calcResult.description,
-      isImmune: calcResult.isImmune,
-      parsed: parseResult.params,
+      scenarios: scenarioResults,
       meta: {
         parseTimeMs,
         calcTimeMs,
-        generation: parseResult.params.generation ?? 9,
+        generation: parseResult.scenarios[0]?.params.generation ?? 9,
         cacheHit: parseResult.cacheHit,
       },
     };
@@ -105,9 +115,13 @@ damageRouter.post('/raw', async (
     console.log(`[damage/raw] 计算完成 (${calcTimeMs}ms):`, calcResult.description);
 
     const data: DamageResponseData = {
-      damage: calcResult.damage,
-      description: calcResult.description,
-      isImmune: calcResult.isImmune,
+      scenarios: [{
+        label: '直接计算',
+        damage: calcResult.damage,
+        description: calcResult.description,
+        isImmune: calcResult.isImmune,
+        parsed: params,
+      }],
       meta: {
         parseTimeMs: 0,
         calcTimeMs,

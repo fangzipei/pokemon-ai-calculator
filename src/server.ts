@@ -4,6 +4,7 @@ import express from 'express';
 import cors from 'cors';
 import { config } from './config';
 import { damageRouter } from './api/routes/damage';
+import { qaRouter } from './api/routes/qa';
 import { errorHandler } from './api/middleware/errorHandler';
 
 const app = express();
@@ -23,6 +24,7 @@ app.get('/health', (_req, res) => {
 
 // API 路由
 app.use('/api/damage', damageRouter);
+app.use('/api/qa', qaRouter);
 
 // 404 处理
 app.use((_req, res) => {
@@ -42,12 +44,16 @@ app.listen(config.port, () => {
   console.log(`   环境: ${config.nodeEnv}`);
   console.log(`\n📡 端点:`);
   console.log(`   GET  http://localhost:${config.port}/health`);
-  console.log(`   POST http://localhost:${config.port}/api/damage       (自然语言)`);
-  console.log(`   POST http://localhost:${config.port}/api/damage/raw   (结构化参数)`);
+  console.log(`   POST http://localhost:${config.port}/api/damage       (伤害计算 - 自然语言)`);
+  console.log(`   POST http://localhost:${config.port}/api/damage/raw   (伤害计算 - 结构化参数)`);
+  console.log(`   POST http://localhost:${config.port}/api/qa           (宝可梦知识问答)`);
   console.log(`\n💡 示例:`);
   console.log(`   curl -X POST http://localhost:${config.port}/api/damage \\`);
   console.log(`     -H "Content-Type: application/json" \\`);
-  console.log(`     -d '{"query": "252攻固执烈咬陆鲨地震 vs 252HP252防大胆铠甲鸟龟"}'`);
+  console.log(`     -d '{"query": "252攻固执烈咬陆鲨地震 vs 252HP252防大胆炽焰咆啸虎"}'`);
+  console.log(`   curl -X POST http://localhost:${config.port}/api/qa \\`);
+  console.log(`     -H "Content-Type: application/json" \\`);
+  console.log(`     -d '{"question": "烈咬陆鲨的特性是什么？"}'`);
   console.log('');
 });
 

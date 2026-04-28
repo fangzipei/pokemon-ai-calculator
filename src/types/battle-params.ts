@@ -77,6 +77,7 @@ export interface FieldParams {
   isGravity?: boolean;
   isMagicRoom?: boolean;
   isWonderRoom?: boolean;
+  isDoubles?: boolean;  // 双打模式（影响全体攻击招式威力 ×0.75）
 }
 
 export interface ParsedBattleParams {

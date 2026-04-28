@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(node scripts/parse-translations.mjs)",
+      "Bash(node -e ' *)",
+      "Bash(node scripts/update-prompts.mjs)"
+    ]
+  }
+}

@@ -9,6 +9,21 @@ export interface RawDamageRequest {
   params: ParsedBattleParams;  // 结构化参数，跳过 Claude 解析
 }
 
+// 问答相关类型
+export interface QARequest {
+  question: string;  // 宝可梦知识问题
+}
+
+export interface QAResponseData {
+  answer: string;
+  confidence: 'high' | 'medium' | 'low';
+  sources?: string[];
+  meta: {
+    inputTokens: number;
+    cacheReadTokens: number;
+  };
+}
+
 // HTTP 响应类型
 export interface DamageResult {
   min: number;
@@ -19,10 +34,13 @@ export interface DamageResult {
 }
 
 export interface DamageResponseData {
-  damage: DamageResult;
-  description: string;
-  isImmune?: boolean;
-  parsed?: ParsedBattleParams;  // 返回解析后的参数，便于调试
+  scenarios: Array<{
+    label: string;
+    damage: DamageResult;
+    description: string;
+    isImmune?: boolean;
+    parsed: ParsedBattleParams;
+  }>;
   meta: {
     parseTimeMs: number;
     calcTimeMs: number;

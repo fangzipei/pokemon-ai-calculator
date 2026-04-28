@@ -31,109 +31,105 @@ export async function calculateDamage(params: ParsedBattleParams): Promise<CalcR
   const attackerSet = buildPokemonSet(params.attacker, params.move);
   const defenderSet = buildPokemonSet(params.defender);
 
-  // 3. 循环 16 次，每次采用不同 PRNG 种子覆盖不同随机档位
-  const rolls: number[] = [];
+  // 3. 创建单个 Battle 实例，通过覆盖 random 方法枚举全部 16 档伤害
+  const battle = new Battle({
+    formatid,
+    send: () => {},
+    seed: [0, 0, 0, 0],
+  });
+
+  battle.setPlayer('p1', {
+    name: 'Attacker',
+    team: [{ ...attackerSet }],
+  });
+  battle.setPlayer('p2', {
+    name: 'Defender',
+    team: [{ ...defenderSet }],
+  });
+
+  // 手动激活宝可梦（setPlayer 后宝可梦在 pokemon[0] 而非 active[0]）
+  battle.actions.switchIn(battle.sides[0].pokemon[0], 0);
+  battle.actions.switchIn(battle.sides[1].pokemon[0], 0);
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const attacker = battle.sides[0].active[0] as any;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const defender = battle.sides[1].active[0] as any;
+
+  if (!attacker || !defender) {
+    throw new Error('无法获取场上宝可梦实例，请检查宝可梦 ID 是否正确');
+  }
+
+  // 应用状态（必须在 switchIn 之后）
+  if (params.attacker.status) {
+    attacker.setStatus(params.attacker.status);
+  }
+  if (params.defender.status) {
+    defender.setStatus(params.defender.status);
+  }
+
+  // 应用能力等级变化
+  if (params.attacker.boosts) {
+    for (const [stat, value] of Object.entries(params.attacker.boosts)) {
+      if (value !== undefined) {
+        attacker.boosts[stat] = value;
+      }
+    }
+  }
+  if (params.defender.boosts) {
+    for (const [stat, value] of Object.entries(params.defender.boosts)) {
+      if (value !== undefined) {
+        defender.boosts[stat] = value;
+      }
+    }
+  }
+
+  // 应用太晶化
+  if (params.attacker.isTera && params.attacker.teraType) {
+    attacker.terastallized = params.attacker.teraType;
+    attacker.teraType = params.attacker.teraType;
+  }
+  if (params.defender.isTera && params.defender.teraType) {
+    defender.terastallized = params.defender.teraType;
+    defender.teraType = params.defender.teraType;
+  }
+
+  // 应用场地条件
+  applyFieldConditions(battle, params.field);
+
+  // 获取招式（禁止随机暴击，只在明确指定时才暴击）
+  const dex = Dex.forGen(gen);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const moveData = dex.getActiveMove(params.move) as any;
+  moveData.willCrit = params.field?.isCritical === true;
+
+  // 双打全体攻击招式威力 ×0.75（PS 的 getDamage 不自动处理）
+  const isDoubles = params.field?.isDoubles !== false; // 默认双打
+  if (isDoubles && moveData.target && ['allAdjacent', 'allAdjacentFoes'].includes(moveData.target)) {
+    moveData.basePower = Math.floor(moveData.basePower * 0.75);
+  }
+
+  // 只计算最低档（roll=0）和最高档（roll=15），覆盖 battle.random 控制档位
+  // getDamage 内部调用 this.battle.random(16) 取随机档，覆盖后可精确控制
   let isImmune = false;
+  const attackerPokemon = attacker;
+  const defenderPokemon = defender;
+
+  // 最低档（85%）
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  let attackerPokemon: any = null;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  let defenderPokemon: any = null;
+  (battle as any).random = () => 0;
+  const minDamage = battle.actions.getDamage(attacker, defender, moveData, true);
 
-  for (let i = 0; i < 16; i++) {
-    // 每次都 new Battle（Battle 有状态，不可复用）
-    // 使用互质分布种子，使随机结果均匀分散到 16 档
-    const seed = [i * 101, i * 37 + 1, i * 73 + 3, i * 17 + 7];
+  if (minDamage === false) {
+    isImmune = true;
+  }
+
+  let maxDamage: number | false = false;
+  if (!isImmune) {
+    // 最高档（100%）
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const battle = new Battle({
-      formatid,
-      send: () => {},
-      seed,
-    });
-
-    // 设置双方玩家
-    battle.setPlayer('p1', {
-      name: 'Attacker',
-      team: [{ ...attackerSet }],
-    });
-    battle.setPlayer('p2', {
-      name: 'Defender',
-      team: [{ ...defenderSet }],
-    });
-
-    // 手动激活宝可梦（setPlayer 后宝可梦在 pokemon[0] 而非 active[0]）
-    battle.actions.switchIn(battle.sides[0].pokemon[0], 0);
-    battle.actions.switchIn(battle.sides[1].pokemon[0], 0);
-
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const attacker = battle.sides[0].active[0] as any;
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const defender = battle.sides[1].active[0] as any;
-
-    if (!attacker || !defender) {
-      throw new Error('无法获取场上宝可梦实例，请检查宝可梦 ID 是否正确');
-    }
-
-    // 保存用于描述字符串（只需要第一次的）
-    if (i === 0) {
-      attackerPokemon = attacker;
-      defenderPokemon = defender;
-    }
-
-    // 应用状态（必须在 switchIn 之后）
-    if (params.attacker.status) {
-      attacker.setStatus(params.attacker.status);
-    }
-    if (params.defender.status) {
-      defender.setStatus(params.defender.status);
-    }
-
-    // 应用能力等级变化
-    if (params.attacker.boosts) {
-      for (const [stat, value] of Object.entries(params.attacker.boosts)) {
-        if (value !== undefined) {
-          attacker.boosts[stat] = value;
-        }
-      }
-    }
-    if (params.defender.boosts) {
-      for (const [stat, value] of Object.entries(params.defender.boosts)) {
-        if (value !== undefined) {
-          defender.boosts[stat] = value;
-        }
-      }
-    }
-
-    // 应用太晶化
-    if (params.attacker.isTera && params.attacker.teraType) {
-      attacker.terastallized = params.attacker.teraType;
-      attacker.teraType = params.attacker.teraType;
-    }
-    if (params.defender.isTera && params.defender.teraType) {
-      defender.terastallized = params.defender.teraType;
-      defender.teraType = params.defender.teraType;
-    }
-
-    // 应用场地条件
-    applyFieldConditions(battle, params.field);
-
-    // 获取招式（禁止随机暴击，只在明确指定时才暴击）
-    const dex = Dex.forGen(gen);
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const moveData = dex.getActiveMove(params.move) as any;
-    moveData.willCrit = params.field?.isCritical === true;  // 明确控制是否要害
-
-    // 调用 getDamage（suppressMessages=true 避免日志污染）
-    const damage = battle.actions.getDamage(attacker, defender, moveData, true);
-
-    if (damage === false) {
-      // 免疫（type immunity）
-      isImmune = true;
-      break;
-    }
-
-    if (typeof damage === 'number') {
-      rolls.push(damage);
-    }
+    (battle as any).random = () => 15;
+    maxDamage = battle.actions.getDamage(attacker, defender, moveData, true);
   }
 
   // 免疫情况
@@ -155,19 +151,14 @@ export async function calculateDamage(params: ParsedBattleParams): Promise<CalcR
     };
   }
 
-  if (rolls.length === 0) {
+  if (typeof minDamage !== 'number' || typeof maxDamage !== 'number') {
     throw new Error('无法计算伤害，请检查参数是否正确（招式可能固定伤害或数据异常）');
   }
 
-  // 取最小和最大（排序后取两端）
-  const sorted = [...rolls].sort((a, b) => a - b);
-  const minDmg = sorted[0];
-  const maxDmg = sorted[sorted.length - 1];
-
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const defMaxHP = (defenderPokemon as any).maxhp;
-  const minPercent = (minDmg / defMaxHP) * 100;
-  const maxPercent = (maxDmg / defMaxHP) * 100;
+  const minPercent = (minDamage / defMaxHP) * 100;
+  const maxPercent = (maxDamage / defMaxHP) * 100;
 
   // 获取招式名称（用于描述）
   const dexForDesc = Dex.forGen(gen);
@@ -179,19 +170,19 @@ export async function calculateDamage(params: ParsedBattleParams): Promise<CalcR
     attackerPokemon,
     defenderPokemon,
     moveName,
-    minDmg,
-    maxDmg,
+    minDamage,
+    maxDamage,
     minPercent,
     maxPercent,
   );
 
   return {
     damage: {
-      min: minDmg,
-      max: maxDmg,
+      min: minDamage,
+      max: maxDamage,
       minPercent: parseFloat(minPercent.toFixed(1)),
       maxPercent: parseFloat(maxPercent.toFixed(1)),
-      rolls: sorted,
+      rolls: [minDamage, maxDamage],  // 只返回最低和最高两档
     },
     description,
     isImmune: false,

@@ -1,0 +1,1161 @@
+这是所有宝可梦在中文、日文、英文、西班牙文、義大利文、法文、德文、韩文、俄文、泰文和印地文中的名字列表，按[[全国图鉴]]排序。与[[任天堂]]译名不同的中文译名以'''粗体'''标注。
+
+其中，俄文、印地文转写自英文，但存在差异，翻译时考虑英文实际读音，而非严格按照字母转写。官方宝可梦官网图鉴中，泰文、越南文译名使用日文转写，印尼文、丹麦文、荷兰文等一般直接使用英文名字。各个语言保留自身的拼读方式。
+
+随着[[宝可梦动画]]和[[Pokémon GO]]推出土耳其文和印地文支持，宝可梦的土耳其文和印地文名称得到了确定。官网宝可梦官网图鉴也随之更新。这一版的印地文译名中，部分宝可梦得到了新的本地化名字，但也造成了困惑。2025年9月25日，伴随宝可梦亚洲地区官网更新，官方宣布即日起，印地文版宝可梦名称将与泰米尔文、泰卢固文和孟加拉文版统一，共同基于英文名称<ref>[https://in.portal-pokemon.com/topics/pokemon_names_unified_across_india/ Pokémon Names Unified Across India]</ref>。
+
+[[形態變化]]、[[属性：空]]和除[[故勒顿]]及[[密勒顿]]外的[[悖谬宝可梦]]一般则采用意译。
+<i id="zhconversion-allnochange"></i>
+
+==列表==
+{|class="bg-神奇宝贝百科 bd-神奇宝贝百科 hvlist a-c roundy"
+|-class="bgl-神奇宝贝百科"
+!class="roundytl-6" rowspan=2 width=20|编号
+!rowspan=2 width=40|图像
+!colspan=4 width=200|中文
+!rowspan=2 width=80|日文
+!rowspan=2 width=30|英文
+!rowspan=2 width=30|西文
+!rowspan=2 width=30|-{zh-hans:意;zh-hant:義}-文
+!rowspan=2 width=80|法文
+!rowspan=2 width=80|德文
+!rowspan=2 width=80|韓文
+!rowspan=2 width=80|俄文
+!rowspan=2 width=80|泰文
+!rowspan=2 width=80|印地文
+!class="roundytr-6" rowspan=2 width=80|越南文
+|-class="bgl-神奇宝贝百科"
+!width=80|任天堂
+!width=40|台灣代理商
+!width=40|香港代理商
+!width=40|大陸代理商
+{{pokelist/lang|&nbsp;egg|蛋||タマゴ|Egg|es=Huevo|it=Uovo|Œuf|Ei|알|Яйца|ไข่|अंडा|jroma=Tamago|kroma=|vi=Trứng}}
+{{pokelist/lang|000|寶可夢|宝可梦|tw=神奇寶貝|hk=小精靈|ポケモン|Pokémon|Pokémon|Pokémon|포켓몬|Покемон|โปเกมอน|पोकेमोन|jroma=Pokémon|kroma=Pokémon|vi=Pokémon}}
+|-
+| colspan="17" |
+===<span class="t-关都">'''[[第一世代]]'''</span>===
+{{pokelist/lang|001|妙蛙種子|妙蛙种子|hk=奇異種子|フシギダネ|Bulbasaur|Bulbizarre|Bisasam|이상해씨|Бульбазавр|ฟุชิกิดาเนะ|बल्बासॉर|jroma=Fushigidane|kroma=Isanghessi|vi=Fushigidane}}
+{{pokelist/lang|002|妙蛙草||hk=奇異草|フシギソウ|Ivysaur|Herbizarre|Bisaknosp|이상해풀|Айвизавр|ฟุชิกิโซ|आइवीसॉर|jroma=Fushigisou|kroma=Isanghepul|vi=Fushigisou}}
+{{pokelist/lang|003|妙蛙花||hk=奇異花|フシギバナ|Venusaur|Florizarre|Bisaflor|이상해꽃|Венузавр|ฟุชิกิบานะ|वीनासॉर|jroma=Fushigibana|kroma=Isanghekkot|vi=Fushigibana}}
+{{pokelist/lang|004|小火龍|小火龙|ヒトカゲ|Charmander|Salameche|Glumanda|파이리|Чармандер|ฮิโตคาเงะ|चारमैंडर|jroma=Hitokage|kroma=Fairit|vi=Hitokage}}
+{{pokelist/lang|005|火恐龍|火恐龙|リザード|Charmeleon|Reptincel|Glutexo|리자드|Чармелеон|ลิซาร์โดะ|चार्मिलियन|jroma=Lizardo|kroma=Rizard|vi=Lizardo}}
+{{pokelist/lang|006|噴火龍|喷火龙|リザードン|Charizard|Dracaufeu|Glurak|리자몽|Чаризард|ลิซาร์ดอน|चारिज़ार्ड|jroma=Lizardon|kroma=Rizamon|vi=Lizardon}}
+{{pokelist/lang|007|傑尼龜|杰尼龟|hk=車厘龜|ゼニガメ|Squirtle|Carapuce|Schiggy|꼬부기|Сквиртл|เซนิกาเมะ|स्क्वर्टल|jroma=Zenigame|kroma=Kkobugi|vi=Zenigame}}
+{{pokelist/lang|008|卡咪龜|卡咪龟|hk=卡美龜|カメール|Wartortle|Carabaffe|Schillok|어니부기|Вартортл|คาเมล|वॉरटॉर्टल|jroma=Kameil|kroma=Eonibugi|vi=Kameil}}
+{{pokelist/lang|009|水箭龜|水箭龟|カメックス|Blastoise|Tortank|Turtok|거북왕|Бластойз|คาเม็กซ์|ब्लास्टॉइस|jroma=Kamex|kroma=Geobugwang|vi=Kamex}}
+{{pokelist/lang|010|綠毛蟲|绿毛虫|キャタピー|Caterpie|Chenipan|Raupy|캐터피|Катерпи|คาเตอร์ปี|कैटरपी|jroma=Caterpie|kroma=Caterpie|vi=Caterpie}}
+{{pokelist/lang|011|鐵甲蛹|铁甲蛹|hk=鐵甲蟲|トランセル|Metapod|Chrysacier|Safcon|단데기|Метапод|ทรานเซล|मेटापॉड|jroma=Transel|kroma=Tandegi|vi=Transell}}
+{{pokelist/lang|012|巴大蝶||tw-cn=巴大蝴|hk=巴他蝶|バタフリー|Butterfree|Papilusion|Smettbo|버터플|Баттерфри|บัตเตอร์ฟรี|बटरफ़्री|jroma=Butterfree|kroma=Butterfle|vi=Butterfree}}
+{{pokelist/lang|013|獨角蟲|独角虫|ビードル|Weedle|Aspicot|Hornliu|뿔충이|Видл|บีเดิล|वीडल|jroma=Beedle|kroma=Ppulchungi|vi=Beedle}}
+{{pokelist/lang|014|鐵殼蛹|铁壳蛹|tw=鐵殼昆|cn=铁壳昆|コクーン|Kakuna|Coconfort|Kokuna|딱충이|Какуна|โคคูน|ककूना|jroma=Cocoon|kroma=Ttakchungi|vi=Cocoon}}
+{{pokelist/lang|015|大針蜂|大针蜂|スピアー|Beedrill|Dardagnan|Bibor|독침붕|Бидрилл|สเปียร์|बीड्रिल|jroma=Spear|kroma=Tokchimbung|vi=Spear}}
+{{pokelist/lang|016|波波||ポッポ|Pidgey|Roucool|Taubsi|구구|Пиджи|ป็อปโปะ|पिजी|jroma=Poppo|kroma=Gugu|vi=Poppo}}
+{{pokelist/lang|017|比比鳥|比比鸟|ピジョン|Pidgeotto|Roucoups|Tauboga|피죤|Пиджеотто|พีเจียน|पिजियोटो|jroma=Pigeon|jromaold=Pijon|kroma=Pijon|vi=Pigeon}}
+{{pokelist/lang|018|大比鳥|大比鸟|tw=比鵰|cn=比雕|ピジョット|Pidgeot|Roucarnage|Tauboss|피죤투|Пиджеот|พีเจียต|पिजिऑट|jroma=Pigeot|jromaold=Pijotto|kroma=Pijontoo|vi=Pigeot}}
+{{pokelist/lang|019|小拉達|小拉达|hk=小哥達|コラッタ|Rattata|Rattata|Rattfratz|꼬렛|Раттата|โครัตตา|रैटैटा|jroma=Koratta|kroma=Koret|vi=Koratta}}
+{{pokelist/lang|020|拉達|拉达|hk=哥達|ラッタ|Raticate|Rattatac|Rattikarl|레트라|Ратикейт|รัตตา|रैटिकेट|jroma=Ratta|kroma=Retra|vi=Ratta}}
+{{pokelist/lang|021|烈雀||hk=鬼雀|オニスズメ|Spearow|Piafabec|Habitak|깨비참|Спироу|โอนิสึซึเมะ|स्पीयरो|jroma=Onisuzume|kroma=Kebicham|vi=Onisuzume}}
+{{pokelist/lang|022|大嘴雀||hk=魔雀|オニドリル|Fearow|Rapasdepic|Ibitak|깨비드릴조|Фироу|โอนิดริล|फ़ियरो|jroma=Onidrill|kroma=Kebidrillzo|vi=Onidrill}}
+{{pokelist/lang|023|阿柏蛇||アーボ|Ekans|Abo|Rettan|아보|Эканс|อาร์โบ|ऐकंस|jroma=Arbo|kroma=Abo|vi=Arbo}}
+{{pokelist/lang|024|阿柏怪||アーボック|Arbok|Arbok|Arbok|아보크|Арбок|อาร์บอก<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303>[https://th.portal-pokemon.com/topics/game/post_7.html 宝可梦泰文官网]</ref>}}<br>อาร์บ็อก|आरबॉक|jroma=Arbok|kroma=Abok|vi=Arbok}}
+{{pokelist/lang|025|皮卡丘||hk=比卡超|ピカチュウ|Pikachu|Pikachu|Pikachu|피카츄|Пикачу|พิคาชู|पिकाचू|jroma=Pikachu|kroma=Pikachu|vi=Pikachu}}
+{{pokelist/lang|026|雷丘||hk=雷超|ライチュウ|Raichu|Raichu|Raichu|라이츄|Райчу|ไรชู|राइचू|jroma=Raichu|kroma=Raichu|vi=Raichu}}
+{{pokelist/lang|027|穿山鼠||サンド|Sandshrew|Sabelette|Sandan|모래두지|Сэндшрю|แซนด์|सैंडश्रू|jroma=Sand|kroma=Moreduji|vi=Sand}}
+{{pokelist/lang|028|穿山王||サンドパン|Sandslash|Sablaireau|Sandamer|고지|Сэндслэш|แซนด์แพน|सैंडस्लैश|jroma=Sandpan|kroma=Koji|vi=Sandpan}}
+{{pokelist/lang|029|尼多蘭|尼多兰|hk=尼美蘭|ニドラン♀|Nidoran♀|Nidoran♀|Nidoran♀|니드런♀|Нидоран♀|นิโดรัน♀|नीडोरैन ♀|jroma=Nidoran♀|kroma=Nidoran♀|vi=Nidoran♀}}
+{{pokelist/lang|030|尼多娜||hk=尼美蘿|ニドリーナ|Nidorina|Nidorina|Nidorina|니드리나|Нидорина|นิโดรินา|नीडोरिना|jroma=Nidorina|jromaold=Nidoriena|kroma=Nidorina|vi=Nidorina}}
+{{pokelist/lang|031|尼多后||hk=尼美后|ニドクイン|Nidoqueen|Nidoqueen|Nidoqueen|니드퀸|Нидоквин|นิโดควีน|नीडोक्वीन|jroma=Nidoqueen|kroma=Nidoqueen|vi=Nidoqueen}}
+{{pokelist/lang|032|尼多朗||hk=尼多郎|ニドラン♂|Nidoran♂|Nidoran♂|Nidoran♂|니드런♂|Нидоран♂|นิโดรัน♂|नीडोरैन♂|jroma=Nidoran♂|kroma=Nidoran♂|vi=Nidoran♂}}
+{{pokelist/lang|033|尼多力諾|尼多力诺|hk=尼多利|ニドリーノ|Nidorino|Nidorino|Nidorino|니드리노|Нидорино|นิโดริโน|नीडोरिनो|jroma=Nidorino|jromaold=Nidorieno|kroma=Nidorino|vi=Nidorino}}
+{{pokelist/lang|034|尼多王||ニドキング|Nidoking|Nidoking|Nidoking|니드킹|Нидокинг|นิโดคิง|नीडोकिंग|jroma=Nidoking|kroma=Nidoking|vi=Nidoking}}
+{{pokelist/lang|035|皮皮||ピッピ|Clefairy|Melofee|Piepi|삐삐|Клефэйри|ปิปปี|क्लफ़ेरी|jroma=Pippi|kroma=Ppippi|vi=Pippi}}
+{{pokelist/lang|036|皮可西||hk=皮可斯|ピクシー|Clefable|Melodelfe|Pixi|픽시|Клефейбл|ปิคซี|क्लफ़ेबल|jroma=Pixy|jromaold=Pikusie|kroma=Pixy|vi=Pixy}}
+{{pokelist/lang|037|六尾||ロコン|Vulpix|Goupix|Vulpix|식스테일|Валпикс|โรคอน|वलपिक्स|jroma=Rokon|kroma=Sixtail|vi=Rokon}}
+{{pokelist/lang|038|九尾||キュウコン|Ninetales|Feunard|Vulnona|나인테일|Найнтэйлс|คิวคอน|नाइनटेल्स|jroma=Kyukon|kroma=Ninetail|vi=Kyukon}}
+{{pokelist/lang|039|胖丁||hk=波波球|プリン|Jigglypuff|Rondoudou|Pummeluff|푸린|Джигглипафф|พูริน|जिग्लीपफ़|jroma=Purin|kroma=Purin|vi=Purin}}
+{{pokelist/lang|040|胖可丁||hk=肥波球|プクリン|Wigglytuff|Grodoudou|Knuddeluff|푸크린|Вигглитафф|พูคูริน|विग्लीटफ़|jroma=Pukurin|kroma=Pukurin|vi=Pukurin}}
+{{pokelist/lang|041|超音蝠||hk=波音蝠|ズバット|Zubat|Nosferapti|Zubat|주뱃|Зубат|ซูแบท|ज़ूबैट|jroma=Zubat|kroma=Zubat|vi=Zubat}}
+{{pokelist/lang|042|大嘴蝠||hk=大口蝠|ゴルバット|Golbat|Nosferalto|Golbat|골뱃|Голбат|โกลแบท|गोलबैट|jroma=Golbat|kroma=Golbat|vi=Golbat}}
+{{pokelist/lang|043|走路草||hk=行路草|ナゾノクサ|Oddish|Mystherbe|Myrapla|뚜벅쵸|Оддиш|นาโซโนะคุสะ<br>{{tt|↓|官网图鉴}}<br>นาโซโนะคุสะ|ऑडिश|jroma=Nazonokusa|kroma=Ttubeogcho|vi=Nazonokusa}}
+{{pokelist/lang|044|臭臭花||hk=怪味花|クサイハナ|Gloom|Ortide|Duflor|냄새꼬|Глум|คุไซฮานะ|ग्लूम|jroma=Kusaihana|kroma=Naemsaeko|vi=Kusaihana}}
+{{pokelist/lang|045|霸王花||ラフレシア|Vileplume|Rafflesia|Giflor|라플레시아|Вайлплюм|รัฟเฟรเซีย|वाइलप्लूम|jroma=Ruffresia|jromaold=Rafflesia|kroma=Raplresia|vi=Ruffresia}}
+{{pokelist/lang|046|派拉斯||hk=蘑菇蟲|パラス|Paras|Paras|Paras|파라스|Парас|พารัส|पैरस|jroma=Paras|kroma=Paras|vi=Paras}}
+{{pokelist/lang|047|派拉斯特||hk=巨菇蟲|パラセクト|Parasect|Parasect|Parasek|파라섹트|Парасект|พาราเซ็คท์|पैरासेक्ट|jroma=Parasect|kroma=Parasect|vi=Parasect}}
+{{pokelist/lang|048|毛球||hk=毛毛蟲|コンパン|Venonat|Mimitoss|Bluzuk|콘팡|Венонат|คองปัง|वेनोनैट|jroma=Kongpang|kroma=Konpan|vi=Kongpang}}
+{{pokelist/lang|049|摩魯蛾|摩鲁蛾|tw-cn=末入蛾|hk=魔魯風|モルフォン|Venomoth|Aeromite|Omot|도나리|Веномот|มอร์ฟอน|वेनोमॉथ|jroma=Morphon|kroma=Donari|vi=Morphon}}
+{{pokelist/lang|050|地鼠||ディグダ|Diglett|Taupiqueur|Digda|디그다|Диглетт|ดิกดา|डिगलेट|jroma=Digda|kroma=Digda|vi=Digda}}
+{{pokelist/lang|051|三地鼠||hk=三頭地鼠|ダグトリオ|Dugtrio|Triopikeur|Digdri|닥트리오|Дагтрио|ดักทริโอ|डगट्रियो|jroma=Dugtrio|kroma=Daktrio|vi=Dugtrio}}
+{{pokelist/lang|052|喵喵||hk=喵喵怪|ニャース|Meowth|Miaouss|Mauzi|나옹|Мяут|เนียส|म्याउथ|jroma=Nyarth|jromaold=Nyars|kroma=Naong|vi=Nyasu}}
+{{pokelist/lang|053|貓老大|猫老大|hk=高竇貓|ペルシアン|Persian|Persian|Snobilikat|페르시온|Персиан|เปอร์เซียน|पर्शियन|jroma=Persian|kroma=Persion|vi=Persian}}
+{{pokelist/lang|054|可達鴨|可达鸭|hk=傻鴨|コダック|Psyduck|Psykokwak|Enton|고라파덕|Псайдак|โคดัก|साइडक|jroma=Koduck|jromaold=Kodak|kroma=Gorapaduck|vi=Koduck}}
+{{pokelist/lang|055|哥達鴨|哥达鸭|hk=高超鴨|ゴルダック|Golduck|Akwakwak|Entoron|골덕|Голдак|โกลดัก|गोल्डक|jroma=Golduck|jromaold=Golda|kroma=Golduck|vi=Golduck}}
+{{pokelist/lang|056|猴怪||マンキー|Mankey|Ferosinge|Menki|망키|Манки|แมนคี|मैंकी|jroma=Mankey|kroma=Mankey|vi=Mankey}}
+{{pokelist/lang|057|火爆猴|火暴猴|zh=火爆猴|オコリザル|Primeape|Colossinge|Rasaff|성원숭|Праймейп|โอโคริซารุ|प्राइमेप|jroma=Okorizaru|kroma=Seongwonsung|vi=Okorizaru}}
+{{pokelist/lang|058|卡蒂狗||hk=護主犬|ガーディ|Growlithe|Caninos|Fukano|가디|Гроулит|การ์ดี|ग्राउलिथ|jroma=Gardie|kroma=Gadi|vi=Gardie}}
+{{pokelist/lang|059|風速狗|风速狗|hk=奉神犬|ウインディ|Arcanine|Arcanin|Arkani|윈디|Арканайн|วินดี|आर्केनाइन|jroma=Windie|kroma=Windi|vi=Windie}}
+{{pokelist/lang|060|蚊香蝌蚪||ニョロモ|Poliwag|Ptitard|Quapsel|발챙이|Поливаг|เนียวโรโมะ|बैंगचिबि|jroma=Nyoromo|kroma=Balchengi|vi=Nyoromo}}
+{{pokelist/lang|061|蚊香君||zh=蚊香蛙|ニョロゾ|Poliwhirl|Tetarte|Quaputzi|수륙챙이<br>{{tt|↓|益智方块、不可思议迷宫 赤／青、第四世代起}}<br>슈륙챙이|Поливирл|เนียวโรโซ|बैंगचिबिग|jroma=Nyorozo|kroma=Shuryukchengi|vi=Nyorozo}}
+{{pokelist/lang|062|蚊香泳士||tw-cn=快泳蛙|hk=大力蛙|ニョロボン|Poliwrath|Tartard|Quappo|강챙이|Поливрат|เนียวโรบอน|बैंगचिबॉस|jroma=Nyorobon|kroma=Gangchaengi|vi=Nyorobon}}
+{{pokelist/lang|063|凱西|凯西|hk=卡斯|ケーシィ|Abra|Abra|Abra|캐이시|Абра|เคซี|आबरा|jroma=Casey|jromaold=Keisie|kroma=Keisi|vi=Casey}}
+{{pokelist/lang|064|勇基拉||tw-cn=勇吉拉|hk=尤基納|ユンゲラー|Kadabra|Kadabra|Kadabra|윤겔라|Кадабра|ยุนเกเรอร์|काडाबरा|jroma=Yungerer|jromaold=Yungerar|kroma=Yunghelar|vi=Yungerer}}
+{{pokelist/lang|065|胡地||hk=富迪|フーディン|Alakazam|Alakazam|Simsala|후딘|Алаказам|ฟูดิน|आलाकज़ाम|jroma=Foodin|kroma=Fudin|vi=Foodin}}
+{{pokelist/lang|066|腕力||hk=鐵腕|ワンリキー|Machop|Machoc|Machollo|알통몬|Мачоп|วันริกี|मचॉप|jroma=Wanriky|jromaold=Wanrikie|kroma=Altongmon|vi=Wanriky}}
+{{pokelist/lang|067|豪力||hk=大力|ゴーリキー|Machoke|Machopeur|Maschock|근육몬|Мачоук|โกริกี|मचोक|jroma=Goriky|jromaold=Gorikie|kroma=Geunyukmon|vi=Goriky}}
+{{pokelist/lang|068|怪力||カイリキー|Machamp|Mackogneur|Machomei|괴력몬|Мачамп|ไคริกี|मचैम्प|jroma=Kairiky|jromaold=Kairikie|kroma=Goeryeokmon|vi=Kairiky}}
+{{pokelist/lang|069|喇叭芽||マダツボミ|Bellsprout|Chetiflor|Knofensa|모다피|Беллспраут|มาดาซึโบมิ|बेलस्प्राउट|jroma=Madatsubomi|kroma=Modapi|vi=Madatsubomi}}
+{{pokelist/lang|070|口呆花||ウツドン|Weepinbell|Boustiflor|Ultrigaria|우츠동|Випинбелл|อุซึดง|वीपिनबेल|jroma=Utsudon|kroma=Uchudon|vi=Utsudon}}
+{{pokelist/lang|071|大食花||ウツボット|Victreebel|Empiflor|Sarzenia|우츠보트|Виктрибел|อุซึบ็อท|विक्ट्रीबेल|jroma=Utsubot|kroma=Uchubot|vi=Utsubot}}
+{{pokelist/lang|072|瑪瑙水母|玛瑙水母|hk=大眼水母|メノクラゲ|Tentacool|Tentacool|Tentacha|왕눈해|Тентакул|เมโนคุราเกะ|टेंटाकूल|jroma=Menokurage|kroma=Wangnunhe|vi=Menokurage}}
+{{pokelist/lang|073|毒刺水母||hk=多腳水母|ドククラゲ|Tentacruel|Tentacruel|Tentoxa|독파리|Тентакрул|โดคุคุราเกะ|टेंटाक्रूअल|jroma=Dokukurage|kroma=Tokpari|vi=Dokukurage}}
+{{pokelist/lang|074|小拳石||イシツブテ|Geodude|Racaillou|Kleinstein|꼬마돌|Геодуд|อิชิซึบูเตะ|जियोडूड|jroma=Isitsubute|jromaold=Ishitsubute|kroma=Kkomadol|vi=Isitsubute}}
+{{pokelist/lang|075|隆隆石||hk=滾動石|ゴローン|Graveler|Gravalanch|Georok|데구리|Гравелер|โกโลน|ग्रैवलर|jroma=Golone|kroma=Deguri|vi=Golone}}
+{{pokelist/lang|076|隆隆岩||hk=滾動岩|ゴローニャ|Golem|Grolem|Geowaz|딱구리|Голем|โกโลเนีย|गोलेम|jroma=Golonya|kroma=Ttakguri|vi=Golonya}}
+{{pokelist/lang|077|小火馬|小火马|ポニータ|Ponyta|Ponyta|Ponita|포니타|Понита|โพนีตะ|पोनीटा|jroma=Ponyta|kroma=Ponyta|vi=Ponyta}}
+{{pokelist/lang|078|烈焰馬|烈焰马|ギャロップ|Rapidash|Galopa|Gallopa|날쌩마|Рапидаш|แกลลอป<br>{{tt|↓|官网图鉴}}<br>แกลล็อป|रैपिडैश|jroma=Gallop|kroma=Nalssengma|vi=Gallop}}
+{{pokelist/lang|079|呆呆獸|呆呆兽|hk=小呆獸|ヤドン|Slowpoke|Ramoloss|Flegmon|야돈|Слоупок|ยาดง|स्लोपोक|jroma=Yadon|kroma=Yadon|vi=Yadon}}
+{{pokelist/lang|080|呆殼獸|呆壳兽|tw=呆河馬|hk=大呆獸|cn=呆河马|ヤドラン|Slowbro|Flagadoss|Lahmus|야도란|Слоубро|ยาโดรัน|स्लोब्रो|jroma=Yadoran|kroma=Yadonran|vi=Yadoran}}
+{{pokelist/lang|081|小磁怪||コイル|Magnemite|Magneti|Magnetilo|코일|Магнемайт|คอยล์|मैग्नेमाइट|jroma=Coil|kroma=Koil|vi=Coil}}
+{{pokelist/lang|082|三合一磁怪||レアコイル|Magneton|Magneton|Magneton|레어코일|Магнетон|แรคอยล์|मैग्नेटॉन|jroma=Rarecoil|kroma=Rarekoil|vi=Rarecoil}}
+{{pokelist/lang|083|大蔥鴨|大葱鸭|hk=火蔥鴨|カモネギ|Farfetch'd|Canarticho|Porenta|파오리|Фарфетчд|คาโมเนกิ|फ़ारफ़ेच|jroma=Kamonegi|kroma=Paori|vi=Kamonegi}}
+{{pokelist/lang|084|嘟嘟||hk=多多|ドードー|Doduo|Doduo|Dodu|두두|Додуо|โดโด|डोडुओ|jroma=Dodo|kroma=Dudu|vi=Dodo}}
+{{pokelist/lang|085|嘟嘟利||hk=多多利|ドードリオ|Dodrio|Dodrio|Dodri|두트리오|Додрио|โดโดริโอ|डोड्रियो|jroma=Dodorio|kroma=Dutrio|vi=Dodorio}}
+{{pokelist/lang|086|小海獅|小海狮|パウワウ|Seel|Otaria|Jurob|쥬쥬|Сил|พาเวา<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เพาเวา|सीसील|jroma=Pawou|jromaold=Pauwau|kroma=Juju|vi=Pawou}}
+{{pokelist/lang|087|白海獅|白海狮|ジュゴン|Dewgong|Lamantine|Jugong|쥬레곤|Дьюгонг|จูกอน|सीगायगर|jroma=Jugon|kroma=Juregon|vi=Jugon}}
+{{pokelist/lang|088|臭泥||hk=爛泥怪|ベトベター|Grimer|Tadmorv|Sleima|질퍽이|Граймер|เบ็ทเบเตอร์<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}เบโตเบตา|ग्राइमर|jroma=Betbeter|jromaold=Betobetar|kroma=Jilpeogi|vi=Betbeter}}
+{{pokelist/lang|089|臭臭泥||hk=爛泥獸|ベトベトン|Muk|Grotadmorv|Sleimok|질뻐기|Мак|เบ็ทเบตัน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เบโตเบตัน|मक|jroma=Betbeton|jromaold=Betobeton|kroma=Jilppeogi|vi=Betbeton}}
+{{pokelist/lang|090|大舌貝|大舌贝|hk=貝殼怪|シェルダー|Shellder|Kokiyas|Muschas|셀러|Шеллдер|เชลเดอร์|शेल्डर|jroma=Shellder|kroma=Sellor|vi=Shellder}}
+{{pokelist/lang|091|刺甲貝|刺甲贝|tw-hk=鐵甲貝|cn=铁甲贝|パルシェン|Cloyster|Crustabri|Austos|파르셀|Клойстер|พาร์เชน|शेलोपर्ल|jroma=Parshen|kroma=Parsell|vi=Parshen}}
+{{pokelist/lang|092|鬼斯||ゴース|Gastly|Fantominus|Nebulak|고오스|Гастли|โกส|गैस्टली|jroma=Ghos|kroma=Goohs|vi=Ghos}}
+{{pokelist/lang|093|鬼斯通||ゴースト|Haunter|Spectrum|Alpollo|고우스트|Хонтер|โกสท์|हॉन्टर|jroma=Ghost|kroma=Goust|vi=Ghost}}
+{{pokelist/lang|094|耿鬼||ゲンガー|Gengar|Ectoplasma|Gengar|팬텀|Генгар|เก็งกา|गेंगार|jroma=Gangar|jromaold=Gengar|kroma=Penteom|vi=Gangar}}
+{{pokelist/lang|095|大岩蛇||イワーク|Onix|Onix|Onix|롱스톤|Оникс|อิวาร์ค|ऑनिक्स|jroma=Iwark|kroma=Rongston|vi=Iwark}}
+{{pokelist/lang|096|催眠貘||tw-cn=素利普|hk=食夢獸|スリープ|Drowzee|Soporifik|Traumato|슬리프|Драузи|สลีป|ड्राउज़ी|jroma=Sleepe|jromaold=Sleep|kroma=Sllip|vi=Sleepe}}
+{{pokelist/lang|097|引夢貘人|引梦貘人|tw-cn=素利拍|hk=催眠獸|スリーパー|Hypno|Hypnomade|Hypno|슬리퍼|Гипно|สลีปเปอร์|हिपनो|jroma=Sleeper|kroma=Slliper|vi=Sleeper}}
+{{pokelist/lang|098|大鉗蟹|大钳蟹|クラブ|Krabby|Krabby|Krabby|크랩|Крабби|แครบ|क्रैबी|jroma=Crab|kroma=Kreb|vi=Crab}}
+{{pokelist/lang|099|巨鉗蟹|巨钳蟹|キングラー|Kingler|Krabboss|Kingler|킹크랩|Кинглер|คิงเกลอร์|किंगलर|jroma=Kingler|jromaold=Kinglar|kroma=Kingkreb|vi=Kingler}}
+{{pokelist/lang|100|霹靂電球|霹雳电球|tw=雷電球|hk=霹靂蛋|cn=雷电球|ビリリダマ|Voltorb|Voltorbe|Voltobal|찌리리공|Волторб|บิริริดามา|वोल्टॉर्ब|jroma=Biriridama|kroma=Zzililigong|vi=Biriridama}}
+{{pokelist/lang|101|頑皮雷彈|顽皮雷弹|tw=頑皮彈|hk=雷霆蛋|cn=顽皮弹|マルマイン|Electrode|Electrode|Lektrobal|붐볼|Электрод|มารุมายน์|इलेक्ट्रोड|jroma=Marumine|jromaold=Marumain|kroma=Boomball|vi=Marumine}}
+{{pokelist/lang|102|蛋蛋||タマタマ|Exeggcute|Noeunoeuf|Owei|아라리|Эксегкьют|ทามะทามะ|एगोला|jroma=Tamatama|kroma=Arari|vi=Tamatama}}
+{{pokelist/lang|103|椰蛋樹|椰蛋树|hk=椰樹獸|ナッシー|Exeggutor|Noadkoko|Kokowei|나시|Экзегкьютор|นัซซี<br>{{tt|↓|官网图鉴}}<br>นัชชี|नारियोला|jroma=Nassy|jromaold=Nassie|kroma=Nasi|vi=Nassy}}
+{{pokelist/lang|104|卡拉卡拉||tw-cn=可拉可拉|カラカラ|Cubone|Osselait|Tragosso|탕구리|Кьюбон|คาระคาระ|क्यूबोन|jroma=Karakara|kroma=Tangguri|vi=Karakara}}
+{{pokelist/lang|105|嘎啦嘎啦||tw-cn=嘎拉嘎拉|hk=格拉格拉|ガラガラ|Marowak|Ossatueur|Knogga|텅구리|Маровак|การะการะ|मैरोवैक|jroma=Garagara|kroma=Teongguri|vi=Garagara}}
+{{pokelist/lang|106|飛腿郎|飞腿郎|tw-cn=沙瓦郎|hk=沙古拉|サワムラー|Hitmonlee|Kicklee|Kicklee|시라소몬|Хитмонли|ซาวามูลาร์|किकाटैक|jroma=Sawamular|kroma=Sirasomon|vi=Sawamular}}
+{{pokelist/lang|107|快拳郎||tw-cn=艾比郎|hk=比華拉|エビワラー|Hitmonchan|Tygnon|Nockchan|홍수몬|Хитмончан|เอบิวาลาร์|मुक्काटैक|jroma=Ebiwalar|kroma=Hongsoomon|vi=Ebiwalar}}
+{{pokelist/lang|108|大舌頭|大舌头|ベロリンガ|Lickitung|Excelangue|Schlurp|내루미|Ликитанг|เบโรรินกา|लिकिटंग|jroma=Beroringa|kroma=Nerumi|vi=Beroringa}}
+{{pokelist/lang|109|瓦斯彈|瓦斯弹|hk=毒氣丸|ドガース|Koffing|Smogo|Smogon|또가스|Коффинг|โดกาซ|कॉफ़िंग|jroma=Dogars|kroma=Ttogas|vi=Dogars}}
+{{pokelist/lang|110|雙彈瓦斯|双弹瓦斯|hk=毒氣雙子|マタドガス|Weezing|Smogogo|Smogmog|또도가스|Визинг|มาตาโดกัซ|वीज़िंग|jroma=Matadogas|jromaold=Matadogasu|kroma=Ttodogas|vi=Matadogas}}
+{{pokelist/lang|111|獨角犀牛|独角犀牛|tw-hk=鐵甲犀牛|cn=铁甲犀牛|サイホーン|Rhyhorn|Rhinocorne|Rihorn|뿔카노|Райхорн|ไซฮอร์น|राइहॉर्न|jroma=Sihorn|jromaold=Saihorn|kroma=Ppulkano|vi=Sihorn}}
+{{pokelist/lang|112|鑽角犀獸|钻角犀兽|tw-hk=鐵甲暴龍|cn=铁甲暴龙|サイドン|Rhydon|Rhinoferos|Rizeros|코뿌리|Райдон|ไซดอน|राइडॉन|jroma=Sidon|jromaold=Saidon|kroma=Koppuri|vi=Sidon}}
+{{pokelist/lang|113|吉利蛋||ラッキー|Chansey|Leveinard|Chaneira|럭키|Ченси|ลัคกี|चैंसी|jroma=Lucky|kroma=Lucki|vi=Lucky}}
+{{pokelist/lang|114|蔓藤怪||hk=長藤怪|モンジャラ|Tangela|Saquedeneu|Tangela|덩구리<br>{{tt|↓|益智方块、不可思议迷宫 赤／青、第四世代起}}<br>덩쿠리|Тангела|มอนจารา|उलझारा|jroma=Monjara|kroma=Deongkuri|vi=Monjara}}
+{{pokelist/lang|115|袋獸|袋兽|tw=袋龍|cn=袋龙|ガルーラ|Kangaskhan|Kangourex|Kangama|캥카|Кангасхан|การูรา|गारूरामॉन|jroma=Garura|kroma=Kengka|vi=Garura}}
+{{pokelist/lang|116|墨海馬|墨海马|hk=噴墨海馬|タッツー|Horsea|Hypotrempe|Seeper|쏘드라|Хорси|ทัททู|हॉर्सी|jroma=Tattu|kroma=Ssodra|vi=Tattu}}
+{{pokelist/lang|117|海刺龍|海刺龙|hk=飛刺海馬|シードラ|Seadra|Hypocean|Seemon|시드라|Сидра|ซีดรา|सीड्रा|jroma=Seadra|kroma=Seadra|vi=Seadra}}
+{{pokelist/lang|118|角金魚|角金鱼|hk=獨角金魚|トサキント|Goldeen|Poissirene|Goldini|콘치|Голдин|โทซาคินโตะ|गोल्डीन|jroma=Tosakinto|kroma=Konchi|vi=Tosakinto}}
+{{pokelist/lang|119|金魚王|金鱼王|アズマオウ|Seaking|Poissoroy|Golking|왕콘치|Сикинг|อซึมาโอ|सीकिंग|jroma=Azumao|jromaold=Azumaoh|kroma=Wangkonchi|vi=Azumao}}
+{{pokelist/lang|120|海星星||ヒトデマン|Staryu|Stari|Sterndu|별가사리|Старью|ฮิโตเดมัน|स्टारयू|jroma=Hitodeman|kroma=Byulgasari|vi=Hitodeman}}
+{{pokelist/lang|121|寶石海星|宝石海星|スターミー|Starmie|Staross|Starmie|아쿠스타|Старми|สตาร์มี|स्टारमी|jroma=Starmie|kroma=Akusta|vi=Starmie}}
+{{pokelist/lang|122|魔牆人偶|魔墙人偶|tw=吸盤魔偶|hk=吸盤小丑|cn=吸盘魔偶|バリヤード|Mr. Mime|M.Mime|Pantimos|마임맨|Мистер Майм|บาร์เรียด|मिस्टर माइम|jroma=Barrierd|kroma=Maimman|vi=Barrierd}}
+{{pokelist/lang|123|飛天螳螂|飞天螳螂|ストライク|Scyther|Insecateur|Sichlor|스라크|Скайтер|สไตรค์|स्ट्राइकीट|jroma=Strike|kroma=Srak|vi=Strike}}
+{{pokelist/lang|124|迷唇姐||hk=紅唇娃|ルージュラ|Jynx|Lippoutou|Rossana|루주라|Джинкс|รูจูลา|लिपिलिप|jroma=Rougela|kroma=Rujura|vi=Rougela}}
+{{pokelist/lang|125|電擊獸|电击兽|エレブー|Electabuzz|Elektek|Elektek|에레브|Электабазз|เอเลบู|इलेकटिक|jroma=Eleboo|kroma=Elev|vi=Eleboo}}
+{{pokelist/lang|126|鴨嘴火獸|鸭嘴火兽|tw-hk=鴨嘴火龍|cn=鸭嘴火龙|ブーバー|Magmar|Magmar|Magmar|마그마|Магмар|บูเบอร์|मैग्मार|jroma=Boober|kroma=Magmar|vi=Boober}}
+{{pokelist/lang|127|凱羅斯|凯罗斯|tw-cn=大甲|hk=鉗刀甲蟲|カイロス|Pinsir|Scarabrute|Pinsir|쁘사이저|Пинсир|ไคลอส|पिंसर|jroma=Kailios|kroma=Ppeusaizeo|vi=Kailios}}
+{{pokelist/lang|128|肯泰羅|肯泰罗|hk=大隻牛|ケンタロス|Tauros|Tauros|Tauros|켄타로스|Таурос|เคนเทารอส|टॉरोस|jroma=Kentauros|kroma=Kentaros|vi=Kentauros}}
+{{pokelist/lang|129|鯉魚王|鲤鱼王|コイキング|Magikarp|Magicarpe|Karpador|잉어킹|Мэджикарп|คอยคิง|मैजिकार्प|jroma=Koiking|kroma=Ingeoking|vi=Koiking}}
+{{pokelist/lang|130|暴鯉龍|暴鲤龙|hk=鯉魚龍|ギャラドス|Gyarados|Leviator|Garados|갸라도스|Гиарадос|เกียราดอส|गैराडोस|jroma=Gyarados|jromaold=Gyaradosu|kroma=Gyarados|vi=Gyarados}}
+{{pokelist/lang|131|拉普拉斯||tw=乘龍|hk=背背龍|cn=乘龙|ラプラス|Lapras|Lokhlass|Lapras|라프라스|Лапрас|ลาพลาซ|लैप्रस|jroma=Laplace|kroma=Lapras|vi=Lapras}}
+{{pokelist/lang|132|百變怪|百变怪|メタモン|Ditto|Metamorph|Ditto|메타몽|Дитто|เมตามอน|डिट्टो|jroma=Metamon|kroma=Metamong|vi=Metamon}}
+{{pokelist/lang|133|伊布||hk=伊貝|イーブイ|Eevee|Evoli|Evoli|이브이|Иви|อีวุย|ईवी|jroma=Eievui|kroma=Eevee|vi=Eevui}}
+{{pokelist/lang|134|水伊布||tw=水精靈|hk=水伊貝|cn=水精灵|シャワーズ|Vaporeon|Aquali|Aquana|샤미드|Вапореон|ชาวเวอร์ส|नीरीवी|jroma=Showers|kroma=Shamid|vi=Showers}}
+{{pokelist/lang|135|雷伊布||tw=雷精靈|hk=雷伊貝|cn=雷精灵|サンダース|Jolteon|Voltali|Blitza|쥬피썬더|Джолтеон|ธันเดอร์ส|थंडरीवी|jroma=Thunders|kroma=Jupithunder|vi=Thunders}}
+{{pokelist/lang|136|火伊布||tw=火精靈|hk=火伊貝|cn=火精灵|ブースター|Flareon|Pyroli|Flamara|부스터|Флареон|บูสเตอร์|फ़्लेरीवी|jroma=Booster|kroma=Booster|vi=Booster}}
+{{pokelist/lang|137|多邊獸|多边兽|tw=3D龍|hk=立方獸|cn=3D龙|ポリゴン|Porygon|Porygon|Porygon|폴리곤|Поригон|โพรีกอน|पोरिगॉन|jroma=Porygon|kroma=Porygon|vi=Porygon}}
+{{pokelist/lang|138|菊石獸|菊石兽|オムナイト|Omanyte|Amonita|Amonitas|암나이트|Оманайт|ออมไนต์|ऑमानाइट|jroma=Omnite|jromaold=Omuknight|kroma=Amnait|vi=Omnite}}
+{{pokelist/lang|139|多刺菊石獸|多刺菊石兽|オムスター|Omastar|Amonistar|Amoroso|암스타|Омастар|ออมสตาร์|ऑमास्टार|jroma=Omstar|jromaold=Omustar|kroma=Amsta|vi=Omstar}}
+{{pokelist/lang|140|化石盔||hk=萬年蟲|カブト|Kabuto|Kabuto|Kabuto|투구|Кабуто|คาบูโตะ|कबूटो|jroma=Kabuto|kroma=Toogu|vi=Kabuto}}
+{{pokelist/lang|141|鐮刀盔|镰刀盔|hk=鐮刀蟲|カブトプス|Kabutops|Kabutops|Kabutops|투구푸스|Кабутопс|คาบูท็อปส์|कबूटॉप्स|jroma=Kabutops|jromaold=Kabutopusu|kroma=Tooguphus|vi=Kabutops}}
+{{pokelist/lang|142|化石翼龍|化石翼龙|hk=化石飛龍|プテラ|Aerodactyl|Ptera|Aerodactyl|프테라|Аэродактиль|พเทอรา|ऐरोडैक्टिल|jroma=Ptera|kroma=Ptera|vi=Ptera}}
+{{pokelist/lang|143|卡比獸|卡比兽|カビゴン|Snorlax|Ronflex|Relaxo|잠만보|Снорлакс|คาบิกอน|स्नोरलैक्स|jroma=Kabigon|kroma=Jammanbo|vi=Kabigon}}
+{{pokelist/lang|144|急凍鳥|急冻鸟|フリーザー|Articuno|Artikodin|Arktos|프리져|Артикуно|ฟรีเซอร์|आर्टिकूनो|jroma=Freezer|kroma=Freeser|vi=Freezer}}
+{{pokelist/lang|145|閃電鳥|闪电鸟|hk=雷鳥|サンダー|Zapdos|Electhor|Zapdos|썬더|Запдос|ธันเดอร์|ज़ैपडोस|jroma=Thunder|kroma=Sunder|vi=Thunder}}
+{{pokelist/lang|146|火焰鳥|火焰鸟|hk=火鳥|ファイヤー|Moltres|Sulfura|Lavados|파이어|Молтрес|ไฟเยอร์|मोल्ट्रेस|jroma=Fire|kroma=Faier|vi=Fire}}
+{{pokelist/lang|147|迷你龍|迷你龙|ミニリュウ|Dratini|Minidraco|Dratini|미뇽|Дратини|มินิริว|ड्रटिनी|jroma=Miniryu|kroma=Minyong|vi=Miniryu}}
+{{pokelist/lang|148|哈克龍|哈克龙|hk=哈古龍|ハクリュー|Dragonair|Draco|Dragonir|신뇽|Драгонэйр|ฮาคุริว|ड्रैगनेयर|jroma=Hakuryu|kroma=Sinnyong|vi=Hakuryu}}
+{{pokelist/lang|149|快龍|快龙|hk=啟暴龍|カイリュー|Dragonite|Dracolosse|Dragoran|망나뇽|Драгонайт|ไคริว|ड्रैगनाइट|jroma=Kairyu|kroma=Mangnanyong|vi=Kairyu}}
+{{pokelist/lang|150|超夢|超梦|hk=超夢夢|ミュウツー|Mewtwo|Mewtwo|Mewtu|뮤츠|Мьюту|มิวทู|म्यूटू|jroma=Mewtwo|kroma=Mewtwo|vi=Mewtwo}}
+{{pokelist/lang|151|夢幻|梦幻|hk=夢夢|ミュウ|Mew|Mew|Mew|뮤|Мью|มิว|म्यू|jroma=Mew|kroma=Mew|vi=Mew}}
+|-
+| colspan="17" |
+===<span class="t-城都">'''[[第二世代]]'''</span>===
+{{pokelist/lang|152|菊草葉|菊草叶|チコリータ|Chikorita|Germignon|Endivie|치코리타|Чикорита|จิโคริตา|चिकोरिटा|jroma=Chicorita|kroma=Chikorita|vi=Chicorita}}
+{{pokelist/lang|153|月桂葉|月桂叶|ベイリーフ|Bayleef|Macronium|Lorblatt|베이리프|Бэйлиф|เบย์ลีฟ|बेलीफ़|jroma=Bayleaf|kroma=Bayleef|vi=Bayleaf}}
+{{pokelist/lang|154|大竺葵||zh=大菊花|メガニウム|Meganium|Meganium|Meganie|메가니움|Меганиум|เมกาเนียม|मैगेनियम|jroma=Meganium|kroma=Meganium|vi=Meganium}}
+{{pokelist/lang|155|火球鼠||ヒノアラシ|Cyndaquil|Hericendre|Feurigel|브케인|Синдаквил|ฮิโนอาราชิ|सुइगार|jroma=Hinoarashi|kroma=Beukein|vi=Hinoarashi}}
+{{pokelist/lang|156|火岩鼠||マグマラシ|Quilava|Feurisson|Igelavar|마그케인|Квилава|แม็กมาราชิ|सुइलावा|jroma=Magmarashi|kroma=Mageukein|vi=Magmarashi}}
+{{pokelist/lang|157|火爆獸|火暴兽|tw-hk=火暴獸|バクフーン|Typhlosion|Typhlosion|Tornupto|블레이범|Тайфложн|แบ็กฟูน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>บาคุฟูน|विसफ़ान|jroma=Bakphoon|kroma=Bleibeom|vi=Bakphoon}}
+{{pokelist/lang|158|小鋸鱷|小锯鳄|ワニノコ|Totodile|Kaiminus|Karnimani|리아코|Тотодайл|วานิโนโกะ|नन्हामच्छ|jroma=Waninoko|kroma=Liako|vi=Waninoko}}
+{{pokelist/lang|159|藍鱷|蓝鳄|アリゲイツ|Croconaw|Crocrodil|Tyracroc|엘리게이|Кроконав|อัลลิเกต|क्रोकोमच्छ|jroma=Alligates|kroma=Elligei|vi=Alligates}}
+{{pokelist/lang|160|大力鱷|大力鳄|オーダイル|Feraligatr|Aligatueur|Impergator|장크로다일|Фералигейтор|ออไดล์|महामच्छ|jroma=Ordile|kroma=Jangkrodail|vi=Ordile}}
+{{pokelist/lang|161|尾立||オタチ|Sentret|Fouinette|Wiesor|꼬리선|Сентрет|โอทาจิ|नेवरी|jroma=Otachi|kroma=Kkoriseon|vi=Otachi}}
+{{pokelist/lang|162|大尾立||オオタチ|Furret|Fouinar|Wiesenior|다꼬리|Фуррет|โอโอทาจิ|फ़रबिला|jroma=Ootachi|kroma=Dakkori|vi=Ootachi}}
+{{pokelist/lang|163|咕咕||ホーホー|Hoothoot|Hoothoot|Hoothoot|부우부|Хутхут|โฮโฮ|उल्लूल|jroma=Hoho|kroma=Buubu|vi=Hoho}}
+{{pokelist/lang|164|貓頭夜鷹|猫头夜鹰|ヨルノズク|Noctowl|Noarfang|Noctuh|야부엉|Ноктоул|โยรุโนะซึคุ|निशाउल|jroma=Yorunozuku|kroma=Yabueong|vi=Yorunozuku}}
+{{pokelist/lang|165|芭瓢蟲|芭瓢虫|レディバ|Ledyba|Coxy|Ledyba|레디바|Ледиба|เรดิบา|लेडिबा|jroma=Rediba|kroma=Ledyba|vi=Rediba}}
+{{pokelist/lang|166|安瓢蟲|安瓢虫|レディアン|Ledian|Coxyclaque|Ledian|레디안|Ледиан|เรเดียน|लेडियन|jroma=Redian|kroma=Ledian|vi=Redian}}
+{{pokelist/lang|167|圓絲蛛|圆丝蛛|tw-hk=線球|cn=线球|イトマル|Spinarak|Mimigal|Webarak|페이검|Спинарак|อิโตมารุ|रेशमक|jroma=Itomaru|kroma=Peigeom|vi=Itomaru}}
+{{pokelist/lang|168|阿利多斯||アリアドス|Ariados|Migalos|Ariados|아리아도스|Ариадос|อาริอาโดส|थ्रेडोमक|jroma=Ariados|kroma=Ariados|vi=Ariados}}
+{{pokelist/lang|169|叉字蝠||クロバット|Crobat|Nostenfer|Iksbat|크로뱃|Кробат|โครแบท|क्रोबैट|jroma=Crobat|kroma=Crobat|vi=Crobat}}
+{{pokelist/lang|170|燈籠魚|灯笼鱼|チョンチー|Chinchou|Loupio|Lampi|초라기|Чинчоу|ชอนชี|लालटून|jroma=Chonchie|kroma=Choragi|vi=Chonchie}}
+{{pokelist/lang|171|電燈怪|电灯怪|ランターン|Lanturn|Lanturn|Lanturn|랜턴|Лантурн|แลนเทอร์น|लालटाना|jroma=Lantern|kroma=Lanturn|vi=Lantern}}
+{{pokelist/lang|172|皮丘||hk=比超|ピチュー|Pichu|Pichu|Pichu|피츄|Пичу|พิชู|पिचू|jroma=Pichu|kroma=Pichu|vi=Pichu}}
+{{pokelist/lang|173|皮寶寶|皮宝宝|ピィ|Cleffa|Melo|Pii|삐|Клеффа|ปี|क्लेफ़ा|jroma=Py|kroma=Ppi|vi=Py}}
+{{pokelist/lang|174|寶寶丁|宝宝丁|hk=小波球|ププリン|Igglybuff|Toudoudou|Fluffeluff|푸푸린|Игглибафф|พูพูริน|इग्लीबफ़|jroma=Pupurin|kroma=Pupurin|vi=Pupurin}}
+{{pokelist/lang|175|波克比||hk=小刺蛋|トゲピー|Togepi|Togepi|Togepi|토게피|Тогэпи|โทเกปี|टोगेपी|jroma=Togepy|kroma=Togepi|vi=Togepy}}
+{{pokelist/lang|176|波克基古||トゲチック|Togetic|Togetic|Togetic|토게틱|Тогэтик|โทเกชิก|टोगेटिक|jroma=Togechick|kroma=Togetic|vi=Togechick}}
+{{pokelist/lang|177|天然雀||ネイティ|Natu|Natu|Natu|네이티|Нату|เนที|नेचिची|jroma=Naty|kroma=Neiti|vi=Naty}}
+{{pokelist/lang|178|天然鳥|天然鸟|ネイティオ|Xatu|Xatu|Xatu|네이티오|Ксату|เนทิโอ|नेचियामी|jroma=Natio|kroma=Neitio|vi=Natio}}
+{{pokelist/lang|179|咩利羊||メリープ|Mareep|Wattouat|Voltilamm|메리프|Марип|เมรีป|मेषीप|jroma=Merriep|kroma=Meleep|vi=Meripu}}
+{{pokelist/lang|180|茸茸羊||zh=綿綿|モココ|Flaaffy|Lainergie|Waaty|보송송|Флааффи|โมโคโค|वोल्टून|jroma=Mokoko|kroma=Bosongsong|vi=Mokoko}}
+{{pokelist/lang|181|電龍|电龙|デンリュウ|Ampharos|Pharamp|Ampharos|전룡|Амфарос|เด็นริว|ड्रैगली|jroma=Denryu|kroma=Jeonryong|vi=Denryu}}
+{{pokelist/lang|182|美麗花|美丽花|キレイハナ|Bellossom|Joliflor|Blubella|아르코|Беллосом|คิเรอิฮานะ|नासूम|jroma=Kireihana|kroma=Areuko|vi=Kireihana}}
+{{pokelist/lang|183|瑪力露|玛力露|hk=馬利露|マリル|Marill|Marill|Marill|마릴|Мэрилл|มาริล|बॉलबी|jroma=Maril|kroma=Marill|vi=Maril}}
+{{pokelist/lang|184|瑪力露麗|玛力露丽|hk=馬利露麗|マリルリ|Azumarill|Azumarill|Azumarill|마릴리|Азумарилл|มาริลลิ|अम्बॉल|jroma=Marilli|kroma=Marilly|vi=Marilli}}
+{{pokelist/lang|185|樹才怪|树才怪|tw-hk=胡說樹|cn=胡说树|ウソッキー|Sudowoodo|Simularbre|Mogelbaum|꼬지모|Судовуду|อุซกกี|नकलिट्री|jroma=Usokkie|kroma=Kkojimo|vi=Usokkie}}
+{{pokelist/lang|186|蚊香蛙皇||zh=牛蛙君|ニョロトノ|Politoed|Tarpaud|Quaxo|왕구리|Политоед|นิวโรโทโน<br>{{tt|↓|2022年7月7日宣布<ref name = 泰2207>[https://th.portal-pokemon.com/topics/game/post_6.html 宝可梦泰文官网]</ref>}}<br>เนียวโรโทโนะ|बैंगचीकिंग|jroma=Nyorotono|kroma=Wangguri|vi=Nyorotono}}
+{{pokelist/lang|187|毽子草||ハネッコ|Hoppip|Granivol|Hoppspross|통통코|Хоппип|ฮาเน็กโกะ|बीजम्प|jroma=Hanecco|kroma=Tongtongko|vi=Hanecco}}
+{{pokelist/lang|188|毽子花||ポポッコ|Skiploom|Floravol|Hubelupf|두코|Скиплум|โพพ็อกโกะ|पंखुली|jroma=Popocco|kroma=Duko|vi=Popocco}}
+{{pokelist/lang|189|毽子棉||tw-hk=毽子綿|cn=毽子棉|ワタッコ|Jumpluff|Cotovol|Papungha|솜솜코|Джамплафф|วาทักโกะ|रुईफ़्ली|jroma=Watacco|kroma=Somsomko|vi=Watacco}}
+{{pokelist/lang|190|長尾怪手|长尾怪手|エイパム|Aipom|Capumain|Griffel|에이팜|Эйпом|เอย์แพม|हापी|jroma=Eipam|kroma=Eipam|vi=Eipam}}
+{{pokelist/lang|191|向日種子|向日种子|ヒマナッツ|Sunkern|Tournegrin|Sonnkern|해너츠|Санкерн|ฮิมานัทส์|नटमुखी|jroma=Himanuts|kroma=Haenuts|vi=Himanuts}}
+{{pokelist/lang|192|向日花怪||キマワリ|Sunflora|Heliatronc|Sonnflora|해루미|Санфлора|คิมาวาริ|खुशमुखी|jroma=Kimawari|kroma=Haerumi|vi=Kimawari}}
+{{pokelist/lang|193|蜻蜻蜓||tw-hk=陽陽瑪|cn=阳阳玛|ヤンヤンマ|Yanma|Yanma|Yanma|왕자리|Янма|ยันยันมา|हेलीकीट|jroma=Yanyanma|kroma=Wangjari|vi=Yanyanma}}
+{{pokelist/lang|194|烏波|乌波|ウパー|Wooper|Axoloto|Felino|우파|Вупер|อูปา|वूपर|jroma=Upah|kroma=Woopa|vi=Upah}}
+{{pokelist/lang|195|沼王||ヌオー|Quagsire|Maraiste|Morlord|누오|Квагсайр|นูโอ|दलदलॉर्ड|jroma=Nuoh|kroma=Nuo|vi=Nuoh}}
+{{pokelist/lang|196|太陽伊布|太阳伊布|tw=太陽精靈|hk=太陽伊貝|cn=太阳精灵|エーフィ|Espeon|Mentali|Psiana|에브이|Эспеон|เอฟี|मनिवी|jroma=Eifie|kroma=Ebeui|vi=Eifie}}
+{{pokelist/lang|197|月亮伊布||tw=月精靈|hk=月伊貝|cn=月精灵|ブラッキー|Umbreon|Noctali|Nachtara|블래키|Амбреон|แบล็กกี|डार्कीवी|jroma=Bracky|jromaold=Blacky|kroma=Blacky|vi=Blacky}}
+{{pokelist/lang|198|黑暗鴉|黑暗鸦|ヤミカラス|Murkrow|Cornebre|Kramurx|니로우|Муркроу|ยามิคาราซึ|कालक्रो|jroma=Yamikarasu|kroma=Nirou|vi=Yamikarasu}}
+{{pokelist/lang|199|呆呆王||tw-hk=河馬王|cn=河马王|ヤドキング|Slowking|Roigada|Laschoking|야도킹|Слоукинг|ยาโดคิง|स्लोकिंग|jroma=Yadoking|kroma=Yadoking|vi=Yadoking}}
+{{pokelist/lang|200|夢妖|梦妖|ムウマ|Misdreavus|Feuforeve|Traunfugil|무우마|Мисдривус|มูมา|शरारीम|jroma=Muma|kroma=Muuma|vi=Muma}}
+{{pokelist/lang|201|未知圖騰|未知图腾|アンノーン|Unown|Zarbi|Icognito|안농|Аноун|อันโนน|नामालूम|jroma=Unknown|kroma=Annown|vi=Unknown}}
+{{pokelist/lang|202|果然翁||ソーナンス|Wobbuffet|Qulbutoke|Woingenau|마자용|Воббаффет|โซนานส์|सचिमुची|jroma=Sonans|kroma=Mazayong|vi=Sonans}}
+{{pokelist/lang|203|麒麟奇||キリンリキ|Girafarig|Girafarig|Girafarig|키링키|Жирафариг|คิรินริกิ|जिराफ़िरा|jroma=Kirinriki|kroma=Kilingki|vi=Kirinriki}}
+{{pokelist/lang|204|榛果球||クヌギダマ|Pineco|Pomdepic|Tannza|피콘|Пайнеко|คุนุกิดามะ|पाइनोला|jroma=Kunugidama|kroma=Pikon|vi=Kunugidama}}
+{{pokelist/lang|205|佛烈托斯||フォレトス|Forretress|Foretress|Forstellka|쏘콘|Форретресс|ฟอเรทอส|जंकिला|jroma=Foretos|kroma=Ssokon|vi=Foretos}}
+{{pokelist/lang|206|土龍弟弟|土龙弟弟|ノコッチ|Dunsparce|Insolourdo|Dummisel|노고치|Данспарс|โนก็อจจิ|विरीरेंग|jroma=Nokocchi|kroma=Nogochi|vi=Nokocchi}}
+{{pokelist/lang|207|天蠍|天蝎|グライガー|Gligar|Scorplane|Skorgla|글라이거|Глайгар|ไกลกา|ग्लाइडंक|jroma=Gliger|kroma=Glaiger|vi=Gliger}}
+{{pokelist/lang|208|大鋼蛇|大钢蛇|ハガネール|Steelix|Steelix|Stahlos|강철톤|Стиликс|ฮากาเนล|स्टीलिक्स|jroma=Haganeil|kroma=Gangcheolton|vi=Haganeil}}
+{{pokelist/lang|209|布魯|布鲁|tw=布盧|cn=布卢|ブルー|Snubbull|Snubbull|Snubbull|블루|Снаббулл|บูล|बुलवान|jroma=Bulu|kroma=Bullu|vi=Bulu}}
+{{pokelist/lang|210|布魯皇|布鲁皇|tw=布盧皇|cn=布卢皇|グランブル|Granbull|Granbull|Granbull|그랑블루|Грэнбулл|แกรนบูล|बुलडोज|jroma=Granbulu|kroma=Granbullu|vi=Granbulu}}
+{{pokelist/lang|211|千針魚|千针鱼|ハリーセン|Qwilfish|Qwilfish|Baldorfish|침바루|Квилфиш|ฮารีเซน|सुईफ़िश|jroma=Harysen|kroma=Chimbaru|vi=Harysen}}
+{{pokelist/lang|212|巨鉗螳螂|巨钳螳螂|ハッサム|Scizor|Cizayox|Scherox|핫삼|Сизор|ฮัซซัม|सिज़राथ|jroma=Hassam|kroma=Hatsam|vi=Hassam}}
+{{pokelist/lang|213|壺壺|壶壶|ツボツボ|Shuckle|Caratroc|Pottrott|단단지|Шакл|ซึโบซึโบะ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>สึโบสึโบะ|शेलसीप|jroma=Tsubotsubo|kroma=Dandanji|vi=Tsubotsubo}}
+{{pokelist/lang|214|赫拉克羅斯|赫拉克罗斯|ヘラクロス|Heracross|Scarhino|Skaraborn|헤라크로스|Геракросс|เฮราครอส|हेराक्रॉस|jroma=Heracros|kroma=Heracross|vi=Heracros}}
+{{pokelist/lang|215|狃拉||ニューラ|Sneasel|Farfuret|Sniebel|포푸니|Снизел|นิวลา|चोरीला|jroma=Nyula|kroma=Popuni|vi=Nyula}}
+{{pokelist/lang|216|熊寶寶|熊宝宝|ヒメグマ|Teddiursa|Teddiursa|Teddiursa|깜지곰|Теддиурса|ฮิเมกุมะ|टेडीलू|jroma=Himeguma|kroma=Kkamjigom|vi=Himeguma}}
+{{pokelist/lang|217|圈圈熊||リングマ|Ursaring|Ursaring|Ursaring|링곰|Урсаринг|ริงกุมะ|भालूरिन|jroma=Ringuma|kroma=Ringgom|vi=Ringuma}}
+{{pokelist/lang|218|熔岩蟲|熔岩虫|マグマッグ|Slugma|Limagma|Schneckmag|마그마그|Слагма|มักแม็ก|स्लगमा|jroma=Magmag|kroma=Magmag|vi=Magmag}}
+{{pokelist/lang|219|熔岩蝸牛|熔岩蜗牛|マグカルゴ|Magcargo|Volcaropod|Magcargo|마그카르고|Магкарго|มักคาร์โก|मैकारगो|jroma=Magcargot|kroma=Magcargo|vi=Magcargot}}
+{{pokelist/lang|220|小山豬|小山猪|ウリムー|Swinub|Marcacrin|Quiekel|꾸꾸리|Свинуб|อุริมู|शुअरबी|jroma=Urimoo|kroma=Kkukkuri|vi=Urimoo}}
+{{pokelist/lang|221|長毛豬|长毛猪|イノムー|Piloswine|Cochignon|Keifel|메꾸리|Пилосвайн|อิโนมู|फ़रशूअर|jroma=Inomoo|kroma=Mekkuri|vi=Inomoo}}
+{{pokelist/lang|222|太陽珊瑚|太阳珊瑚|サニーゴ|Corsola|Corayon|Corasonn|코산호|Корсола|ซันนีโก|हसमुंगा|jroma=Sunnygo|kroma=Kosanho|vi=Sunnygo}}
+{{pokelist/lang|223|鐵炮魚|铁炮鱼|テッポウオ|Remoraid|Remoraid|Remoraid|총어|Реморэйд|เทปโปโอ|मीनगन|jroma=Teppouo|kroma=Chongeo|vi=Teppouo}}
+{{pokelist/lang|224|章魚桶|章鱼桶|オクタン|Octillery|Octillery|Octillery|대포무노|Октиллери|ออคตัน|ऑक्टोप|jroma=Okutank|kroma=Daepomuno|vi=Okutank}}
+{{pokelist/lang|225|信使鳥|信使鸟|デリバード|Delibird|Cadoizo|Botogel|딜리버드|Делибёрд|เดลิเบิร์ด|डेलिबर्ड|jroma=Delibird|kroma=Delibird|vi=Delibird}}
+{{pokelist/lang|226|巨翅飛魚|巨翅飞鱼|マンタイン|Mantine|Demanta|Mantax|만타인|Мантайн|แมนไทน์|मैन्टागर|jroma=Mantain|kroma=Mantine|vi=Mantain}}
+{{pokelist/lang|227|盔甲鳥|盔甲鸟|エアームド|Skarmory|Airmure|Panzaeron|무장조|Скармори|แอร์มุโด|आकार्मर|jroma=Airmd|kroma=Mujangjo|vi=Airmd}}
+{{pokelist/lang|228|戴魯比|戴鲁比|デルビル|Houndour|Malosse|Hunduster|델빌|Хандор|เดลวิล|डैवान|jroma=Delvil|kroma=Delvil|vi=Delvil}}
+{{pokelist/lang|229|黑魯加|黑鲁加|ヘルガー|Houndoom|Demolosse|Hundemon|헬가|Хандум|เฮลการ์|डीश्वान|jroma=Hellgar|kroma=Helga|vi=Hellgar}}
+{{pokelist/lang|230|刺龍王|刺龙王|hk=魚龍王|キングドラ|Kingdra|Hyporoi|Seedraking|킹드라|Кингдра|คิงดรา|किंगड्रा|jroma=Kingdra|kroma=Kingdra|vi=Kingdra}}
+{{pokelist/lang|231|小小象||ゴマゾウ|Phanpy|Phanpy|Phanpy|코코리|Фэнпи|โกมาโซ|नन्हाथी|jroma=Gomazou|kroma=Kokori|vi=Gomazou}}
+{{pokelist/lang|232|頓甲|顿甲|hk=冬凡|ドンファン|Donphan|Donphan|Donphan|코리갑|Донфэн|ดอนแฟน|डॉनागज|jroma=Donfan|kroma=Korigap|vi=Donfan}}
+{{pokelist/lang|233|多邊獸Ⅱ|多边兽Ⅱ<br>{{tt|↓|2020年3月23日宣布<ref name = 简2003>[https://weibo.com/6305628151/IzXrgDmEv?type=comment 宝可梦官方微博]</ref>}}<br>多边兽2型|tw=3D龍II|hk=立方獸II|cn=3D龙II|ポリゴン２|Porygon2|Porygon2|Porygon2|폴리곤2|Поригон-2|โพรีกอน2|पोरिगॉन2|jroma=Porygon2|kroma=Porygon2|vi=Porygon2}}
+{{pokelist/lang|234|驚角鹿|惊角鹿|オドシシ|Stantler|Cerfrousse|Damhirplex|노라키|Стантлер|โอโดชิชิ|बाराडीरा|jroma=Odoshishi|kroma=Noraki|vi=Odoshishi}}
+{{pokelist/lang|235|圖圖犬|图图犬|ドーブル|Smeargle|Queulorior|Farbeagle|루브도|Смиргл|โดเบิล|रंगकुकुर|jroma=Doble|kroma=Rubeudo|vi=Doble}}
+{{pokelist/lang|236|無畏小子|无畏小子|tw-hk=巴爾郎|cn=巴尔郎|バルキー|Tyrogue|Debugant|Rabauz|배루키|Тайрог|บัลกี|फ़ाइटनौ|jroma=Balkie|kroma=Baeruki|vi=Balkie}}
+{{pokelist/lang|237|戰舞郎|战舞郎|zh=柯波朗|カポエラー|Hitmontop|Kapoera|Kapoera|카포에라|Хитмонтоп|คาโพเอลาร์|लट्टूटैक|jroma=Kapoerer|kroma=Kapoera|vi=Kapoerer}}
+{{pokelist/lang|238|迷唇娃||ムチュール|Smoochum|Lippouti|Kussilla|뽀뽀라|Смучум|มุจูล|चूमम|jroma=Muchul|kroma=Ppoppora|vi=Muchul}}
+{{pokelist/lang|239|電擊怪|电击怪|エレキッド|Elekid|Elekid|Elekid|에레키드|Элекид|เอเลคิด|इलेकचा|jroma=Elekid|kroma=Elekid|vi=Elekid}}
+{{pokelist/lang|240|鴨嘴寶寶|鸭嘴宝宝|tw-hk=小鴨嘴龍|cn=小鸭嘴龙|ブビィ|Magby|Magby|Magby|마그비|Магби|บูบี|शुमैग|jroma=Buby|kroma=Magby|vi=Buby}}
+{{pokelist/lang|241|大奶罐||ミルタンク|Miltank|Ecremeuh|Miltank|밀탱크|Милтанк|มิลแทงค์|मिलटैंक|jroma=Miltank|kroma=Miltank|vi=Miltank}}
+{{pokelist/lang|242|幸福蛋||ハピナス|Blissey|Leuphorie|Heiteira|해피나스|Блисси|แฮปปีนาส|ब्लिसी|jroma=Happinas|kroma=Happynus|vi=Happinas}}
+{{pokelist/lang|243|雷公||ライコウ|Raikou|Raikou|Raikou|라이코|Райку|ไรโค|राइको|jroma=Raikou|kroma=Raikou|vi=Raikou}}
+{{pokelist/lang|244|炎帝||エンテイ|Entei|Entei|Entei|앤테이|Энтей|เอ็นเต|एंटेइ|jroma=Entei|kroma=Entei|vi=Entei}}
+{{pokelist/lang|245|水君||スイクン|Suicune|Suicune|Suicune|스이쿤|Суикун|ซุยคูน|सुइकून|jroma=Suicune|kroma=Suicune|vi=Suicune}}
+{{pokelist/lang|246|幼基拉斯||zh=由基拉|ヨーギラス|Larvitar|Embrylex|Larvitar|애버라스|Ларвитар|โยกิราส|लारवार|jroma=Yogiras|kroma=Aebeoras|vi=Yogiras}}
+{{pokelist/lang|247|沙基拉斯||zh=沙基拉|サナギラス|Pupitar|Ymphect|Pupitar|데기라스|Пьюпитар|ซานากิราส|कोषकिटार|jroma=Sanagiras|kroma=Degiras|vi=Sanagiras}}
+{{pokelist/lang|248|班基拉斯||zh=班吉拉|バンギラス|Tyranitar|Tyranocif|Despotar|마기라스|Тиранитар|บันกิราส|आक्रमार|jroma=Bangiras|kroma=Magiras|vi=Bangirasu}}
+{{pokelist/lang|249|洛奇亞|洛奇亚|hk=利基亞|ルギア|Lugia|Lugia|Lugia|루기아|Лугиа|ลูเกีย|लूगिया|jroma=Lugia|kroma=Rugia|vi=Lugia}}
+{{pokelist/lang|250|鳳王|凤王|hk=鳳凰|ホウオウ|Ho-Oh|Ho-Oh|Ho-Oh|칠색조|Хо-Ох|โฮโอ|हो-ओह|jroma=Houou|kroma=Chilsaeckjo|vi=Houou}}
+{{pokelist/lang|251|時拉比|时拉比|zh=雪拉比|セレビィ|Celebi|Celebi|Celebi|세레비|Селеби|เซเลบี|सेलेबी|jroma=Celebi|kroma=Celebi|vi=Celebi}}
+|-
+|colspan="17"|
+===<span class="t-丰缘">'''[[第三世代]]'''</span>===
+{{pokelist/lang|252|木守宮|木守宫|キモリ|Treecko|Arcko|Geckarbor|나무지기|Трико|คิโมริ|ट्रीकली|jroma=Kimori|kroma=Namujigi|vi=Kimori}}
+{{pokelist/lang|253|森林蜥蜴||ジュプトル|Grovyle|Massko|Reptain|나무돌이|Гровайл|จุปไทล์|व्रिकली|jroma=Juptile|kroma=Namudori|vi=Juptile}}
+{{pokelist/lang|254|蜥蜴王||ジュカイン|Sceptile|Jungko|Gewaldro|나무킹|Септайл|จูไคน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>จูไคน์|जंगलीज़ार्ड|jroma=Jukain|kroma=Namuking|vi=Jukain}}
+{{pokelist/lang|255|火稚雞|火稚鸡|アチャモ|Torchic|Poussifeu|Flemmli|아차모|Торчик|อาชาโม|आकुक्कु|jroma=Achamo|kroma=Achamo|vi=Achamo}}
+{{pokelist/lang|256|力壯雞|力壮鸡|ワカシャモ|Combusken|Galifeu|Jungglut|영치코|Комбаскен|วาคาชาโม|युवाकुक्कु|jroma=Wakasyamo|kroma=Youngchiko|vi=Wakashamo}}
+{{pokelist/lang|257|火焰雞|火焰鸡|バシャーモ|Blaziken|Brasegali|Lohgock|번치코|Блейзикен|บาชาโม|गाराकुकु|jroma=Bursyamo|kroma=Bunchiko|vi=Burshamo}}
+{{pokelist/lang|258|水躍魚|水跃鱼|ミズゴロウ|Mudkip|Gobou|Hydropi|물짱이|Мадкип|มิซึโกโร|पंकबु|jroma=Mizugorou|kroma=Muljjangi|vi=Mizugrou}}
+{{pokelist/lang|259|沼躍魚|沼跃鱼|ヌマクロー|Marshtomp|Flobio|Moorabbel|늪짱이|Марштомп|นูมาโคร|पंक्रॉल|jroma=Numacraw|kroma=Nupjjangi|vi=Numacraw}}
+{{pokelist/lang|260|巨沼怪||ラグラージ|Swampert|Laggron|Sumpex|대짱이|Свамперт|ลากลาจ|विक्रायगर|jroma=Laglarge|kroma=Daejjangi|vi=Laglarge}}
+{{pokelist/lang|261|土狼犬||ポチエナ|Poochyena|Medhyena|Fiffyen|포챠나|Пучиена|โปชิเอนา|पपीबग्घा|jroma=Pochiena|kroma=Pochana|vi=Pochiena}}
+{{pokelist/lang|262|大狼犬||グラエナ|Mightyena|Grahyena|Magnayen|그라에나|Майтиена|กราเอนา|बड़ाबग्घा|jroma=Graena|kroma=Guraeana|vi=Graena}}
+{{pokelist/lang|263|蛇紋熊|蛇纹熊|ジグザグマ|Zigzagoon|Zigzaton|Zigzachs|지그제구리|Зигзагун|จิกุซากุมะ|लहरीउन|jroma=Jiguzaguma|kroma=Jigujaeguri|vi=Zigzagma}}
+{{pokelist/lang|264|直衝熊|直冲熊|マッスグマ|Linoone|Lineon|Geradaks|직구리|Лайнун|มัสสึกุมะ|लकीरुन|jroma=Massuguma|kroma=Jikguli|vi=Massuguma}}
+{{pokelist/lang|265|刺尾蟲|刺尾虫|ケムッソ|Wurmple|Chenipotte|Waumpel|개무소|Вурмпл|เคมุตโสะ|इल्लीली|jroma=Kemusso|kroma=Gaemuso|vi=Kemusso}}
+{{pokelist/lang|266|甲殼繭|甲壳茧|tw-hk=甲殼蛹|cn=甲壳蛹|カラサリス|Silcoon|Armulys|Schaloko|실쿤|Силкун|คาราซาลิส|रेशकून|jroma=Karasalis|kroma=Silcoon|vi=Karasalis}}
+{{pokelist/lang|267|狩獵鳳蝶|狩猎凤蝶|アゲハント|Beautifly|Charmillon|Papinella|뷰티플라이|Бьютифлай|อาเกฮันท์|ब्यूटीफ़्लाई|jroma=Agehunt|kroma=Beautifly|vi=Agehunt}}
+{{pokelist/lang|268|盾甲繭|盾甲茧|マユルド|Cascoon|Blindalys|Panekon|카스쿤|Каскун|มายูลด์|रक्षकून|jroma=Mayuld|kroma=Cascoon|vi=Mayuld}}
+{{pokelist/lang|269|毒粉蛾||zh=毒粉蝶|ドクケイル|Dustox|Papinox|Pudox|독케일|Дастокс|โดคุเคล|ज़हरॉथ|jroma=Dokucale|kroma=Dokkeil|vi=Dokucale}}
+{{pokelist/lang|270|蓮葉童子|莲叶童子|ハスボー|Lotad|Nenupiot|Loturzel|연꽃몬|Лотад|ฮาซึโบ|कमलबी|jroma=Hassboh|kroma=Yeonkkotmon|vi=Hassboh}}
+{{pokelist/lang|271|蓮帽小童|莲帽小童|ハスブレロ|Lombre|Lombre|Lombrero|로토스|Ломбрэ|ฮาซึเบรโร|टोकमल|jroma=Hasubrero|kroma=Rotosu|vi=Hasubrero}}
+{{pokelist/lang|272|樂天河童|乐天河童|ルンパッパ|Ludicolo|Ludicolo|Kappalores|로파파|Лудиколо|รุนปัปปา|फ़नटाना|jroma=Runpappa|kroma=Ropapa|vi=Runpappa}}
+{{pokelist/lang|273|橡實果|橡实果|タネボー|Seedot|Grainipiot|Samurzel|도토링|Сидот|ทาเนโบ|नटल|jroma=Taneboh|kroma=Dotoring|vi=Taneboh}}
+{{pokelist/lang|274|長鼻葉|长鼻叶|コノハナ|Nuzleaf|Pifeuil|Blanas|잎새코|Назлиф|โคโนฮานะ|नाकोंपल|jroma=Konohana|kroma=Ipseko|vi=Konohana}}
+{{pokelist/lang|275|狡猾天狗||ダーテング|Shiftry|Tengalice|Tengulist|다탱구|Шифтри|ดาเทนกุ|कुट्रील|jroma=Dirteng|kroma=Datenggu|vi=Dirteng}}
+{{pokelist/lang|276|傲骨燕||スバメ|Taillow|Nirondelle|Schwalbini|테일로|Тэйллоу|สึบาเมะ|मिनिबील|jroma=Subame|kroma=Tailow|vi=Subame}}
+{{pokelist/lang|277|大王燕||オオスバメ|Swellow|Heledelle|Schwalboss|스왈로|Свеллоу|โอโอสึบาเมะ|बिगाबील|jroma=Ohsubame|kroma=Swalow|vi=Ohsubame}}
+{{pokelist/lang|278|長翅鷗|长翅鸥|キャモメ|Wingull|Goelise|Wingull|갈모매|Вингалл|คาโมเมะ|विंगल|jroma=Camome|kroma=Galmomae|vi=Camome}}
+{{pokelist/lang|279|大嘴鷗|大嘴鸥|ペリッパー|Pelipper|Bekipan|Pelipper|패리퍼|Пелиппер|เพลิปเปอร์|पेलिपर|jroma=Pelipper|kroma=Pelipper|vi=Peplipper}}
+{{pokelist/lang|280|拉魯拉絲|拉鲁拉丝|ラルトス|Ralts|Tarsal|Trasla|랄토스|Ролтс|ราลท์ซ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>ราลทซ์|शूम्स|jroma=Ralts|kroma=Raltos|vi=Ralts}}
+{{pokelist/lang|281|奇魯莉安|奇鲁莉安|キルリア|Kirlia|Kirlia|Kirlia|킬리아|Кирлия|เคอเรีย|किरलिया|jroma=Kirlia|kroma=Kirlia|vi=Kirlia}}
+{{pokelist/lang|282|沙奈朵||サーナイト|Gardevoir|Gardevoir|Guardevoir|가디안|Гардевойр|เซอไนท์|शौर्वीनाइट|jroma=Sirnight|kroma=Gadian|vi=Sirnight}}
+{{pokelist/lang|283|溜溜糖球||アメタマ|Surskit|Arakdo|Gehweiher|비구술|Сурскит|อาเมทามะ|लॉलिप|jroma=Ametama|kroma=Bigusul|vi=Ametama}}
+{{pokelist/lang|284|雨翅蛾||アメモース|Masquerain|Maskadra|Maskeregen|비나방|Маскерейн|อาเมมอธ|बारिऑथ|jroma=Amemoth|kroma=Binabang|vi=Amemoth}}
+{{pokelist/lang|285|蘑蘑菇||キノココ|Shroomish|Balignon|Knilz|버섯꼬|Шрумиш|คิโนโคโค|बशरूम|jroma=Kinococo|kroma=Bosotkko|vi=Kinococo}}
+{{pokelist/lang|286|斗笠菇||キノガッサ|Breloom|Chapignon|Kapilz|버섯모|Брелум|คิโนกัซซา|श्रूमकैप|jroma=Kinogassa|kroma=Bosotmo|vi=Kinogassa}}
+{{pokelist/lang|287|懶人獺|懒人獭|tw-hk=懶人翁|cn=懒人翁|ナマケロ|Slakoth|Parecool|Bummelz|게을로|Слакот|นามาเคโร|आलसिजी|jroma=Namakero|kroma=Geulro|vi=Namakero}}
+{{pokelist/lang|288|過動猿|过动猿|ヤルキモノ|Vigoroth|Vigoroth|Muntier|발바로|Вигорот|ยารุคิโมโนะ|बुलचुला|jroma=Yarukimono|kroma=Balbaro|vi=Yarukimono}}
+{{pokelist/lang|289|請假王|请假王|ケッキング|Slaking|Monaflemit|Letarking|게을킹|Слакинг|เค็คคิง|महालसी|jroma=Kekking|kroma=Geulking|vi=Kekking}}
+{{pokelist/lang|290|土居忍士||ツチニン|Nincada|Ningale|Nincada|토중몬|Нинкада|ซึชินิน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>สึจินิน|माटिन्जा|jroma=Tutinin|kroma=Tojungmon|vi=Tsuchinin}}
+{{pokelist/lang|291|鐵面忍者|铁面忍者|テッカニン|Ninjask|Ninjask|Ninjask|아이스크|Нинджаск|เท็คคานิน|निन्काब|jroma=Tekkanin|kroma=Aisukeu|vi=Tekkanin}}
+{{pokelist/lang|292|脫殼忍者|脱壳忍者|ヌケニン|Shedinja|Munja|Ninjatom|껍질몬|Шединья|นูเคนิน|निनिकल|jroma=Nukenin|kroma=Kkubjilmon|vi=Nukenin}}
+{{pokelist/lang|293|咕妞妞||ゴニョニョ|Whismur|Chuchmur|Flurmel|소곤룡|Визмур|โกเนียวเนียว|फ़ुसखुस|jroma=Gonyonyo|kroma=Sogonryong|vi=Gonyonyo}}
+{{pokelist/lang|294|吼爆彈|吼爆弹|ドゴーム|Loudred|Ramboum|Krakeelo|노공룡|Лаудред|โดกอม|रोषरोर|jroma=Dogohmb|kroma=Nogonryong|vi=Dogohmb}}
+{{pokelist/lang|295|爆音怪||バクオング|Exploud|Brouhabam|Krawumms|폭음룡|Эксплауд|บาคุองก์|शोरफ़ोड़|jroma=Bakuong|kroma=Pokumryong|vi=Bakuong}}
+{{pokelist/lang|296|幕下力士||マクノシタ|Makuhita|Makuhita|Makuhita|마크탕|Макухита|มาคุโนชิตะ|माकुहिता|jroma=Makunoshita|kroma=Makeutang|vi=Makunoshita}}
+{{pokelist/lang|297|鐵掌力士|铁掌力士|zh=超力王|ハリテヤマ|Hariyama|Hariyama|Hariyama|하리뭉|Харияма|ฮาริเทยามะ|हारियामा|jroma=Hariteyama|kroma=Harimung|vi=Hariteyama}}
+{{pokelist/lang|298|露力麗|露力丽|ルリリ|Azurill|Azurill|Azurill|루리리|Азурилл|รูริริ|बबॉल|jroma=Ruriri|kroma=Ruriri|vi=Ruriri}}
+{{pokelist/lang|299|朝北鼻||ノズパス|Nosepass|Tarinor|Nasgnet|코코파스|Ноузпасс|โนซพาส|मैगनाक|jroma=Nosepass|kroma=Kokopas|vi=Nosepass}}
+{{pokelist/lang|300|向尾喵||エネコ|Skitty|Skitty|Eneco|에나비|Скитти|เอเนโค|म्याली|jroma=Eneco|kroma=Enabi|vi=Eneco}}
+{{pokelist/lang|301|優雅貓|优雅猫|エネコロロ|Delcatty|Delcatty|Enekoro|델케티|Делкатти|เอเนโคโรโระ|म्याऊसावा|jroma=Enekororo|kroma=Delcatty|vi=Enekororo}}
+{{pokelist/lang|302|勾魂眼||ヤミラミ|Sableye|Tenefix|Zobiris|깜까미|Сэйблай|ยามิรามิ|कालज़र|jroma=Yamirami|kroma=Kamkami|vi=Yamirami}}
+{{pokelist/lang|303|大嘴娃||クチート|Mawile|Mysdibule|Flunkifer|입치트|Мавайл|คูชีท|मुचीट|jroma=Kucheat|kroma=Ipchitt|vi=Kucheat}}
+{{pokelist/lang|304|可可多拉||ココドラ|Aron|Galekid|Stollunior|가보리|Арон|โคโคโดรา|आइरोबिल|jroma=Cokodora|kroma=Gabori|vi=Cocodora}}
+{{pokelist/lang|305|可多拉||コドラ|Lairon|Galegon|Stollrak|갱도라|Лайрон|โคโดรา|आइरोहार्ड|jroma=Kodora|kroma=Gaengdora|vi=Kodora}}
+{{pokelist/lang|306|波士可多拉||ボスゴドラ|Aggron|Galeking|Stolloss|보스로라|Аггрон|บอสโกโดรา|आइरोडॉन|jroma=Bossgodora|kroma=Bosrora|vi=Bossgodora}}
+{{pokelist/lang|307|瑪沙那|玛沙那|アサナン|Meditite|Meditikka|Meditie|요가랑|Медитайт|อาซานัน|नन्नासन|jroma=Asanan|kroma=Yogarang|vi=Asanan}}
+{{pokelist/lang|308|恰雷姆||チャーレム|Medicham|Charmina|Meditalis|요가램|Медичам|ชาเรม|करिशवार|jroma=Charem|kroma=Yogaram|vi=Charem}}
+{{pokelist/lang|309|落雷獸|落雷兽|ラクライ|Electrike|Dynavolt|Frizelbliz|썬더라이|Электрайк|ราคุไร|फ़ानडर|jroma=Rakurai|kroma=Thunderai|vi=Rakurai}}
+{{pokelist/lang|310|雷電獸|雷电兽|ライボルト|Manectric|Elecsprint|Voltenso|썬더볼트|Манектрик|ไลโวลต์|फ़ानबोल्ट|jroma=Livolt|kroma=Thundervolt|vi=Livolt}}
+{{pokelist/lang|311|正電拍拍|正电拍拍|プラスル|Plusle|Posipi|Plusle|플러시|Пласл|พราเซิล|प्लसल|jroma=Prasle|kroma=Plusy|vi=Prasle}}
+{{pokelist/lang|312|負電拍拍|负电拍拍|マイナン|Minun|Negapi|Minun|마이농|Майнун|ไมนัน|माइनन|jroma=Minun|kroma=Mainong|vi=Mainan}}
+{{pokelist/lang|313|電螢蟲|电萤虫|バルビート|Volbeat|Muciole|Volbeat|볼비트|Волбит|บารูบีท|बल्बीट|jroma=Barubeat|kroma=Volbeat|vi=Barubeat}}
+{{pokelist/lang|314|甜甜螢|甜甜萤|イルミーゼ|Illumise|Lumivole|Illumise|네오비트|Иллюмайз|อิลูมิเซะ|लाइटीनी|jroma=Illumise|kroma=Neobeat|vi=Illumise}}
+{{pokelist/lang|315|毒薔薇|毒蔷薇|ロゼリア|Roselia|Roselia|Roselia|로젤리아|Розелия|โรเซเลีย|रोज़ेलिया|jroma=Roselia|kroma=Rozelia|vi=Roselia}}
+{{pokelist/lang|316|溶食獸|溶食兽|ゴクリン|Gulpin|Gloupti|Schluppuck|꼴깍몬|Гальпин|โกคูลิน|निगलीन|jroma=Gokulin|kroma=Kolkkakmon|vi=Gokurin}}
+{{pokelist/lang|317|吞食獸|吞食兽|マルノーム|Swalot|Avaltout|Schlukwech|꿀꺽몬|Свалот|มารุโนม|सबनिगल|jroma=Marunoom|kroma=Koolkkokmon|vi=Marunoom}}
+{{pokelist/lang|318|利牙魚|利牙鱼|キバニア|Carvanha|Carvanha|Kanivanha|샤프니아|Карванья|คิบาเนีย|शारपीरा|jroma=Kibanha|kroma=Sharpnia|vi=Kibanha}}
+{{pokelist/lang|319|巨牙鯊|巨牙鲨|サメハダー|Sharpedo|Sharpedo|Tohaido|샤크니아|Шарпедо|ซาเมฮาเดอร์|शारपीडो|jroma=Samehader|kroma=Sharknia|vi=Samehader}}
+{{pokelist/lang|320|吼吼鯨|吼吼鲸|ホエルコ|Wailmer|Wailmer|Wailmer|고래왕자|Вэйлмер|เวลโกะ|बेवेल|jroma=Hoeruko|kroma=Goraewangja|vi=Hoeruko}}
+{{pokelist/lang|321|吼鯨王|吼鲸王|ホエルオー|Wailord|Wailord|Wailord|고래왕|Вэйлорд|เวลโอ|वेलॉर्ड|jroma=Whaloh|kroma=Goraewang|vi=Whaloh}}
+{{pokelist/lang|322|呆火駝|呆火驼|ドンメル|Numel|Chamallot|Camaub|둔타|Намел|ดอนเมล|डम्मूंट|jroma=Donmel|kroma=Doonta|vi=Donmel}}
+{{pokelist/lang|323|噴火駝|喷火驼|バクーダ|Camerupt|Camerupt|Camerupt|폭타|Камерапт|บาคูดา|विसफूंट|jroma=Bakuuda|kroma=Pokta|vi=Bakuuda}}
+{{pokelist/lang|324|煤炭龜|煤炭龟|コータス|Torkoal|Chartor|Qurtel|코터스|Торкол|โคทอยซ์|कोयटॉइस|jroma=Cotoise|kroma=Kotas|vi=Cotoise}}
+{{pokelist/lang|325|跳跳豬|跳跳猪|バネブー|Spoink|Spoink|Spoink|피그점프|Споинк|บาเนบู|सूप्रिंग|jroma=Baneboo|kroma=Pigjump|vi=Baneboo}}
+{{pokelist/lang|326|噗噗豬|噗噗猪|ブーピッグ|Grumpig|Groret|Groink|피그킹|Грампиг|บูพิก|पिगअर|jroma=Boopig|kroma=Pigking|vi=Boopig}}
+{{pokelist/lang|327|晃晃斑||パッチール|Spinda|Spinda|Pandir|얼루기|Спинда|พัทชีล|चकरबी|jroma=Patcheel|kroma=Ollugi|vi=Patcheel}}
+{{pokelist/lang|328|大顎蟻|大颚蚁|ナックラー|Trapinch|Kraknoix|Knacklion|톱치|Трапинч|นัคครา|मसरौ|jroma=Nuckrar|kroma=Topchi|vi=Nuckrar}}
+{{pokelist/lang|329|超音波幼蟲|超音波幼虫|ビブラーバ|Vibrava|Vibraninf|Vibrava|비브라바|Вибрава|วิบราวา|कंपनार्वा|jroma=Vibrava|kroma=Vibrava|vi=Vibrava}}
+{{pokelist/lang|330|沙漠蜻蜓||フライゴン|Flygon|Libegon|Libelldra|플라이곤|Флайгон|ฟลายกอน|फ़्लाईगॉन|jroma=Flygon|kroma=Flygon|vi=Flygon}}
+{{pokelist/lang|331|刺球仙人掌||tw-hk=沙漠奈亞|cn=沙漠奈亚|サボネア|Cacnea|Cacnea|Tuska|선인왕|Какнея|ซาโบเนีย|कैकशाह|jroma=Sabonea|kroma=Seoninwang|vi=Sabonea}}
+{{pokelist/lang|332|夢歌仙人掌|梦歌仙人掌|tw-hk=夢歌奈亞|cn=梦歌奈亚|ノクタス|Cacturne|Cacturne|Noktuska|밤선인|Кактурн|น็อคทัส|कैकनीशा|jroma=Noctus|kroma=Bamseonin|vi=Noctus}}
+{{pokelist/lang|333|青綿鳥|青绵鸟|チルット|Swablu|Tylton|Wablu|파비코|Сваблу|ทิลท์โท|रुईप्री|jroma=Tyltto|kroma=Pavico|vi=Tyltto}}
+{{pokelist/lang|334|七夕青鳥|七夕青鸟|チルタリス|Altaria|Altaria|Altaria|파비코리|Алтария|ทิลทาลิส|रुईस्टा|jroma=Tyltalis|kroma=Pavicori|vi=Tyltalis}}
+{{pokelist/lang|335|貓鼬斬|猫鼬斩|ザングース|Zangoose|Mangriff|Sengo|쟝고|Зангус|แซงกูส|नेवलैश|jroma=Zangoose|kroma=Zanggo|vi=Zangoose}}
+{{pokelist/lang|336|飯匙蛇|饭匙蛇|ハブネーク|Seviper|Seviper|Vipitis|세비퍼|Севайпер|ฮาบูเนค|सर्पिश|jroma=Habunake|kroma=Seviper|vi=Habunake}}
+{{pokelist/lang|337|月石||ルナトーン|Lunatone|Seleroc|Lunastein|루나톤|Лунатон|ลูนาโทน|चानस्टोन|jroma=Lunatone|kroma=Lunatone|vi=Lunatone}}
+{{pokelist/lang|338|太陽岩|太阳岩|ソルロック|Solrock|Solaroc|Sonnfel|솔록|Солрок|โซลร็อก|सूरविरॉक|jroma=Solrock|kroma=Solrock|vi=Solrock}}
+{{pokelist/lang|339|泥泥鰍|泥泥鳅|ドジョッチ|Barboach|Barloche|Schmerbe|미꾸리|Барбоч|โดโจทช์|मूछली|jroma=Dojoach|kroma=Mikuri|vi=Dojoach}}
+{{pokelist/lang|340|鯰魚王|鲶鱼王|ナマズン|Whiscash|Barbicha|Welsar|메깅|Вискаш|นามาซูน|मिलाची|jroma=Namazun|kroma=Meging|vi=Namazun}}
+{{pokelist/lang|341|龍蝦小兵|龙虾小兵|ヘイガニ|Corphish|Ecrapince|Krebscorps|가재군|Корфиш|เฮกานิ|फ़ौजींगा|jroma=Heigani|kroma=Gazegun|vi=Heigani}}
+{{pokelist/lang|342|鐵螯龍蝦|铁螯龙虾|シザリガー|Crawdaunt|Colhomard|Krebutack|가재장군|Крадонт|ชิซาริเกอร์|झींगीगा|jroma=Shizariger|kroma=Gazezanggun|vi=Shizariga}}
+{{pokelist/lang|343|天秤偶||ヤジロン|Baltoy|Balbuto|Puppance|오뚝군|Балтой|ยาจิลอน|टूलटॉय|jroma=Yajilon|kroma=Ohttukgun|vi=Yajiron}}
+{{pokelist/lang|344|念力土偶||ネンドール|Claydol|Kaorine|Lepumentas|점토도리|Клэйдол|เนนดอลล์|माटीमन|jroma=Nendoll|kroma=Zeumtodori|vi=Nendoll}}
+{{pokelist/lang|345|觸手百合|触手百合|リリーラ|Lileep|Lilia|Liliep|릴링|Лилип|ลิลีลา|लिडीप|jroma=Lilyla|kroma=Lilring|vi=Lilyla}}
+{{pokelist/lang|346|搖籃百合|摇篮百合|ユレイドル|Cradily|Vacilys|Wielie|릴리요|Крадили|ยูเรเดิล|हिलीगर|jroma=Yuradle|kroma=Lilriyo|vi=Yuradle}}
+{{pokelist/lang|347|太古羽蟲|太古羽虫|アノプス|Anorith|Anorith|Anorith|아노딥스|Анорит|อน็อปธ์|पाषींगा|jroma=Anopth|kroma=Anodeeps|vi=Anopth}}
+{{pokelist/lang|348|太古盔甲||アーマルド|Armaldo|Armaldo|Armaldo|아말도|Армальдо|อามัลโด|पाषार्मर|jroma=Armaldo|kroma=Amaldo|vi=Armaldo}}
+{{pokelist/lang|349|醜醜魚|丑丑鱼|tw-hk=笨笨魚|cn=笨笨鱼|ヒンバス|Feebas|Barpau|Barschwa|빈티나|Фибас|ฮินบาส|दीनमीन|jroma=Hinbass|kroma=Vintina|vi=Hinbass}}
+{{pokelist/lang|350|美納斯|美纳斯|ミロカロス|Milotic|Milobellus|Milotic|밀로틱|Майлотик|มิโลคารอส|हुस्नीरी|jroma=Milokaross|kroma=Milotic|vi=Milokaross}}
+{{pokelist/lang|351|飄浮泡泡|飘浮泡泡|zh=漂浮泡泡|cn=|ポワルン|Castform|Morpheo|Formeo|캐스퐁|Кастформ|โปวาลุน|मौसमर|jroma=Powalen|kroma=Castpong|vi=Powalen}}
+{{pokelist/lang|352|變隱龍|变隐龙|カクレオン|Kecleon|Kecleon|Kecleon|켈리몬|Кеклеон|คาคุเลียน|छिपगिट|jroma=Kakureon|kroma=Kelimon|vi=Kakureon}}
+{{pokelist/lang|353|怨影娃娃||カゲボウズ|Shuppet|Polichombr|Shuppet|어둠대신|Шаппет|คาเงะโบอุส<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>คาเงะโบสึ|मूरसाया|jroma=Kagebouzu|kroma=Udumdaesin|vi=Kagebouzu}}
+{{pokelist/lang|354|詛咒娃娃|诅咒娃娃|ジュペッタ|Banette|Branette|Banette|다크펫|Банетт|จุปเป็ตตะ|श्रापूत|jroma=Juppeta|kroma=Darkpet|vi=Juppeta}}
+{{pokelist/lang|355|夜巡靈|夜巡灵|tw-hk=夜骷顱|cn=夜骷颅|ヨマワル|Duskull|Skelenox|Zwirrlicht|해골몽|Даскалл|โยมาวารุ|घूमरा|jroma=Yomawaru|kroma=Haegolmong|vi=Yomawaru}}
+{{pokelist/lang|356|彷徨夜靈|彷徨夜灵|zh=夜巨人|サマヨール|Dusclops|Teraclope|Zwirrklop|미라몽|Дасклопс|ซามาโยรุ|मंडरैना|jroma=Samayouru|kroma=Miramong|vi=Samayouru}}
+{{pokelist/lang|357|熱帶龍|热带龙|トロピウス|Tropius|Tropius|Tropius|트로피우스|Тропиус|โทรพิอุส|ट्रॉपियस|jroma=Tropius|kroma=Tropius|vi=Tropius}}
+{{pokelist/lang|358|風鈴鈴|风铃铃|チリーン|Chimecho|Eoko|Palimpalim|치렁|Чаймеко|ชิรีน|टिंगटी|jroma=Chirean|kroma=Chirung|vi=Chirean}}
+{{pokelist/lang|359|阿勃梭魯|阿勃梭鲁|アブソル|Absol|Absol|Absol|앱솔|Абсол|แอบโซล|ऐब्सॉल|jroma=Absol|kroma=Absol|vi=Absol}}
+{{pokelist/lang|360|小果然||hk=果然仔|ソーナノ|Wynaut|Okeoke|Isso|마자|Вайнот|โซนาโนะ|सचि|jroma=Sohnano|kroma=Maza|vi=Sohnano}}
+{{pokelist/lang|361|雪童子||ユキワラシ|Snorunt|Stalgamin|Schneppke|눈꼬마|Снорант|ยูกิวาราชิ|बर्फ़बचा|jroma=Yukiwarashi|kroma=Nunkoma|vi=Yukiwarashi}}
+{{pokelist/lang|362|冰鬼護|冰鬼护|オニゴーリ|Glalie|Oniglali|Firnontor|얼음귀신|Глейли|โอนิโกริ|हिमाक्षस|jroma=Onigohri|kroma=Urumkisin|vi=Onigohri}}
+{{pokelist/lang|363|海豹球||タマザラシ|Spheal|Obalie|Seemops|대굴레오|Сфил|ทามาซาราชิ|सीलारा|jroma=Tamazarashi|kroma=Degulleo|vi=Tamazarashi}}
+{{pokelist/lang|364|海魔獅|海魔狮|トドグラー|Sealeo|Phogleur|Seejong|씨레오|Силео|โทดอกเกลอร์|सीलियार|jroma=Todoggler|kroma=Sealeo|vi=Todoggler}}
+{{pokelist/lang|365|帝牙海獅|帝牙海狮|トドゼルガ|Walrein|Kaimorse|Walraisa|씨카이저|Валрейн|โทโดเซรุกา|सीलाज़म|jroma=Todoseruga|kroma=Seakaiser|vi=Todoseruga}}
+{{pokelist/lang|366|珍珠貝|珍珠贝|パールル|Clamperl|Coquiperl|Perlu|진주몽|Кламперл|ปาลูลุ|सीपर्ल|jroma=Pearlulu|kroma=Zinzumong|vi=Pearlulu}}
+{{pokelist/lang|367|獵斑魚|猎斑鱼|ハンテール|Huntail|Serpang|Aalabyss|헌테일|Хантейл|ฮันเทล|टेलार|jroma=Huntail|kroma=Huntail|vi=Huntail}}
+{{pokelist/lang|368|櫻花魚|樱花鱼|サクラビス|Gorebyss|Rosabyss|Saganabyss|분홍장이|Горбисс|ซาคุราบีส<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>ซาคุราบิส|गुलाबिस|jroma=Sakurabyss|kroma=Bunhongzangi|vi=Sakurabyss}}
+{{pokelist/lang|369|古空棘魚|古空棘鱼|ジーランス|Relicanth|Relicanth|Relicanth|시라칸|Реликант|จีแลนซ์|पौराकेंथ|jroma=Glanth|kroma=Searakan|vi=Glanth}}
+{{pokelist/lang|370|愛心魚|爱心鱼|ラブカス|Luvdisc|Lovdisc|Liebiskus|사랑동이|Лавдиск|เลิฟคัส|प्यारिशक्स|jroma=Lovecus|kroma=Sarangdongi|vi=Lovecus}}
+{{pokelist/lang|371|寶貝龍|宝贝龙|タツベイ|Bagon|Draby|Kindwurm|아공이|Бейгон|ทัทซึเบ|ड्रैगाल|jroma=Tatsubay|kroma=Agongi|vi=Tatsubay}}
+{{pokelist/lang|372|甲殼龍|甲壳龙|コモルー|Shelgon|Drackhaus|Draschel|쉘곤|Шелгон|โคโมรู|ड्रैगोवच|jroma=Komoruu|kroma=Shelgon|vi=Komoruu}}
+{{pokelist/lang|373|暴飛龍|暴飞龙|zh=暴蠑螈|ボーマンダ|Salamence|Drattak|Brutalanda|보만다|Саламенс|โบมันเดอร์|सैलाक्रोश|jroma=Bohmander|kroma=Bomanda|vi=Bohmander}}
+{{pokelist/lang|374|鐵啞鈴|铁哑铃|ダンバル|Beldum|Terhal|Tanhel|메탕|Белдам|ดันบัล|बलडम|jroma=Dumbber|kroma=Metan|vi=Dumbber}}
+{{pokelist/lang|375|金屬怪|金属怪|メタング|Metang|Metang|Metang|메탕구|Метанг|เมแทงก์|मटैंग|jroma=Metang|kroma=Metangoo|vi=Metang}}
+{{pokelist/lang|376|巨金怪||メタグロス|Metagross|Metalosse|Metagross|메타그로스|Метагросс|เมทากรอส|मेटाग्रोस|jroma=Metagross|kroma=Metagross|vi=Metagross}}
+{{pokelist/lang|377|雷吉洛克||レジロック|Regirock|Regirock|Regirock|레지락|Реджирок|เรจิร็อก|रेजिरॉक|jroma=Regirock|kroma=Regirock|vi=Regirock}}
+{{pokelist/lang|378|雷吉艾斯||レジアイス|Regice|Regice|Regice|레지아이스|Реджайс|เรจิไอซ์|रेजिआइस|jroma=Regice|kroma=Regice|vi=Regice}}
+{{pokelist/lang|379|雷吉斯奇魯|雷吉斯奇鲁|レジスチル|Registeel|Registeel|Registeel|레지스틸|Реджистил|เรจิสตีล|रेजिस्टील|jroma=Registeel|kroma=Registeel|vi=Registeel}}
+{{pokelist/lang|380|拉帝亞斯|拉帝亚斯|ラティアス|Latias|Latias|Latias|라티아스|Латиас|ลาทิอาส|लाटियास|jroma=Latias|kroma=Latias|vi=Latias}}
+{{pokelist/lang|381|拉帝歐斯|拉帝欧斯|ラティオス|Latios|Latios|Latios|라티오스|Латиос|ลาทิโอส|लाटियोस|jroma=Latios|kroma=Latios|vi=Latios}}
+{{pokelist/lang|382|蓋歐卡|盖欧卡|カイオーガ|Kyogre|Kyogre|Kyogre|가이오가|Кайогр|ไคออกา|कायोगर|jroma=Kyogre|kroma=Kyogre|vi=Kaioga}}
+{{pokelist/lang|383|固拉多||グラードン|Groudon|Groudon|Groudon|그란돈|Граудон|กราดอน|ग्राउडॉन|jroma=Groudon|kroma=Groudon|vi=Groudon}}
+{{pokelist/lang|384|烈空坐||レックウザ|Rayquaza|Rayquaza|Rayquaza|레쿠쟈|Райкваза|เร็คควอซา|रेक्वेज़ा|jroma=Rayquaza|kroma=Rayquaza|vi=Rayquaza}}
+{{pokelist/lang|385|基拉祈||ジラーチ|Jirachi|Jirachi|Jirachi|지라치|Джирачи|จิราชิ|जिराची|jroma=Jirachi|kroma=Jirachi|vi=Jirachi}}
+{{pokelist/lang|386|代歐奇希斯|代欧奇希斯|デオキシス|Deoxys|Deoxys|Deoxys|테오키스|Деоксис|ดีอ็อกซิส|डियॉक्सिस|jroma=Deoxys|kroma=Teoxys|vi=Deoxys}}
+|-
+|colspan="17" |
+===<span class="t-神奥">'''[[第四世代]]'''</span>===
+{{pokelist/lang|387|草苗龜|草苗龟|ナエトル|Turtwig|Tortipouss|Chelast|모부기|Тортвиг|นาเอเติล|खिलटल|jroma=Naetle|kroma=Mobugi|vi=Naetle}}
+{{pokelist/lang|388|樹林龜|树林龟|ハヤシガメ|Grotle|Boskara|Chelcarain|수풀부기|Гротл|ฮายาชิกาเมะ|जंगलटल|jroma=Hayashigame|kroma=Supulbugi|vi=Hayashigame}}
+{{pokelist/lang|389|土台龜|土台龟|ドダイトス|Torterra|Torterra|Chelterrar|토대부기|Тортерра|โดไดโทส|धराटॉइस|jroma=Dodaitose|kroma=Todaibugi|vi=Dodaitosu}}
+{{pokelist/lang|390|小火焰猴||ヒコザル|Chimchar|Ouisticram|Panflam|불꽃숭이|Чимчар|ฮิโกซารุ|आगापि|jroma=Hikozaru|kroma=Bulkotsoongi|vi=Hikozaru}}
+{{pokelist/lang|391|猛火猴||モウカザル|Monferno|Chimpenfeu|Panpyro|파이숭이|Монферно|โมคาซารุ|फ़ायकपि|jroma=Moukazaru|kroma=Paisoongi|vi=Moukazaru}}
+{{pokelist/lang|392|烈焰猴||ゴウカザル|Infernape|Simiabraz|Panferno|초염몽|Инфернейп|โกคาซารุ|वानफ़ायर|jroma=Goukazaru|kroma=Choyeommong|vi=Goukazaru}}
+{{pokelist/lang|393|波加曼||ポッチャマ|Piplup|Tiplouf|Plinfa|팽도리|Пиплап|โพจจามะ|पिपलप|jroma=Pochama|kroma=Pengdori|vi=Pochama}}
+{{pokelist/lang|394|波皇子||ポッタイシ|Prinplup|Prinplouf|Pliprin|팽태자|Принплап|โพจไทชิ|प्रिंगपु|jroma=Pottaishi|kroma=Pengtaiza|vi=Pottaishi}}
+{{pokelist/lang|395|帝王拿波||エンペルト|Empoleon|Pingoleon|Impoleon|엠페르트|Эмполеон|เอ็มเพลท์|पेंगराजियन|jroma=Emperte|kroma=Emperut|vi=Emperte}}
+{{pokelist/lang|396|姆克兒|姆克儿|ムックル|Starly|Etourmi|Staralili|찌르꼬|Старли|มุคคูรุ|मैनाकू|jroma=Mukkuru|kroma=Jjiruko|vi=Mukkuru}}
+{{pokelist/lang|397|姆克鳥|姆克鸟|ムクバード|Staravia|Etourvol|Staravia|찌르버드|Старавия|มุคูเบิร์ด|मैनास्टार|jroma=Mukubird|kroma=Jjirubird|vi=Mukubird}}
+{{pokelist/lang|398|姆克鷹|姆克鹰|ムクホーク|Staraptor|Etouraptor|Staraptor|찌르호크|Стараптор|มุคูฮอว์ก|मैहॉक|jroma=Mukuhawk|kroma=Jjiruhawk|vi=Mukuhawk}}
+{{pokelist/lang|399|大牙狸||ビッパ|Bidoof|Keunotor|Bidiza|비버니|Бидуф|บิปปา|ऊदबि|jroma=Bippa|kroma=Bibeoni|vi=Bippa}}
+{{pokelist/lang|400|大尾狸||ビーダル|Bibarel|Castorno|Bidifas|비버통|Бибарел|บีดารุ|बिलापीपा|jroma=Beadaru|kroma=Bibeotong|vi=Beadaru}}
+{{pokelist/lang|401|圓法師|圆法师|コロボーシ|Kricketot|Crikzik|Zirpurze|귀뚤뚜기|Крикетот|โคโรโบชิ|झिंगोलू|jroma=Korobohshi|kroma=Gwittulttugi|vi=Korobohshi}}
+{{pokelist/lang|402|音箱蟀||コロトック|Kricketune|Melokrik|Zirpeise|귀뚤톡크|Крикетун|โคโรท็อก|झिंगीत|jroma=Korotock|kroma=Gwittultock|vi=Korotock}}
+{{pokelist/lang|403|小貓怪|小猫怪|コリンク|Shinx|Lixy|Sheinux|꼬링크|Шинкс|โคลิงก์|टिंलिंक्स|jroma=Kolink|kroma=Koringku|vi=Kolink}}
+{{pokelist/lang|404|勒克貓|勒克猫|ルクシオ|Luxio|Luxio|Luxio|럭시오|Лаксио|ลุคซิโอ|रोशनीयर|jroma=Luxio|kroma=Leoksio|vi=Luxio}}
+{{pokelist/lang|405|倫琴貓|伦琴猫|レントラー|Luxray|Luxray|Luxtra|렌트라|Лаксрэй|เร็นโทรา|एक्सरेशर|jroma=Rentorar|kroma=Renteura|vi=Rentorar}}
+{{pokelist/lang|406|含羞苞||スボミー|Budew|Rozbouton|Knospi|꼬몽울|Бадью|ซึโบมี|कोपली|jroma=Subomie|kroma=Komongul|vi=Subomie}}
+{{pokelist/lang|407|羅絲雷朵|罗丝雷朵|ロズレイド|Roserade|Roserade|Roserade|로즈레이드|Розрейд|โรสเรด|गुलास्क|jroma=Roserade|kroma=Rozureid|vi=Roserade}}
+{{pokelist/lang|408|頭蓋龍|头盖龙|ズガイドス|Cranidos|Kranidos|Koknodon|두개도스|Кранидос|ซึไกโดส|स्कपाल|jroma=Zugaidos|kroma=Dugaedos|vi=Zugaidos}}
+{{pokelist/lang|409|戰槌龍|战槌龙|ラムパルド|Rampardos|Charkos|Rameidon|램펄드|Рэмпардос|แรมพาล์ด<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>แรมพาร์ด|रैमटैंक|jroma=Rampald|kroma=Ramparld|vi=Rampald}}
+{{pokelist/lang|410|盾甲龍|盾甲龙|タテトプス|Shieldon|Dinoclier|Schilterus|방패톱스|Шилдон|ทาเทท็อปส์|ढालाटॉप्स|jroma=Tatetops|kroma=Bangpaetops|vi=Tatetops}}
+{{pokelist/lang|411|護城龍|护城龙|トリデプス|Bastiodon|Bastiodon|Bollterus|바리톱스|Бастиодон|โทริเด็ปส์|किलाटॉप्स|jroma=Torideps|kroma=Baritops|vi=Torideps}}
+{{pokelist/lang|412|結草兒|结草儿|ミノムッチ|Burmy|Cheniti|Burmy|도롱충이|Бурми|มิโนมุจจิ|बोरिकीट|jroma=Minomucchi|kroma=Dorongchungi|vi=Minomucchi}}
+{{pokelist/lang|413|結草貴婦|结草贵妇|ミノマダム|Wormadam|Cheniselle|Burmadame|도롱마담|Вормадам|มิโนมาดาม|मैमबोरी|jroma=Minomadam|kroma=Dorongmadam|vi=Minomadam}}
+{{pokelist/lang|414|紳士蛾|绅士蛾|ガーメイル|Mothim|Papilord|Moterpel|나메일|Мотим|กาเมล|मॉथनर|jroma=Gamale|kroma=Nameil|vi=Gamale}}
+{{pokelist/lang|415|三蜜蜂||ミツハニー|Combee|Apitrini|Wadribie|세꿀버리|Комби|มิทซึฮันนี|टीनबी|jroma=Mitsuhoney|kroma=Sekkulbeori|vi=Mitsuhoney}}
+{{pokelist/lang|416|蜂女王||zh=蜂后|ビークイン|Vespiquen|Apireine|Honweisel|비퀸|Веспиквен|บีควิน|रानीबी|jroma=Beequen|kroma=Beequein|vi=Beequeen}}
+{{pokelist/lang|417|帕奇利茲|帕奇利兹|パチリス|Pachirisu|Pachirisu|Pachirisu|파치리스|Пачирису|พาจิริซึ|पाचिरिसू|jroma=Pachirisu|kroma=Pachirisu|vi=Pachirisu}}
+{{pokelist/lang|418|泳圈鼬||tw-hk=泳氣鼬|cn=泳气鼬|ブイゼル|Buizel|Mustebouee|Bamelin|브이젤|Буизел|บุยเซล|ट्यूनेव|jroma=Buoysel|kroma=Buijel|vi=Buoysel}}
+{{pokelist/lang|419|浮潛鼬|浮潜鼬|フローゼル|Floatzel|Musteflott|Bojelin|플로젤|Флоатзель|โฟลเซล|नेवराफ़्ट|jroma=Floazel|kroma=Pulrozel|vi=Floazel}}
+{{pokelist/lang|420|櫻花寶|樱花宝|チェリンボ|Cherubi|Ceribou|Kikugi|체리버|Чераби|เชอรินโบ|चेरीरी|jroma=Cherinbo|kroma=Cheriber|vi=Cherinbo}}
+{{pokelist/lang|421|櫻花兒|樱花儿|チェリム|Cherrim|Ceriflor|Kinoso|체리꼬|Черрим|เชอริม|चेरिलफ़ू|jroma=Cherrim|kroma=Cheriko|vi=Cherrim}}
+{{pokelist/lang|422|無殼海兔|无壳海兔|tw-hk=無殼海牛|cn=无壳海牛|カラナクシ|Shellos|Sancoki|Schalellos|깝질무|Шеллос|คารานะคูชิ|शेलगुमा|jroma=Karanakushi|kroma=Kapjilmu|vi=Karanakushi}}
+{{pokelist/lang|423|海兔獸|海兔兽|tw-hk=海牛獸|cn=海牛兽|トリトドン|Gastrodon|Tritosor|Gastrodon|트리토돈|Гастродон|ไทรโทดอน|स्लगार|jroma=Tritodon|kroma=Tritodon|vi=Tritodon}}
+{{pokelist/lang|424|雙尾怪手|双尾怪手|エテボース|Ambipom|Capidextre|Ambidiffel|겟핸보숭|Амбипом|เอเทโบธ|वानराथ|jroma=Eteboth|kroma=Gethainbosung|vi=Eteboth}}
+{{pokelist/lang|425|飄飄球|飘飘球|フワンテ|Drifloon|Baudrive|Driftlon|흔들풍손|Дрифлун|ฟูวันเต|गुम्बारा|jroma=Fuwante|kroma=Hundlpungson|vi=Fuwante}}
+{{pokelist/lang|426|隨風球|随风球|tw-hk=附和氣球|cn=附和气球|フワライド|Drifblim|Grodrive|Drifzepeli|둥실라이드|Дрифблим|ฟูวาไรด์|गुब्बावारा|jroma=Fuwaride|kroma=Dungsilraid|vi=Fuwaride}}
+{{pokelist/lang|427|捲捲耳|卷卷耳|ミミロル|Buneary|Laporeille|Haspiror|이어롤|Бунири|มิมิโรล|रोलिकान|jroma=Mimirol|kroma=Ieorol|vi=Mimirol}}
+{{pokelist/lang|428|長耳兔|长耳兔|ミミロップ|Lopunny|Lockpin|Schlapor|이어롭|Лопанни|มิมิล็อป|रैबीनीयर|jroma=Mimilop|kroma=Ieorop|vi=Mimilop}}
+{{pokelist/lang|429|夢妖魔|梦妖魔|ムウマージ|Mismagius|Magireve|Traunmagil|무우마직|Мисмагиус|มูมาจิ|मैजीरीम|jroma=Mumargi|kroma=Muumajik|vi=Mumargi}}
+{{pokelist/lang|430|烏鴉頭頭|乌鸦头头|ドンカラス|Honchkrow|Corboss|Kramshef|돈크로우|Хончкроу|ดอนคาราซึ|क्रोडॉन|jroma=Dongkarasu|kroma=Donkeurou|vi=Dongkarasu}}
+{{pokelist/lang|431|魅力喵||ニャルマー|Glameow|Chaglam|Charmian|나옹마|Глеймяу|เนียรุมา|चार्मयाऊ|jroma=Nyarmar|kroma=Naongma|vi=Nyarmar}}
+{{pokelist/lang|432|東施喵|东施喵|ブニャット|Purugly|Chaffreux|Shnurgarst|몬냥이|Парагли|บูเนียตโตะ|कुरूपीकैट|jroma=Bunyatto|kroma=Monnyangi|vi=Bunyatto}}
+{{pokelist/lang|433|鈴鐺響|铃铛响|tw-hk=鈴噹響|リーシャン|Chingling|Korillon|Klingplim|랑딸랑|Чинглинг|ลีชาน|टिंगनी|jroma=Lisyan|kroma=Rangttallang|vi=Lisyan}}
+{{pokelist/lang|434|臭鼬噗||スカンプー|Stunky|Moufouette|Skunkapuh|스컹뿡|Станки|สกังพู|स्कंकीबू|jroma=Skunpuu|kroma=Skunbbung|vi=Skunpuu}}
+{{pokelist/lang|435|坦克臭鼬||スカタンク|Skuntank|Moufflair|Skuntank|스컹탱크|Скантанк|สกาแทงค์|बुकीटैंक|jroma=Skutank|kroma=Skuntank|vi=Skutank}}
+{{pokelist/lang|436|銅鏡怪|铜镜怪|ドーミラー|Bronzor|Archeomire|Bronzel|동미러|Бронзор|โดมิเรอร์|ब्रॉन्ज़ाइना|jroma=Dohmirror|kroma=Dongmirror|vi=Dohmirror}}
+{{pokelist/lang|437|青銅鐘|青铜钟|ドータクン|Bronzong|Archeodong|Bronzong|동탁군|Бронзонг|โดทาคุน|ब्रॉन्ज़ाटन|jroma=Dohtakun|kroma=Dongtakgun|vi=Dohtakun}}
+{{pokelist/lang|438|盆才怪||tw-hk=愛哭樹|cn=爱哭树|ウソハチ|Bonsly|Manzai|Mobai|꼬지지|Бонслай|อุโซฮาจิ|प्लांटनी|jroma=Usohachi|kroma=Kkojiji|vi=Usohachi}}
+{{pokelist/lang|439|魔尼尼||マネネ|Mime Jr.|Mime Jr|Pantimimi|흉내내|Майм-Джуниор|มาเนเน|माइम जूनियर|jroma=Manene|kroma=Hungnaenae|vi=Manene}}
+{{pokelist/lang|440|小福蛋||tw-hk=好運蛋|cn=好运蛋|ピンプク|Happiny|Ptiravi|Wonneira|핑복|Хаппини|พินพูคุ|हैप्पीनी|jroma=Pinpuku|kroma=Pingbok|vi=Pinpuku}}
+{{pokelist/lang|441|聒噪鳥|聒噪鸟|ペラップ|Chatot|Pijako|Plaudagei|페라페|Чатот|เพราป<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เพแรป|रैपचैप|jroma=Perap|kroma=Perape|vi=Perap}}
+{{pokelist/lang|442|花岩怪||ミカルゲ|Spiritomb|Spiritomb|Kryppuk|화강돌|Спиритум|มิคารูเกะ|कब्रौकिक|jroma=Mikaruge|kroma=Hwagangdol|vi=Mikaruge}}
+{{pokelist/lang|443|圓陸鯊|圆陆鲨|フカマル|Gible|Griknot|Kaumalat|딥상어동|Гибл|ฟุคามารุ|शागोला|jroma=Fukamaru|kroma=Dipsangeodong|vi=Fukamaru}}
+{{pokelist/lang|444|尖牙陸鯊|尖牙陆鲨|ガバイト|Gabite|Carmache|Knarksel|한바이트|Габайт|กาไบต์|गबाइट|jroma=Gabite|kroma=Hanbite|vi=Gabite}}
+{{pokelist/lang|445|烈咬陸鯊|烈咬陆鲨|ガブリアス|Garchomp|Carchacrok|Knakrack|한카리아스|Гарчомп|กาเบรียส|गारचॉम्प|jroma=Gaburias|kroma=Hankarias|vi=Gaburias}}
+{{pokelist/lang|446|小卡比獸|小卡比兽|ゴンベ|Munchlax|Goinfrex|Mampfaxo|먹고자|Манчлакс|กอนเบะ|मंचलैक्स|jroma=Gonbe|kroma=Moukgoja|vi=Gonbe}}
+{{pokelist/lang|447|利歐路|利欧路|hk=利奧路|リオル|Riolu|Riolu|Riolu|리오르|Риолу|ริโอลุ|रियोलु|jroma=Riolu|kroma=Riolu|vi=Riolu}}
+{{pokelist/lang|448|路卡利歐|路卡利欧|hk=路卡利奧|ルカリオ|Lucario|Lucario|Lucario|루카리오|Лукарио|ลูคาริโอ|लुकारियो|jroma=Lucario|kroma=Lucario|vi=Lucario}}
+{{pokelist/lang|449|沙河馬|沙河马|tw-hk=怪河馬|cn=怪河马|ヒポポタス|Hippopotas|Hippopotas|Hippopotas|히포포타스|Гиппопотас|ฮิปโปโปตัส|हिप्पोपोटास|jroma=Hippopotas|kroma=Hipopotaseu|vi=Hippopotas}}
+{{pokelist/lang|450|河馬獸|河马兽|カバルドン|Hippowdon|Hippodocus|Hippoterus|하마돈|Гипподон|คาบัลดอน|हिप्पोडॉन|jroma=Kabaldon|kroma=Hamadon|vi=Kabaldon}}
+{{pokelist/lang|451|鉗尾蠍|钳尾蝎|tw-hk=紫天蠍|cn=紫天蝎|スコルピ|Skorupi|Rapion|Pionskora|스콜피|Скорупи|สกอร์ปี|बिछुविश|jroma=Scorupi|kroma=Skorupi|vi=Scorupi}}
+{{pokelist/lang|452|龍王蠍|龙王蝎|ドラピオン|Drapion|Drascore|Piondragi|드래피온|Драпион|โดราเปียน|ड्रैगाबिष|jroma=Dorapion|kroma=Drapion|vi=Dorapion}}
+{{pokelist/lang|453|不良蛙||グレッグル|Croagunk|Cradopaud|Glibunkel|삐딱구리|Кроганк|กูเรกกรู|फ़्रॉगावारा|jroma=Gureggru|kroma=Pitakguri|vi=Guregguru}}
+{{pokelist/lang|454|毒骷蛙||ドクロッグ|Toxicroak|Coatox|Toxiquak|독개굴|Токсикроук|โดคูร็อก|फ़्रॉगाविष|jroma=Dokurog|kroma=Dokgaegul|vi=Dokurog}}
+{{pokelist/lang|455|尖牙籠|尖牙笼|マスキッパ|Carnivine|Vortente|Venuflibis|무스틈니|Карнивайн|มัสคิปปา|मासखाट्रैप|jroma=Muskippa|kroma=Museuteumni|vi=Muskippa}}
+{{pokelist/lang|456|螢光魚|荧光鱼|ケイコウオ|Finneon|Ecayon|Finneon|형광어|Финнеон|เคโคโอ|मीनोसेंट|jroma=Keikouo|kroma=Hyeonggwangeo|vi=Keikouo}}
+{{pokelist/lang|457|霓虹魚|霓虹鱼|ネオラント|Lumineon|Lumineon|Lumineon|네오라이트|Люминеон|เนโอแลนท์|नियोनिश|jroma=Neolant|kroma=Neolite|vi=Neolant}}
+{{pokelist/lang|458|小球飛魚|小球飞鱼|タマンタ|Mantyke|Babimanta|Mantirps|타만타|Мантайк|ทาแมนทา|मैन्चा|jroma=Tamanta|kroma=Tamanta|vi=Tamanta}}
+{{pokelist/lang|459|雪笠怪||ユキカブリ|Snover|Blizzi|Shnebedeck|눈쓰개|Сноувер|ยูกิคาบูริ|हिमकैप|jroma=Yukikaburi|kroma=Nunsseugae|vi=Yukikaburi}}
+{{pokelist/lang|460|暴雪王||ユキノオー|Abomasnow|Blizzaroi|Rexblisar|눈설왕|Абомасноу|ยูกิโน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>ยูกิโนะโอ|बर्फ़ाशाह|jroma=Yukinooh|kroma=Nunseolwang|vi=Yukinooh}}
+{{pokelist/lang|461|瑪狃拉|玛狃拉|マニューラ|Weavile|Dimoret|Snibunna|포푸니라|Вивайл|มานิวลา|चंट्रिला|jroma=Manyula|kroma=Popunira|vi=Manyula}}
+{{pokelist/lang|462|自爆磁怪||ジバコイル|Magnezone|Magnezone|Magnezone|자포코일|Магнезон|จิบะคอยล์|मैग्नेज़ोन|jroma=Jibacoil|kroma=Zapokoil|vi=Jibacoil}}
+{{pokelist/lang|463|大舌舔||ベロベルト|Lickilicky|Coudlangue|Schlurplek|내룸벨트|Ликилики|เบโรเบลท์|लिकीलिकी|jroma=Berobelt|kroma=Naerumbelt|vi=Berobelt}}
+{{pokelist/lang|464|超甲狂犀||tw-hk=超鐵暴龍|cn=超铁暴龙|ドサイドン|Rhyperior|Rhinastoc|Rihornior|거대코뿌리|Райпериор|โดไซดอน|राइपिरियर|jroma=Dosidon|kroma=Geodaekopuri|vi=Dosidon}}
+{{pokelist/lang|465|巨蔓藤||モジャンボ|Tangrowth|Bouldeneu|Tangoloss|덩쿠림보|Тэнгроут|โมจัมโบ|उलझाम्बो|jroma=Mojumbo|kroma=Deongkurimbo|vi=Mojumbo}}
+{{pokelist/lang|466|電擊魔獸|电击魔兽|エレキブル|Electivire|Elekable|Elevoltek|에레키블|Электривайр|เอเลคิเบิล|इलेकेबल|jroma=Elekible|kroma=Elekible|vi=Elekible}}
+{{pokelist/lang|467|鴨嘴炎獸|鸭嘴炎兽|tw-hk=鴨嘴焰龍|cn=鸭嘴焰龙|ブーバーン|Magmortar|Maganon|Magbrant|마그마번|Магмортар|บูเบิร์น|मैग्मातोप|jroma=Booburn|kroma=Magmaburn|vi=Booburn}}
+{{pokelist/lang|468|波克基斯||トゲキッス|Togekiss|Togekiss|Togekiss|토게키스|Тогекисс|โทเกคิส|टोगेकिस|jroma=Togekiss|kroma=Togekiss|vi=Togekiss}}
+{{pokelist/lang|469|遠古巨蜓|远古巨蜓|tw-hk=梅卡陽瑪|cn=梅卡阳玛|メガヤンマ|Yanmega|Yanmega|Yanmega|메가자리|Янмега|เมกกะยันมะ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เมกะยันมา|हेलीमेगा|jroma=Megayanma|kroma=Megajari|vi=Megayanma}}
+{{pokelist/lang|470|葉伊布|叶伊布|tw=葉精靈|hk=葉伊貝|cn=叶精灵|リーフィア|Leafeon|Phyllali|Folipurba|리피아|Лифеон|ลีเฟีย|लीफ़ीवी|jroma=Leafia|kroma=Lipia|vi=Leafia}}
+{{pokelist/lang|471|冰伊布||tw=冰精靈|hk=冰伊貝|cn=冰精灵|グレイシア|Glaceon|Givrali|Glaziola|글레이시아|Глейсеон|กราเซีย|हिमीवी|jroma=Glacia|kroma=Geulleisia|vi=Glacia}}
+{{pokelist/lang|472|天蠍王|天蝎王|グライオン|Gliscor|Scorvol|Skorgro|글라이온|Глайскор|ไกลออน|ग्लाइबिडंक|jroma=Glion|kroma=Glion|vi=Glion}}
+{{pokelist/lang|473|象牙豬|象牙猪|マンムー|Mamoswine|Mammochon|Mamutel|맘모꾸리|Мамосвайн|แมมมู|मैमोथर|jroma=Mammoo|kroma=Mammokkuri|vi=Mammoo}}
+{{pokelist/lang|474|多邊獸Ｚ|多边兽Ｚ<br>{{tt|↓|2020年3月23日宣布<ref name = 简2003/>}}<br>多边兽乙型|tw=3D龍Z|hk=立方獸Z|cn=3D龙Z|ポリゴンＺ|Porygon-Z|Porygon-Z|Porygon-Z|폴리곤Z|Поригон-Z|โพรีกอน-แซด|पोरिगॉन-Z|jroma=Porygon-Z|kroma=PorygonZ|vi=Porygon-Z}}
+{{pokelist/lang|475|艾路雷朵||エルレイド|Gallade|Gallame|Galagladi|엘레이드|Галлейд|เอรูเรโด|एलब्लेड|jroma=Erureido|kroma=Ellade|vi=Erureido}}
+{{pokelist/lang|476|大朝北鼻||ダイノーズ|Probopass|Tarinorme|Voluminas|대코파스|Пробопасс|ไดโนซ|श्रीमैगनाक|jroma=Dainose|kroma=Daekopas|vi=Dainose}}
+{{pokelist/lang|477|黑夜魔靈|黑夜魔灵|zh=夜黑魔人|ヨノワール|Dusknoir|Noctunoir|Zwirrfinst|야느와르몽|Даскнуар|โยนัว<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>โยนัวร์|कालरैना|jroma=Yonoir|kroma=Yaneuwareumong|vi=Yonoir}}
+{{pokelist/lang|478|雪妖女||ユキメノコ|Froslass|Momartik|Frosdedje|눈여아|Фросласс|ยูกิเมโนโกะ|बर्फ़लिका|jroma=Yukimenoko|kroma=Nunyeoa|vi=Yukimenoko}}
+{{pokelist/lang|479|洛托姆||ロトム|Rotom|Motisma|Rotom|로토무|Ротом|โรตอม|रोटॉम|jroma=Rotom|kroma=Rotomu|vi=Rotom}}
+{{pokelist/lang|480|由克希||ユクシー|Uxie|Crehelf|Selfe|유크시|Юкси|ยุคซี|रहपरी|jroma=Yuxie|kroma=Yuxie|vi=Yuxie}}
+{{pokelist/lang|481|艾姆利多||エムリット|Mesprit|Crefollet|Vesprit|엠라이트|Месприт|เอ็มริต|स्यपरी|jroma=Emrit|kroma=Emrite|vi=Emrit}}
+{{pokelist/lang|482|亞克諾姆|亚克诺姆|アグノム|Azelf|Crefadet|Tobutz|아그놈|Азелф|อักนอม|मयपरी|jroma=Agnome|kroma=Agnome|vi=Agnome}}
+{{pokelist/lang|483|帝牙盧卡|帝牙卢卡|ディアルガ|Dialga|Dialga|Dialga|디아루가|Диалга|ดีอัลกา|डियाल्गा|jroma=Dialga|kroma=Dialga|vi=Dialga}}
+{{pokelist/lang|484|帕路奇亞|帕路奇亚|zh=帕路奇犽|パルキア|Palkia|Palkia|Palkia|펄기아|Палкия|พัลเกีย|पाल्किया|jroma=Palkia|kroma=Palkia|vi=Palkia}}
+{{pokelist/lang|485|席多藍恩|席多蓝恩|ヒードラン|Heatran|Heatran|Heatran|히드런|Хитран|ฮีดราน|हीट्रैन|jroma=Heatran|kroma=Heatran|vi=Heatran}}
+{{pokelist/lang|486|雷吉奇卡斯||レジギガス|Regigigas|Regigigas|Regigigas|레지기가스|Реджигигас|เรจิกิกัส|रेजिगिगस|jroma=Regigigas|kroma=Regigigas|vi=Regigigas}}
+{{pokelist/lang|487|騎拉帝納|骑拉帝纳|ギラティナ|Giratina|Giratina|Giratina|기라티나|Гиратина|กิราตินา|गिराटीना|jroma=Giratina|kroma=Giratina|vi=Giratina}}
+{{pokelist/lang|488|克雷色利亞|克雷色利亚|クレセリア|Cresselia|Cresselia|Cresselia|크레세리아|Кресселия|เครเซเลีย|क्रसेलिया|jroma=Cresselia|kroma=Cresselia|vi=Cresselia}}
+{{pokelist/lang|489|霏歐納|霏欧纳|フィオネ|Phione|Phione|Phione|피오네|Фиона|ฟีโอเน|फ़ियोने|jroma=Phione|kroma=Phione|vi=Phione}}
+{{pokelist/lang|490|瑪納霏|玛纳霏|マナフィ|Manaphy|Manaphy|Manaphy|마나피|Манафи|มานาฟี|मैनफ़ी|jroma=Manaphy|kroma=Manaphy|vi=Manaphy}}
+{{pokelist/lang|491|達克萊伊|达克莱伊|ダークライ|Darkrai|Darkrai|Darkrai|다크라이|Даркрай|ดาร์กไร|डार्कराय|jroma=Darkrai|kroma=Darkrai|vi=Darkrai}}
+{{pokelist/lang|492|謝米|谢米|tw-hk=潔咪|cn=洁咪|シェイミ|Shaymin|Shaymin|Shaymin|쉐이미|Шеймин|เชมิน|शेमिन|jroma=Shaymin|kroma=Shaymin|vi=Shaymin}}
+{{pokelist/lang|493|阿爾宙斯|阿尔宙斯|アルセウス|Arceus|Arceus|Arceus|아르세우스|Аркеус|อาร์เซอุส|आर्कियस|jroma=Arceus|kroma=Arceus|vi=Arceus}}
+|-
+| colspan="17" |
+===<span class="t-合众">'''[[第五世代]]'''</span>===
+{{pokelist/lang|494|比克提尼||cn=&mdash;|ビクティニ|Victini|Victini|Victini|비크티니|Виктини|วิคทินี|विक्टिनी|jroma=Victini|kroma=Victini|vi=Victini}}
+{{pokelist/lang|495|藤藤蛇||ツタージャ|Snivy|Vipélierre|Serpifeu|주리비얀|Снайви|ซึทาจะ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>สึทาจะ|वाईनेक|jroma=Tsutarja|kroma=Juribiyan|vi=Tsutarja}}
+{{pokelist/lang|496|青藤蛇||cn=&mdash;|ジャノビー|Servine|Lianaja|Efoserp|샤비|Сервайн|จาโนวี|सर्पाइन|jroma=Janovy|kroma=Syabi|vi=Janovy}}
+{{pokelist/lang|497|君主蛇||cn=&mdash;|ジャローダ|Serperior|Majaspic|Serpiroyal|샤로다|Серпериор|จาโลดา|सर्पिरियर|jroma=Jalorda|kroma=Syaroda|vi=Jalorda}}
+{{pokelist/lang|498|暖暖豬|暖暖猪|ポカブ|Tepig|Gruikui|Floink|뚜꾸리|Тепиг|โพคาบู|पिगर्मी|jroma=Pokabu|kroma=Ttukkuri|vi=Pokabu}}
+{{pokelist/lang|499|炒炒豬|炒炒猪|cn=&mdash;|チャオブー|Pignite|Grotichon|Ferkokel|챠오꿀|Пигнайт|จาโอบู|उष्मिग|jroma=Chaoboo|kroma=Chaokkul|vi=Chaoboo}}
+{{pokelist/lang|500|炎武王||cn=&mdash;|エンブオー|Emboar|Roitiflam|Flambirex|염무왕|Эмбор|เอ็นบูโอ|फ़ायविलॉर्ड|jroma=Enbuoh|kroma=Yeommuwang|vi=Enbuoh}}
+{{pokelist/lang|501|水水獺|水水獭|ミジュマル|Oshawott|Moustillon|Ottaro|수댕이|Ошавотт|มิจูมารุ|ममोलू|jroma=Mijumaru|kroma=Sudaengi|vi=Mijumaru}}
+{{pokelist/lang|502|雙刃丸|双刃丸|cn=&mdash;|フタチマル|Dewott|Mateloutre|Zwottronin|쌍검자비|Девотт|ฟุตาจิมารุ|सॉर्डोवार|jroma=Futachimaru|kroma=Ssangeomzabi|vi=Futachimaru}}
+{{pokelist/lang|503|大劍鬼|大剑鬼|cn=&mdash;|ダイケンキ|Samurott|Clamiral|Admurai|대검귀|Самуротт|ไดเคนคิ|राक्विसॉर्ड|jroma=Daikenki|kroma=Daegeomgwi|vi=Daikenki}}
+{{pokelist/lang|504|探探鼠||ミネズミ|Patrat|Ratentif|Nagelotz|보르쥐|Патрат|มิเนซูมิ|मूष्काउट|jroma=Minezumi|kroma=Borujwi|vi=Minezumi}}
+{{pokelist/lang|505|步哨鼠||ミルホッグ|Watchog|Miradar|Kukmarda|보르그|Уочхог|มิรูฮอก|पहरॉग|jroma=Miruhog|kroma=Borugu|vi=Miruhoggu}}
+{{pokelist/lang|506|小約克|小约克|ヨーテリー|Lillipup|Ponchiot|Yorkleff|요테리|Лиллипап|โยเทอรี|लिलपप|jroma=Yorterrie|kroma=Yorterrie|vi=Yorterrie}}
+{{pokelist/lang|507|哈約克|哈约克|cn=&mdash;|ハーデリア|Herdier|Ponchien|Terribark|하데리어|Хардиер|เฮอเดอเรีย|टोलीयर|jroma=Herderrie|kroma=Herderrie|vi=Haderia}}
+{{pokelist/lang|508|長毛狗|长毛狗|cn=&mdash;|ムーランド|Stoutland|Mastouffe|Bissbark|바랜드|Стаутлэнд|มูแลนด์|ज़बरडॉग|jroma=Mooland|kroma=Baland|vi=Murando}}
+{{pokelist/lang|509|扒手貓|扒手猫|cn=&mdash;|チョロネコ|Purrloin|Chacripan|Felilou|쌔비냥|Пуррлойн|โจโรเนโกะ|चोरोकैट|jroma=Choroneko|kroma=Ssaebinyang|vi=Choroneko}}
+{{pokelist/lang|510|酷豹||cn=&mdash;|レパルダス|Liepard|Léopardas|Kleoparda|레파르다스|Лайпард|เลพัลดัส|तेंदुआस|jroma=Lepardas|kroma=Lepardas|vi=Lepardas}}
+{{pokelist/lang|511|花椰猴||ヤナップ|Pansage|Feuillajou|Vegimak|야나프|Пансейдж|ยานัปปุ|शाकपि|jroma=Yanappu|kroma=Yanappu|vi=Yanappu}}
+{{pokelist/lang|512|花椰猿||cn=&mdash;|ヤナッキー|Simisage|Feuiloutan|Vegichita|야나키|Симисейдж|ยานักกี|वानशाक|jroma=Yanakkie|kroma=Yanakkie|vi=Yanakkie}}
+{{pokelist/lang|513|爆香猴||cn=&mdash;|バオップ|Pansear|Flamajou|Grillmak|바오프|Пансир|บาอปปุ|रोस्टकपि|jroma=Baoppu|kroma=Baoppu|vi=Baoppu}}
+{{pokelist/lang|514|爆香猿||cn=&mdash;|バオッキー|Simisear|Flamoutan|Grillchita|바오키|Симисир|บาอกกี|वानरोस्ट|jroma=Baokkie|kroma=Baokkie|vi=Baokkie}}
+{{pokelist/lang|515|冷水猴||ヒヤップ|Panpour|Flotajou|Sodamak|앗차프|Панпур|ฮิยัปปุ|नीरकपि|jroma=Hiyappu|kroma=Atchappu|vi=Hiyappu}}
+{{pokelist/lang|516|冷水猿||cn=&mdash;|ヒヤッキー|Simipour|Flotoutan|Sodachita|앗차키|Симипур|ฮิยักกี|वानीर|jroma=Hiyakkie|kroma=Atchakkie|vi=Hiyakkie}}
+{{pokelist/lang|517|食夢夢|食梦梦|ムンナ|Munna|Munna|Somniam|몽나|Мунна|มุนนะ|मूना|jroma=Munna|kroma=Mongna|vi=Munna}}
+{{pokelist/lang|518|夢夢蝕|梦梦蚀|cn=&mdash;|ムシャーナ|Musharna|Mushana|Somnivora|몽얌나|Мушарна|มุชานา|मूशर्ना|jroma=Musharna|kroma=Mongyamna|vi=Musharna}}
+{{pokelist/lang|519|豆豆鴿|豆豆鸽|cn=&mdash;|マメパト|Pidove|Poichigeon|Dusselgurr|콩둘기|Пидав|มาเมพาโตะ|कबूटिंगा|jroma=Mamepato|kroma=Kongdulgi|vi=Mamepato}}
+{{pokelist/lang|520|咕咕鴿|咕咕鸽|tw-hk=波波鴿|cn=&mdash;|ハトーボー|Tranquill|Colombeau|Navitaub|유토브|Транквилл|ฮาโทโบ|यूटरगू|jroma=Hatoboh|kroma=Yutobu|vi=Hatooboo}}
+{{pokelist/lang|521|高傲雉雞|高傲雉鸡|tw-hk=轟隆雉雞|cn=&mdash;|ケンホロウ|Unfezant|Déflaisan|Fasasnob|켄호로우|Унфезант|เคนโฮโล|कब्रूटर|jroma=Kenhallow|kroma=Kenhorrow|vi=Kenhallow}}
+{{pokelist/lang|522|斑斑馬|斑斑马|シママ|Blitzle|Zébribon|Elezeba|줄뮤마|Блитцл|ชิมามา|हॉस्ट्राइप|jroma=Shimama|kroma=Julmyuma|vi=Shimama}}
+{{pokelist/lang|523|雷電斑馬|雷电斑马|cn=&mdash;|ゼブライカ|Zebstrika|Zéblitz|Zebritz|제브라이카|Зебстрика|ซีบรายกา|ज़ेबस्ट्राइका|jroma=Zebraika|kroma=Zebraika|vi=Zeburaika}}
+{{pokelist/lang|524|石丸子||cn=&mdash;|ダンゴロ|Roggenrola|Nodulithe|Kiesling|단굴|Роггенрола|ดันโกโร|लडूगो|jroma=Dangoro|kroma=Dangul|vi=Dangoro}}
+{{pokelist/lang|525|地幔岩||cn=&mdash;|ガントル|Boldore|Géolithe|Sedimantur|암트르|Болдор|กันเทิล|कोरटान|jroma=Gantle|kroma=Amtru|vi=Gantle}}
+{{pokelist/lang|526|龐岩怪|庞岩怪|cn=&mdash;|ギガイアス|Gigalith|Gigalithe|Brockoloss|기가이어스|Гигалит|กิไกอาซ|गीगायथर|jroma=Gigaiath|kroma=Gigaiath|vi=Gigaiasu}}
+{{pokelist/lang|527|滾滾蝙蝠|滚滚蝙蝠|cn=&mdash;|コロモリ|Woobat|Chovsourir|Fleknoil|또르박쥐|Вубат|โคโรโมริ|चमिचक|jroma=Koromori|kroma=Ttorbakjwi|vi=Koromori}}
+{{pokelist/lang|528|心蝙蝠||cn=&mdash;|ココロモリ|Swoobat|Rhinolove|Fletiamo|맘박쥐|Свубат|โคโคโรโมริ|चमगार्ट|jroma=Kokoromori|kroma=Mambakjwi|vi=Kokoromori}}
+{{pokelist/lang|529|螺釘地鼠|螺钉地鼠|cn=&mdash;|モグリュー|Drilbur|Rototaupe|Rotomurf|두더류|Дрилбур|โมกุริว|मोलड्रिल|jroma=Mogurew|kroma=Dudeoryu|vi=Moguryuu}}
+{{pokelist/lang|530|龍頭地鼠|龙头地鼠|ドリュウズ|Excadrill|Minotaupe|Stalobor|몰드류|Экскадрилл|โดริวซึ|क्राउंडर|jroma=Doryuzu|kroma=Moldryu|vi=Doryuzu}}
+{{pokelist/lang|531|差不多娃娃||cn=&mdash;|タブンネ|Audino|Nanméouïe|Ohrdoch|다부니|Одино|ทาบุนเนะ|ऑहैना|jroma=Tabunne|kroma=Dabunie|vi=Tabunne}}
+{{pokelist/lang|532|搬運小匠|搬运小匠|cn=&mdash;|ドッコラー|Timburr|Charpenti|Praktibalk|으랏차|Тимбёрр|ด็อคโคเรอร์|हुइशा|jroma=Dokkorer|kroma=Uratcha|vi=Dokkora}}
+{{pokelist/lang|533|鐵骨土人|铁骨土人|cn=&mdash;|ドテッコツ|Gurdurr|Ouvrifier|Strepoli|토쇠골|Гурдурр|โดเท็คคทซึ|कॉलोहार्ड|jroma=Dotekkotsu|kroma=Tosoegol|vi=Dotekkotsu}}
+{{pokelist/lang|534|修建老匠||tw-hk=修繕老頭|cn=&mdash;|ローブシン|Conkeldurr|Bétochef|Meistagrif|노보청|Конклдурр|โรบูชิน|बूडाबिल्डा|jroma=Roubushin|kroma=Nobocheong|vi=Roubushin}}
+{{pokelist/lang|535|圓蝌蚪|圆蝌蚪|cn=&mdash;|オタマロ|Tympole|Tritonde|Schallquap|동챙이|Тимпоул|โอทามาโร|डिंबराउंड|jroma=Otamaro|kroma=Dongchaengi|vi=Otamaro}}
+{{pokelist/lang|536|藍蟾蜍|蓝蟾蜍|cn=&mdash;|ガマガル|Palpitoad|Batracné|Mebrana|두까비|Палпитоуд|กามาการุ|मेंटोडर|jroma=Gamagaru|kroma=Dukkabi|vi=Gamagaru}}
+{{pokelist/lang|537|蟾蜍王||cn=&mdash;|ガマゲロゲ|Seismitoad|Crapustule|Branawarz|두빅굴|Сейсмитоуд|กามาเกโรเกะ|टरट्रोडार|jroma=Gamageroge|kroma=Dubiggul|vi=Gamageroge}}
+{{pokelist/lang|538|投摔鬼||tw-hk=投射鬼|cn=&mdash;|ナゲキ|Throh|Judokrak|Jiutesto|던지미|Трох|นาเกคิ|थ्रोडानव|jroma=Nageki|kroma=Deonjimi|vi=Nageki}}
+{{pokelist/lang|539|打擊鬼|打击鬼|cn=&mdash;|ダゲキ|Sawk|Karaclée|Karadonis|타격귀|Суок|ดาเกคิ|वार्डानव|jroma=Dageki|kroma=Tagyeokgwi|vi=Dageki}}
+{{pokelist/lang|540|蟲寶包|虫宝包|cn=&mdash;|クルミル|Sewaddle|Larveyette|Strawickl|두르보|Севаддл|คูรูมีรุ|लिपत्ता|jroma=Kurumiru|kroma=Durbo|vi=Kurumiru}}
+{{pokelist/lang|541|寶包繭|宝包茧|cn=&mdash;|クルマユ|Swadloon|Couverdure|Folikon|두르쿤|Свадлун|คูรูมายุ|लिपटाकून|jroma=Kurumayu|kroma=Durcoon|vi=Kurumayu}}
+{{pokelist/lang|542|保母蟲|保姆虫|cn=&mdash;|ハハコモリ|Leavanny|Manternel|Matrifol|모아머|Ливанни|ฮาฮาโคโมริ|आईलीफ़|jroma=Hahakomori|kroma=Moameo|vi=Hahakomori}}
+{{pokelist/lang|543|百足蜈蚣||cn=&mdash;|フシデ|Venipede|Venipatte|Toxiped|마디네|Венипид|ฟูชิเดะ|खंजूरा|jroma=Fushide|kroma=Madine|vi=Fushide}}
+{{pokelist/lang|544|車輪毬|车轮球|cn=&mdash;|ホイーガ|Whirlipede|Scobolide|Rollum|휠구|Вирлипид|วีกา|रिमॉथ|jroma=Wheega|kroma=Hwilgu|vi=Hoiiga}}
+{{pokelist/lang|545|蜈蚣王||cn=&mdash;|ペンドラー|Scolipede|Brutapode|Cerapendra|펜드라|Сколипид|เพนโดรา|विषाजूरा|jroma=Pendror|kroma=Pendror|vi=Pendra}}
+{{pokelist/lang|546|木棉球||cn=&mdash;|モンメン|Cottonee|Doudouvet|Waumboll|소미안|Коттони|โมนเมน|कॉटनी|jroma=Monmen|kroma=Somian|vi=Monmen}}
+{{pokelist/lang|547|風妖精|风妖精|cn=&mdash;|エルフーン|Whimsicott|Farfaduvet|Elfun|엘풍|Вимсикотт|เอลฟุน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เอลฟูน|एल्फ़ायू|jroma=Elfuun|kroma=Elfuun|vi=Elfuun}}
+{{pokelist/lang|548|百合根娃娃||cn=&mdash;|チュリネ|Petilil|Chlorobule|Lilminip|치릴리|Петилил|จูริเน|रूटिलि|jroma=Churine|kroma=Chirilri|vi=Churine}}
+{{pokelist/lang|549|裙兒小姐|裙儿小姐|cn=&mdash;|ドレディア|Lilligant|Fragilady|Dressella|드레디어|Лиллигант|เดรเดีย|सजलिलि|jroma=Dredear|kroma=Dredear|vi=Dredear}}
+{{pokelist/lang|550|野蠻鱸魚|野蛮鲈鱼|tw-hk=勇士鱸魚|cn=&mdash;|バスラオ|Basculin|Bargantua|Barschuft|배쓰나이|Баскулин|บาสราโอ|मरडीन|jroma=Bassrao|kroma=Bessnai|vi=Basurao}}
+{{pokelist/lang|551|黑眼鱷|黑眼鳄|cn=&mdash;|メグロコ|Sandile|Mascaïman|Ganovil|깜눈크|Сэндайл|เมะกุโรโกะ|नैनक्रोका|jroma=Meguroco|kroma=Kkamnunku|vi=Meguroko}}
+{{pokelist/lang|552|混混鱷|混混鳄|cn=&mdash;|ワルビル|Krokorok|Escroco|Rokkaiman|악비르|Крокорок|วารุวิล|अड़ियाल|jroma=Waruvile|kroma=Akbir|vi=Waruviru}}
+{{pokelist/lang|553|流氓鱷|流氓鳄|cn=&mdash;|ワルビアル|Krookodile|Crocorible|Rabigator|악비아르|Крукодайл|วารุเวียล|बुराडियाल|jroma=Waruvial|kroma=Akbiar|vi=Waruvial}}
+{{pokelist/lang|554|火紅不倒翁|火红不倒翁|cn=&mdash;|ダルマッカ|Darumaka|Darumarond|Flampion|달막화|Дарумака|ดารุมักกะ|डारुमाग|jroma=Darumakka|kroma=Dalmakhwa|vi=Darumakka}}
+{{pokelist/lang|555|達摩狒狒|达摩狒狒|cn=&mdash;|ヒヒダルマ|Darmanitan|Darumacho|Flampivian|불비달마|Дарманитан|ฮิฮิดารุมะ|डारुमागून|jroma=Hihidaruma|kroma=Bulbidalma|vi=Hihidaruma}}
+{{pokelist/lang|556|沙鈴仙人掌|沙铃仙人掌|tw-hk=街頭沙鈴|cn=&mdash;|マラカッチ|Maractus|Maracachi|Maracamba|마라카치|Марактус|มาราคัจจิ|जुनजुनाची|jroma=Maracacchi|kroma=Maracacchi|vi=Maracacchi}}
+{{pokelist/lang|557|石居蟹||cn=&mdash;|イシズマイ|Dwebble|Crabicoque|Lithomith|돌살이|Двеббл|อิชิซึไม|निवास्टोन|jroma=Ishizumai|kroma=Dolsari|vi=Ishizumai}}
+{{pokelist/lang|558|岩殿居蟹||cn=&mdash;|イワパレス|Crustle|Crabaraque|Castellith|암팰리스|Крастл|อิวาพาเลซ|पैलेशैल|jroma=Iwapalace|kroma=Ampalace|vi=Iwapalace}}
+{{pokelist/lang|559|滑滑小子||tw-hk=滑頭小子|cn=&mdash;|ズルッグ|Scraggy|Baggiguane|Zurrokex|곤율랭|Скрэгги|ซึรุกกุ|स्किडिली|jroma=Zuruggu|kroma=Gonyulraeng|vi=Zuruggu}}
+{{pokelist/lang|560|頭巾混混|头巾混混|cn=&mdash;|ズルズキン|Scrafty|Baggaïd|Irokex|곤율거니|Скрафти|ซึรุซึคิน|टोपीबान|jroma=Zuruzukin|kroma=Gonyulgeoni|vi=Zuruzukin}}
+{{pokelist/lang|561|象徵鳥|象征鸟|cn=&mdash;|シンボラー|Sigilyph|Cryptéro|Symvolara|심보러|Сигилиф|ซิมโบลา|सिम्बलाय|jroma=Symboler|kroma=Symboler|vi=Symboler}}
+{{pokelist/lang|562|哭哭面具||cn=&mdash;|デスマス|Yamask|Tutafeh|Makabaja|데스마스|Ямаск|เดซึมาซึ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เดธมาส|मौस्काब|jroma=Desumasu|kroma=Desumasu|vi=Desumasu}}
+{{pokelist/lang|563|死神棺|死神棺<br>{{tt|↓|2020年10月20日宣布}}<br>迭失棺|cn=&mdash;|デスカーン|Cofagrigus|Tutankafer|Echnatoll|데스니칸|Кофагригус|เดซึคาน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เดธคาน|डैमौफ़न|jroma=Desukarn|kroma=Desunikan|vi=Desukaan}}
+{{pokelist/lang|564|原蓋海龜|原盖海龟|cn=&mdash;|プロトーガ|Tirtouga|Carapagos|Galapaflos|프로토가|Тиртуга|โปรโตกา|प्रोटोकूर्म|jroma=Protoga|kroma=Protoga|vi=Protoga}}
+{{pokelist/lang|565|肋骨海龜|肋骨海龟|アバゴーラ|Carracosta|Mégapagos|Karippas|늑골라|Карракоста|อบาโกรา|रिबोटोशेल|jroma=Abagoura|kroma=Neukgolra|vi=Abagoura}}
+{{pokelist/lang|566|始祖小鳥|始祖小鸟|cn=&mdash;|アーケン|Archen|Arkéapti|Flapteryx|아켄|Аркен|อาเคน|आर्किया|jroma=Archen|kroma=Aken|vi=Arken}}
+{{pokelist/lang|567|始祖大鳥|始祖大鸟|cn=&mdash;|アーケオス|Archeops|Aéroptéryx|Aeropteryx|아케오스|Аркеопс|อาเคโอส|आर्कियरी|jroma=Archeos|kroma=Akeos|vi=Arkeos}}
+{{pokelist/lang|568|破破袋||cn=&mdash;|ヤブクロン|Trubbish|Miamiasme|Unratütox|깨봉이|Траббиш|ยาบุคุรอน|कचरैग|jroma=Yabukuron|kroma=Kkaebongi|vi=Yabukuron}}
+{{pokelist/lang|569|灰塵山|灰尘山|cn=&mdash;|ダストダス|Garbodor|Miasmax|Deponitox|더스트나|Гарбодор|ดัสต์ดาส|कूड़ाबूड़ा|jroma=Dustdas|kroma=Dustna|vi=Dasutodasu}}
+{{pokelist/lang|570|索羅亞|索罗亚|cn=&mdash;|ゾロア|Zorua|Zorua|Zorua|조로아|Зоруа|โซรัว|ज़ोरुआ|jroma=Zorua|kroma=Zorua|vi=Zoroa}}
+{{pokelist/lang|571|索羅亞克|索罗亚克|cn=&mdash;|ゾロアーク|Zoroark|Zoroark|Zoroark|조로아크|Зороарк|โซโรอาร์ค|ज़ोरोआर्क|jroma=Zoroark|kroma=Zoroark|vi=Zoroark}}
+{{pokelist/lang|572|泡沫栗鼠||cn=&mdash;|チラーミィ|Minccino|Chinchidou|Picochilla|치라미|Минччино|จิลามี|मिंचीनो|jroma=Chillarmy|kroma=Chillarmy|vi=Chillarmy}}
+{{pokelist/lang|573|奇諾栗鼠|奇诺栗鼠|cn=&mdash;|チラチーノ|Cinccino|Pashmilla|Chillabell|치라치노|Чинччино|จิลัคจิโน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>จิลาจีโน|चिंचीनो|jroma=Chillaccino|kroma=Chillaccino|vi=Chillaccino}}
+{{pokelist/lang|574|哥德寶寶|哥德宝宝|cn=&mdash;|ゴチム|Gothita|Scrutella|Mollimorba|고디탱|Гофита|โกธิมู|गोलगॉथ|jroma=Gothimu|kroma=Goditeng|vi=Gochimu}}
+{{pokelist/lang|575|哥德小童||cn=&mdash;|ゴチミル|Gothorita|Mesmérella|Hypnomorba|고디보미|Гофорита|โกธิมิรุ|गॉथनिहार|jroma=Gothimiru|kroma=Godibomi|vi=Gochimiru}}
+{{pokelist/lang|576|哥德小姐||cn=&mdash;|ゴチルゼル|Gothitelle|Sidérella|Morbitesse|고디모아젤|Гофителль|โกธิรูเซล|गॉथीमिसी|jroma=Gothiruselle|kroma=Godimoiselle|vi=Gochiruzeru}}
+{{pokelist/lang|577|單卵細胞球|单卵细胞球|cn=&mdash;|ユニラン|Solosis|Nucléos|Monozyto|유니란|Солосис|ยูนิรัน|एकोवू|jroma=Uniran|kroma=Uniran|vi=Yuniran}}
+{{pokelist/lang|578|雙卵細胞球|双卵细胞球|cn=&mdash;|ダブラン|Duosion|Méios|Mitodos|듀란|Дуожн|ดาบูลัน|डूओवा|jroma=Doublan|kroma=Dyuran|vi=Daburan}}
+{{pokelist/lang|579|人造細胞卵|人造细胞卵|cn=&mdash;|ランクルス|Reuniclus|Symbios|Zytomega|란쿨루스|Реюниклюс|แลนคูลัส|ओवाकनेक|jroma=Lanculus|kroma=Lanculus|vi=Lanculus}}
+{{pokelist/lang|580|鴨寶寶|鸭宝宝|コアルヒー|Ducklett|Couaneton|Piccolente|꼬지보리|Даклетт|โคอารูฮิ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>โคอารูฮี|डकचा|jroma=Koaruhie|kroma=Kkojibori|vi=Koaruhii}}
+{{pokelist/lang|581|舞天鵝|舞天鹅|tw-hk=首席天鵝|cn=首席天鹅|スワンナ|Swanna|Lakmécygne|Swaroness|스완나|Суанна|สวอนนา|हंसोना|jroma=Swanna|kroma=Swanna|vi=Swanna}}
+{{pokelist/lang|582|迷你冰||cn=&mdash;|バニプッチ|Vanillite|Sorbébé|Gelatini|바닐프티|Ваниллайт|วานิเพ็ตติ|वनीलर्फ़|jroma=Vanipeti|kroma=Vanipeti|vi=Banipucchi}}
+{{pokelist/lang|583|多多冰||cn=&mdash;|バニリッチ|Vanillish|Sorboul|Gelatroppo|바닐리치|Ваниллиш|วานิริช|वनीरिच|jroma=Vanirich|kroma=Vanirich|vi=Baniricchi}}
+{{pokelist/lang|584|雙倍多多冰|双倍多多冰|cn=&mdash;|バイバニラ|Vanilluxe|Sorbouboul|Gelatwino|배바닐라|Ваниллюкс|ไบวานิลลา|ट्विनिला|jroma=Baivanilla|kroma=Baevanilla|vi=Baibanila}}
+{{pokelist/lang|585|四季鹿||cn=&mdash;|シキジカ|Deerling|Vivaldaim|Sesokitz|사철록|Дирлинг|ชิคิจิกะ|हिरितु|jroma=Shikijika|kroma=Sacheolrok|vi=Shikijika}}
+{{pokelist/lang|586|萌芽鹿||tw-hk=芽吹鹿|cn=&mdash;|メブキジカ|Sawsbuck|Haydaim|Kronjuwild|바라철록|Сосбак|เมบูคิจิกะ|मौसबडीयर|jroma=Mebukijika|kroma=Baracheolrok|vi=Mebukijika}}
+{{pokelist/lang|587|電飛鼠|电飞鼠|tw-hk=導電飛鼠|cn=&mdash;|エモンガ|Emolga|Emolga|Emolga|에몽가|Эмолга|เอมอนกา|इमोल्गा|jroma=Emolga|jromaold=Emonga|kroma=Emonga|vi=Emonga}}
+{{pokelist/lang|588|蓋蓋蟲|盖盖虫|cn=&mdash;|カブルモ|Karrablast|Carabing|Laukaps|딱정곤|Каррабласт|คาบูรูโมะ|कवरीटल|jroma=Kaburumo|kroma=Ttakjeonggon|vi=Kaburumo}}
+{{pokelist/lang|589|騎士蝸牛|骑士蜗牛|cn=&mdash;|シュバルゴ|Escavalier|Lançargot|Cavalanzas|슈바르고|Эскавальер|ชูวัลโก|नाइटसीप|jroma=Chevargo|kroma=Chevargo|vi=Chevargo}}
+{{pokelist/lang|590|哎呀球菇||tw=寶貝球菇|hk=精靈球菇|cn=&mdash;|タマゲタケ|Foongus|Trompignon|Tarnpignon|깜놀버슬|Фунгус|ทามาเกะทาเคะ|मशहैरान|jroma=Tamagetake|kroma=Kamnolberseul|vi=Tamagetake}}
+{{pokelist/lang|591|敗露球菇|败露球菇|tw-hk=暴露菇|cn=&mdash;|モロバレル|Amoonguss|Gaulet|Hutsassa|뽀록나|Амунгус|โมโรบาเรรุ|पूराफ़ाश|jroma=Morobareru|kroma=Pporokna|vi=Morobareru}}
+{{pokelist/lang|592|輕飄飄|轻飘飘|cn=&mdash;|プルリル|Frillish|Viskuse|Quabbel|탱그릴|Фриллиш|พูรูริล|फ़्रिलिश|jroma=Pururill|kroma=Tengguril|vi=Pururiru}}
+{{pokelist/lang|593|胖嘟嘟||cn=&mdash;|ブルンゲル|Jellicent|Moyade|Apoquallyp|탱탱겔|Джеллисент|บูรุนเจล|जेलीहिल|jroma=Burungel|kroma=Taengtaenggel|vi=Burungeru}}
+{{pokelist/lang|594|保母曼波|保姆曼波|cn=&mdash;|ママンボウ|Alomomola|Mamanbo|Mamolida|맘복치|Аломомола|มามันโบ|अम्मोला|jroma=Mamanbou|kroma=Mambokchi|vi=Mamanbou}}
+{{pokelist/lang|595|電電蟲|电电虫|cn=&mdash;|バチュル|Joltik|Statitik|Wattzapf|피쪼옥|Джолтик|บาชูรุ|बिज़ॉर्ब|jroma=Bachuru|kroma=Pazzouok|vi=Bachuru}}
+{{pokelist/lang|596|電蜘蛛|电蜘蛛|cn=&mdash;|デンチュラ|Galvantula|Mygavolt|Voltula|전툴라|Галвантула|เดนทูลา|टरैंट्रिका|jroma=Dentula|kroma=Jeontula|vi=Dentula}}
+{{pokelist/lang|597|種子鐵球|种子铁球|cn=&mdash;|テッシード|Ferroseed|Grindur|Kastadur|철시드|Ферросид|เทสซีด|लौसीडो|jroma=Tesseed|kroma=Cheolseed|vi=Tesseed}}
+{{pokelist/lang|598|堅果啞鈴|坚果哑铃|cn=&mdash;|ナットレイ|Ferrothorn|Noacier|Tentantel|너트령|Ферроторн|นัทเทรย์|डंबलनट|jroma=Nutrey|kroma=Nutryung|vi=Nutrey}}
+{{pokelist/lang|599|齒輪兒|齿轮儿|cn=&mdash;|ギアル|Klink|Tic|Klikk|기어르|Клинк|เกียร์|गेरारी|jroma=Giaru|kroma=Giaru|vi=Giaru}}
+{{pokelist/lang|600|齒輪組|齿轮组|cn=&mdash;|ギギアル|Klang|Clic|Kliklak|기기어르|Кланг|กิเกียร์|गेरारीरी|jroma=Gigiaru|kroma=Gigiaru|vi=Gigiaru}}
+{{pokelist/lang|601|齒輪怪|齿轮怪|cn=&mdash;|ギギギアル|Klinklang|Cliticlic|Klikdiklak|기기기어르|Клинкланг|กิกิเกียร์|गेरारीरीरी|jroma=Gigigiaru|kroma=Gigigiaru|vi=Gigigiaru}}
+{{pokelist/lang|602|麻麻小魚|麻麻小鱼|cn=&mdash;|シビシラス|Tynamo|Anchwatt|Zapplardin|저리어|Тинамо|ชิบิชิราซึ|लकवारा|jroma=Shibishirasu|kroma=Jeorieo|vi=Shibishirasu}}
+{{pokelist/lang|603|麻麻鰻|麻麻鳗|cn=&mdash;|シビビール|Eelektrik|Lampéroie|Zapplalek|저리릴|Электрик|ชิบิบีล|ईलेक्वा|jroma=Shibibeel|kroma=Jeoriril|vi=Shibibeel}}
+{{pokelist/lang|604|麻麻鰻魚王|麻麻鳗鱼王|cn=&mdash;|シビルドン|Eelektross|Ohmassacre|Zapplarang|저리더프|Электросс|ชิบิรูดอน|ईलेक्वाडर|jroma=Shibirudon|kroma=Jeorideof|vi=Shibirudon}}
+{{pokelist/lang|605|小灰怪||cn=&mdash;|リグレー|Elgyem|Lewsor|Pygraulon|리그레|Элгием|ลีเกรย์|एलीग्रे|jroma=Ligray|kroma=Ligray|vi=Rigure}}
+{{pokelist/lang|606|大宇怪||cn=&mdash;|オーベム|Beheeyem|Neitram|Megalon|벰크|Бехийем|โอเบ็ม|बिगाईयन|jroma=Ohbem|kroma=Bemk|vi=Ohbemu}}
+{{pokelist/lang|607|燭光靈|烛光灵|cn=&mdash;|ヒトモシ|Litwick|Funécire|Lichtel|불켜미|Литвик|ฮิโตโมชิ|मोबाति|jroma=Hitomoshi|kroma=Bulkyeomi|vi=Hitomoshi}}
+{{pokelist/lang|608|燈火幽靈|灯火幽灵|cn=&mdash;|ランプラー|Lampent|Mélancolux|Laternecto|램프라|Лампент|แลมพูลา|लौमटेन|jroma=Lampler|kroma=Lampler|vi=Lampura}}
+{{pokelist/lang|609|水晶燈火靈|水晶灯火灵|cn=&mdash;|シャンデラ|Chandelure|Lugulabre|Skelabra|샹델라|Шанделюр|แชนเดลา|झूमड्रेला|jroma=Chandela|kroma=Chandela|vi=Shandera}}
+{{pokelist/lang|610|牙牙||キバゴ|Axew|Coupenotte|Milza|터검니|Эксью|คิบาโกะ|फ़ैंगजॉ|jroma=Kibago|kroma=Teogeomni|vi=Kibago}}
+{{pokelist/lang|611|斧牙龍|斧牙龙|cn=&mdash;|オノンド|Fraxure|Incisache|Sharfax|액슨도|Фрэкшур|โอโนนโดะ|कुल्ड्राडी|jroma=Onondo|kroma=Axndo|vi=Onondo}}
+{{pokelist/lang|612|雙斧戰龍|双斧战龙|cn=&mdash;|オノノクス|Haxorus|Tranchodon|Maxax|액스라이즈|Хаксорус|โอโนโนคุส|कुल्ड्राडर|jroma=Ononokus|kroma=Axrise|vi=Ononokusu}}
+{{pokelist/lang|613|噴嚏熊|喷嚏熊|cn=&mdash;|クマシュン|Cubchoo|Polarhume|Petznief|코고미|Кабчу|คูมะชุน|रीच्छू|jroma=Kumasyun|kroma=Kogomi|vi=Kumashun}}
+{{pokelist/lang|614|凍原熊|冻原熊|cn=&mdash;|ツンベアー|Beartic|Polagriffe|Siberio|툰베어|Бертик|ทันแบร์|बेयरटिक|jroma=Tunbear|kroma=Tunbear|vi=Tsunbear}}
+{{pokelist/lang|615|幾何雪花|几何雪花|cn=&mdash;|フリージオ|Cryogonal|Hexagel|Frigometri|프리지오|Криогонал|ฟรีจิโอ|फ़्रिज़ोमेट्री|jroma=Freegeo|kroma=Freegeo|vi=Freegeo}}
+{{pokelist/lang|616|小嘴蝸|小嘴蜗|cn=&mdash;|チョボマキ|Shelmet|Escargaume|Schnuthelm|쪼마리|Шелмет|โชโบมากิ|शेलमेट|jroma=Chobomaki|kroma=Jjomari|vi=Chobomaki}}
+{{pokelist/lang|617|敏捷蟲|敏捷虫|cn=&mdash;|アギルダー|Accelgor|Limaspeed|Hydragil|어지리더|Акселгор|อกิลดา|फ़ुरडीला|jroma=Agilder|kroma=Eojirideo|vi=Agilder}}
+{{pokelist/lang|618|泥巴魚|泥巴鱼|cn=&mdash;|マッギョ|Stunfisk|Limonde|Flunschlik|메더|Станфиск|แมกเกียว<br>{{tt|↓|官网图鉴2022年5月24日}}<br>มักเกียว|मडली|jroma=Maggyo|kroma=Medeo|vi=Maggyo}}
+{{pokelist/lang|619|功夫鼬||cn=&mdash;|コジョフー|Mienfoo|Kungfouine|Lin-Fu|비조푸|Минфу|โคโจฟู|कुंफ़ीज़ल|jroma=Kojofu|kroma=Bizofu|vi=Kojyofu}}
+{{pokelist/lang|620|師父鼬|师父鼬|cn=&mdash;|コジョンド|Mienshao|Shaofouine|Wie-Shu|비조도|Миншао|โคโจนโดะ|वीज़्टाइल|jroma=Kojondo|kroma=Bizodo|vi=Kojondo}}
+{{pokelist/lang|621|赤面龍|赤面龙|cn=&mdash;|クリムガン|Druddigon|Drakkarmin|Shardrago|크리만|Драддигон|คริมแกน|क्रिमचेरा|jroma=Crimgan|kroma=Criman|vi=Kurimugan}}
+{{pokelist/lang|622|泥偶小人||cn=&mdash;|ゴビット|Golett|Gringolem|Golbit|골비람|Голетт|โกบิท|गोलमिटिल|jroma=Gobit|kroma=Golbiram|vi=Gobbit}}
+{{pokelist/lang|623|泥偶巨人||cn=&mdash;|ゴルーグ|Golurk|Golemastoc|Golgantes|골루그|Голарк|โกลูก|गोलायेंट|jroma=Goloog|kroma=Goloog|vi=Goloog}}
+{{pokelist/lang|624|駒刀小兵|驹刀小兵|cn=&mdash;|コマタナ|Pawniard|Scalpion|Gladiantri|자망칼|Поуниард|โคมาทานา|मोराटाना|jroma=Komatana|kroma=Jamangkal|vi=Komatana}}
+{{pokelist/lang|625|劈斬司令|劈斩司令|cn=&mdash;|キリキザン|Bisharp|Scalproie|Caesurio|절각참|Бишарп|คิริคิซัน|वज़ीरेचॉप|jroma=Kirikizan|kroma=Jeolgakcham|vi=Kirikizan}}
+{{pokelist/lang|626|爆炸頭水牛|爆炸头水牛|tw-hk=爆爆頭水牛|cn=&mdash;|バッフロン|Bouffalant|Frison|Bisofank|버프론|Буффалант|บัฟฟรอน|घुंगरेलो|jroma=Buffron|kroma=Buffron|vi=Baffuron}}
+{{pokelist/lang|627|毛頭小鷹|毛头小鹰|cn=&mdash;|ワシボン|Rufflet|Furaiglon|Geronimatz|수리둥보|Раффлет|วาชิบอน|चीलोपी|jroma=Washibon|kroma=Suridungbo|vi=Washibon}}
+{{pokelist/lang|628|勇士雄鷹|勇士雄鹰|tw-hk=勇士鷹|cn=&mdash;|ウォーグル|Braviary|Gueriaigle|Washakwil|워글|Бревиари|วอร์เกิล|वीरीगल|jroma=Warrgle|kroma=Warrgle|vi=Warrgle}}
+{{pokelist/lang|629|禿鷹丫頭|秃鹰丫头|tw-hk=禿鷹小子|cn=&mdash;|バルチャイ|Vullaby|Vostourno|Skallyk|벌차이|Виллаби|วัลไจ|वलकिड|jroma=Valchai|kroma=Beolchai|vi=Valchai}}
+{{pokelist/lang|630|禿鷹娜|秃鹰娜|cn=&mdash;|バルジーナ|Mandibuzz|Vaututrice|Grypheldis|버랜지나|Мандибазз|วัลจีนา|वल्चरीना|jroma=Vulgina|kroma=Beorenjina|vi=Varuzina}}
+{{pokelist/lang|631|熔蟻獸|熔蚁兽|tw-hk=食蟻爐|cn=&mdash;|クイタラン|Heatmor|Aflamanoir|Furnifraß|앤티골|Хитмор|คุยทาแรน|हीटीखोर|jroma=Kuitaran|kroma=Antigol|vi=Kuitaran}}
+{{pokelist/lang|632|鐵蟻|铁蚁|cn=&mdash;|アイアント|Durant|Fermite|Fermicula|아이앤트|Дюрант|ไอแอนท์|चीटायरन|jroma=Aiant|kroma=Aiant|vi=Aiant}}
+{{pokelist/lang|633|單首龍|单首龙|cn=&mdash;|モノズ|Deino|Solochi|Kapuno|모노두|Дейно|โมโนซึ|सिरूनो|jroma=Monozu|kroma=Monodoo|vi=Monozu}}
+{{pokelist/lang|634|雙首暴龍|双首暴龙|tw-hk=雙頭龍|cn=&mdash;|ジヘッド|Zweilous|Diamat|Duodino|디헤드|Цвайлос|จิเฮด|ड्रैडोसिर|jroma=Dihead|kroma=Dihead|vi=Dihead}}
+{{pokelist/lang|635|三首惡龍|三首恶龙|tw-hk=三頭龍|cn=&mdash;|サザンドラ|Hydreigon|Trioxhydre|Trikephalo|삼삼드래|Хайдрайгон|ซาซันดรา|डैट्रिगॉन|jroma=Sazandora|kroma=Samsamdrae|vi=Sazandora}}
+{{pokelist/lang|636|燃燒蟲|燃烧虫|cn=&mdash;|メラルバ|Larvesta|Pyronille|Ignivor|활화르바|Ларвеста|เมลาร์วา|ज्वालार्वा|jroma=Merlarva|kroma=Hwalhwaruba|vi=Meraruba}}
+{{pokelist/lang|637|火神蛾||tw-hk=火神蟲|cn=&mdash;|ウルガモス|Volcarona|Pyrax|Ramoth|불카모스|Волкарона|อุลกามอธ|वलकैनॉथ|jroma=Ulgamoth|kroma=Bulkamos|vi=Ulgamoth}}
+{{pokelist/lang|638|勾帕路翁||cn=&mdash;|コバルオン|Cobalion|Cobaltium|Kobalium|코바르온|Кобалион|โคบัลออน|कोबेलियन|jroma=Cobalon|kroma=Cobalon|vi=Cobalon}}
+{{pokelist/lang|639|代拉基翁||cn=&mdash;|テラキオン|Terrakion|Terrakium|Terrakium|테라키온|Терракион|เทราคิออน|टेराकियन|jroma=Terrakion|kroma=Terrakion|vi=Terrakion}}
+{{pokelist/lang|640|畢力吉翁|毕力吉翁|cn=&mdash;|ビリジオン|Virizion|Viridium|Viridium|비리디온|Вирижион|วิริซิออน|वराइज़ियन|jroma=Virizion|kroma=Virizion|vi=Virizion}}
+{{pokelist/lang|641|龍捲雲|龙卷云|cn=&mdash;|トルネロス|Tornadus|Boréas|Boreos|토네로스|Торнадус|ทอร์เนลอส|टॉरनैरॉस|jroma=Tornelos|kroma=Tornelos|vi=Tornelos}}
+{{pokelist/lang|642|雷電雲|雷电云|cn=&mdash;|ボルトロス|Thundurus|Fulguris|Voltolos|볼트로스|Тандурус|โวลโทลอส|बोल्टोरॉस|jroma=Voltolos|kroma=Voltolos|vi=Voltolos}}
+{{pokelist/lang|643|萊希拉姆|莱希拉姆|zh=雷希拉姆|レシラム|Reshiram|Reshiram|Reshiram|레시라무|Реширам|เรชิรัม|रेशिरैम|jroma=Reshiram|kroma=Reshiram|vi=Reshiram}}
+{{pokelist/lang|644|捷克羅姆|捷克罗姆|ゼクロム|Zekrom|Zekrom|Zekrom|제크로무|Зекром|เซครอม|ज़ेक्रोम|jroma=Zekrom|kroma=Zekrom|vi=Zekrom}}
+{{pokelist/lang|645|土地雲|土地云|cn=&mdash;|ランドロス|Landorus|Démétéros|Demeteros|랜드로스|Ландорус|แลนโดลอส|लैंडोरॉस|jroma=Landlos|kroma=Landlos|vi=Landlos}}
+{{pokelist/lang|646|酋雷姆||cn=&mdash;|キュレム|Kyurem|Kyurem|Kyurem|큐레무|Курем|คิวเรม|क्यूरेम|jroma=Kyurem|kroma=Kyurem|vi=Kyurem}}
+{{pokelist/lang|647|凱路迪歐|凯路迪欧|cn=&mdash;|ケルディオ|Keldeo|Keldeo|Keldeo|케르디오|Кельдио|เคลดิโอ|केल्डियो|jroma=Keldeo|kroma=Keldeo|vi=Keldeo}}
+{{pokelist/lang|648|美洛耶塔||cn=&mdash;|メロエッタ|Meloetta|Meloetta|Meloetta|메로엣타|Мелоэтта|เมโลเอตตา|मेलोएटा|jroma=Meloetta|kroma=|vi=Meloetta}}
+{{pokelist/lang|649|蓋諾賽克特|盖诺赛克特|cn=&mdash;|ゲノセクト|Genesect|Genesect|Genesect|게노세크트|Дженесект|เกโนเซ็กท์|जिनोसेक्ट|jroma=Genesect|kroma=|vi=Genesect}}
+|-
+| colspan="17" |
+===<span class="t-卡洛斯">'''[[第六世代]]'''</span>===
+{{pokelist/lang|650|哈力栗||hk=哈力馬龍|ハリマロン|Chespin|Marisson|Igamaro|도치마론|Чеспин|ฮาริมารอน|शाबिडल|jroma=Harimaron|kroma=Dochimaron|vi=Harimaron}}
+{{pokelist/lang|651|胖胖哈力||hk=肥仔哈力|cn=&mdash;|ハリボーグ|Quilladin|Boguérisse|Igastarnish|도치보구|Квилладин|ฮาริบอร์ก|डिफ़ेंडल|jroma=Hariborg|kroma=|vi=Haribogu}}
+{{pokelist/lang|652|布里卡隆||ブリガロン|Chesnaught|Blindépique|Brigaron|브리가론|Чеснот|บริการอน|माशाज़ार|jroma=Brigarron|kroma=Brigarron|vi=Brigaron}}
+{{pokelist/lang|653|火狐狸||フォッコ|Fennekin|Feunnec|Fynx|푸호꼬|Феннекин|ฟ็อกโกะ|लौमिनी|jroma=Fokko|kroma=Puhoko|vi=Fokko}}
+{{pokelist/lang|654|長尾火狐|长尾火狐|cn=&mdash;|テールナー|Braixen|Roussil|Rutena|테르나|Брейксен|ไทเรนาร์<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เทลนาร์|लौमिटेल|jroma=Tairenar|kroma=|vi=Teruna}}
+{{pokelist/lang|655|妖火紅狐|妖火红狐|マフォクシー|Delphox|Goupelin|Fennexis|마폭시|Делфокс|มาโฮคซี<br>{{tt|↓|官网图鉴2022年5月24日，2022年7月7日宣布<ref name = 泰2207/>}}<br>มาฟ็อกซี|मैजिलोम्री|jroma=Mahoxy|kroma=|vi=Mahoxy}}
+{{pokelist/lang|656|呱呱泡蛙||ケロマツ|Froakie|Grenousse|Froxy|개구마르|Фроки|เคโรมัตซึ|फ़्रोटर|jroma=Keromatsu|kroma=Gegumaru|vi=Keromatsu}}
+{{pokelist/lang|657|呱頭蛙|呱头蛙|cn=&mdash;|ゲコガシラ|Frogadier|Croâporal|Amphizel|개굴반장|Фрогадир|เกโคกาชิระ|फ़्रॉगेडियर|jroma=Gekogashira|kroma=|vi=Gekogashira}}
+{{pokelist/lang|658|甲賀忍蛙|甲贺忍蛙|ゲッコウガ|Greninja|Amphinobi|Quajutsu|개굴닌자|Грениндзя|เก็คโคกะ|ग्रेनिंजा|jroma=Gekkouga|kroma=|vi=Gekkoga}}
+{{pokelist/lang|659|掘掘兔||ホルビー|Bunnelby|Sapereau|Sapereau|파르빗|Баннелби|โฮรุบี|डिगिबिट|jroma=Horubee|kroma=|vi=Horubi}}
+{{pokelist/lang|660|掘地兔||tw=攉土兔|hk=攉地兔|cn=&mdash;|ホルード|Diggersby|Excavarenne|Grebbit|파르토|Диггерсби|โฮรุโด<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>โฮรูโด|डिगिमड|jroma=Horudo|kroma=|vi=Horudo}}
+{{pokelist/lang|661|小箭雀||ヤヤコマ|Fletchling|Passerouge|Dartiri|화살꼬빈|Флетчлинг|ยายาโคมะ|ऐरोबिन|jroma=Yayakoma|kroma=|vi=Yayakoma}}
+{{pokelist/lang|662|火箭雀||ヒノヤコマ|Fletchinder|Braisillon|Dartignis|불화살빈|Флетчлиндер|ฮิโนยาโคมะ|फ़्लेरोबिन|jroma=Hinoyakoma|kroma=|vi=Hinoyakoma}}
+{{pokelist/lang|663|烈箭鷹|烈箭鹰|tw-hk=烈箭鶲|cn=烈箭鹟|ファイアロー|Talonflame|Flambusard|Fiaro|파이어로|Талонфлейм|ไฟร์แอโรว์|फ़ायरोबान|jroma=Fiarrow|kroma=|vi=Phaiaro}}
+{{pokelist/lang|664|粉蝶蟲|粉蝶虫|tw-hk=粉蛹|cn=&mdash;|コフキムシ|Scatterbug|Lépidonille|Purmel|분이벌레|Скаттербаг|โคฟูคิมูชิ|फैलाबग|jroma=Kofukimushi|kroma=|vi=Kofukimushi}}
+{{pokelist/lang|665|粉蝶蛹||cn=&mdash;|コフーライ|Spewpa|Pérégrain|Puponcho|분떠도리|Спьюпа|โคฟูไร|फैलावारा|jroma=Kofuurai|kroma=|vi=Kofurai}}
+{{pokelist/lang|666|彩粉蝶||tw-hk=碧粉蝶|cn=&mdash;|ビビヨン|Vivillon|Prismillon|Vivillon|비비용|Вивийон|วิวิญอง|विवलीयॉन|jroma=Viviyon|kroma=|vi=Viviyon}}
+{{pokelist/lang|667|小獅獅|小狮狮|cn=&mdash;|シシコ|Litleo|Hélionceau|Leufeo|레오꼬|Литлео|ชิชิโกะ|शेरीटिल|jroma=Shishiko|kroma=|vi=Shishiko}}
+{{pokelist/lang|668|火炎獅|火炎狮|cn=&mdash;|カエンジシ|Pyroar|Némélios|Pyroleo|화염레오|Пироар|คาเอ็นจิชิ|शेराब्लेज़|jroma=Kaenjishi|kroma=|vi=Kaenjishi}}
+{{pokelist/lang|669|花蓓蓓||cn=&mdash;|フラベベ|Flabébé|Flabébé|Flabébé|플라베베|Флабебе|ฟลาเบเบ|फ़्लबेबे|jroma=Flabebe|kroma=|vi=Furabebe}}
+{{pokelist/lang|670|花葉蒂|花叶蒂|cn=&mdash;|フラエッテ|Floette|Floette|Floette|플라엣테|Флоэтт|ฟลาเอตเต|फ़्लोएट|jroma=Floette|kroma=|vi=Furaette}}
+{{pokelist/lang|671|花潔夫人|花洁夫人|cn=&mdash;|フラージェス|Florges|Florges|Florges|플라제스|Флоржес|ฟลาเจส|फ़्लोर्जेस|jroma=Florges|kroma=|vi=Furajesu}}
+{{pokelist/lang|672|坐騎小羊|坐骑小羊|tw-hk=咩咩羊|cn=&mdash;|メェークル|Skiddo|Cabriolaine|Mähikel|메이클|Скиддо|เมเคิล|मेमनाइड|jroma=Meecle|kroma=|vi=Mekuru}}
+{{pokelist/lang|673|坐騎山羊|坐骑山羊|hk=指路羊|cn=&mdash;|ゴーゴート|Gogoat|Chevroum|Chevrumm|고고트|Гогоут|โกโกท|गोगोट|jroma=Gogoat|kroma=|vi=Gogoto}}
+{{pokelist/lang|674|頑皮熊貓|顽皮熊猫|ヤンチャム|Pancham|Pandespiègle|Pam-Pam|판짱|Панчам|ยันชัม|शैताम|jroma=Yancham|kroma=|vi=Yanchamu}}
+{{pokelist/lang|675|流氓熊貓|流氓熊猫<br>{{tt|↓|2020年10月20日宣布}}<br>霸道熊猫|cn=&mdash;|ゴロンダ|Pangoro|Pandarbare|Pandagro|부란다|Пангоро|โกรอนดะ|पंगापांडा|jroma=Goronda|kroma=|vi=Goronda}}
+{{pokelist/lang|676|多麗米亞|多丽米亚|cn=&mdash;|トリミアン|Furfrou|Couafarel|Coiffwaff|트리미앙|Фурфу|ทริมเมียน|ट्रिमिश्वान|jroma=Trimmien|kroma=|vi=Torimian}}
+{{pokelist/lang|677|妙喵||cn=&mdash;|ニャスパー|Espurr|Psystigri|Psiau|냐스퍼|Эспурр|เนียสเปอร์|साइकिटी|jroma=Nyasper|kroma=|vi=Nyasupa}}
+{{pokelist/lang|678|超能妙喵||cn=&mdash;|ニャオニクス|Meowstic|Mistigrix|Psiaugon|냐오닉스|Мяустик|เนียโอนิกซ์|किटिनेसिस|jroma=Nyaonix|kroma=|vi=Nyaonikusu}}
+{{pokelist/lang|679|獨劍鞘|独剑鞘|cn=&mdash;|ヒトツキ|Honedge|Monorpale|Gramokles|단칼빙|Хонедж|ฮิโตทซึกิ|ब्लेडेक|jroma=Hitotsuki|kroma=|vi=Hitotsuki}}
+{{pokelist/lang|680|雙劍鞘|双剑鞘|cn=&mdash;|ニダンギル|Doublade|Dimoclès|Duokles|쌍검킬|Дублейд|นิดังกิล|डायब्लेड|jroma=Nidangill|kroma=|vi=Nidangiru}}
+{{pokelist/lang|681|堅盾劍怪|坚盾剑怪|cn=&mdash;|ギルガルド|Aegislash|Exagide|Durengard|킬가르도|Иджислаш|กิลการ์ด|चीरागार्ड|jroma=Gillgard|kroma=|vi=Girugarudo}}
+{{pokelist/lang|682|粉香香||cn=&mdash;|シュシュプ|Spritzee|Fluvetin|Parfi|슈쁘|Спритци|ชูชูป|फ़िसीफ़िस|jroma=Shushupu|kroma=|vi=Shushupu}}
+{{pokelist/lang|683|芳香精||cn=&mdash;|フレフワン|Aromatisse|Cocotine|Parfinesse|프레프티르|Ароматисс|เฟรฟุวัน|फुलासेंट|jroma=Frefuwan|kroma=|vi=Furefuwan}}
+{{pokelist/lang|684|綿綿泡芙|绵绵泡芙|cn=&mdash;|ペロッパフ|Swirlix|Sucroquin|Flauschling|나룸퍼프|Свирликс|เพร็อพพัฟ|पफ़लिक|jroma=Peroppafu|kroma=|vi=Peroppafu}}
+{{pokelist/lang|685|胖甜妮||cn=&mdash;|ペロリーム|Slurpuff|Cupcanaille|Sabbaione|나루림|Слёрпафф|เพโรรีม|लिक्रीमी|jroma=Peroream|kroma=|vi=Perorimu}}
+{{pokelist/lang|686|好啦魷|好啦鱿|tw-cn=豪喇花枝|hk=毫喇魷|マーイーカ|Inkay|Sepiatop|Iscalar|오케이징|Инкей|มาอีกะ|स्याहीहै|jroma=Maaiika|kroma=Okijing|vi=Maika}}
+{{pokelist/lang|687|烏賊王|乌贼王|cn=&mdash;|カラマネロ|Malamar|Sepiatroce|Calamanero|칼라마네로|Маламар|คาลามาเนโร|कालामारिड|jroma=Calamanero|kroma=|vi=Karamanero}}
+{{pokelist/lang|688|龜腳腳|龟脚脚|cn=&mdash;|カメテテ|Binacle|Opermine|Bithora|거북손손|Байнакл|คาเมเทเทะ|बायनेकल|jroma=Kametete|kroma=|vi=Kametete}}
+{{pokelist/lang|689|龜足巨鎧|龟足巨铠|cn=&mdash;|ガメノデス|Barbaracle|Golgopathe|Thanathora|거북손데스|Барберакл|กาเมโนเดส|बार्नेखौफ़|jroma=Gamenodes|kroma=|vi=Gamenodesu}}
+{{pokelist/lang|690|垃垃藻||cn=&mdash;|クズモー|Skrelp|Venalgue|Algitt|수레기|Скрелп|คูซูโม|काइफूस|jroma=Kuzumo|kroma=|vi=Kuzumo}}
+{{pokelist/lang|691|毒藻龍|毒藻龙|tw-hk=毒拉蜜妮|cn=&mdash;|ドラミドロ|Dragalge|Kravarech|Tandrak|드래캄|Драгалдж|ดรามิโดโร|ड्रैकाइगॉन|jroma=Dramidoro|kroma=|vi=Doramidoro}}
+{{pokelist/lang|692|鐵臂槍蝦|铁臂枪虾|cn=&mdash;|ウデッポウ|Clauncher|Flingouste|Scampisto|완철포|Клаунчер|อุเด็ปโป|क्लॉगन|jroma=Udeppou|kroma=|vi=Udeppou}}
+{{pokelist/lang|693|鋼炮臂蝦|钢炮臂虾|tw-hk=鋼砲臂蝦|cn=&mdash;|ブロスター|Clawitzer|Gamblast|Wummer|블로스터|Кловитцер|บลอสเตอร์|ब्लॉस्टर|jroma=Bloster|kroma=|vi=Burosuta}}
+{{pokelist/lang|694|傘電蜥|伞电蜥|hk=發電蜥|cn=&mdash;|エリキテル|Helioptile|Galvaran|Eguana|목도리키텔|Хелиоптайл|เอลิคิเทล|जेनरेक्ली|jroma=Erikiteru|kroma=|vi=Erikiteru}}
+{{pokelist/lang|695|光電傘蜥|光电伞蜥|tw-hk=電傘查特|cn=&mdash;|エレザード|Heliolisk|Iguolta|Elezard|일레도리자드|Хелиолиск|เอเลซาร์ด|छिपलेक्ट्रिक|jroma=Elezard|kroma=|vi=Erezado}}
+{{pokelist/lang|696|寶寶暴龍|宝宝暴龙|hk=暴龍仔|cn=&mdash;|チゴラス|Tyrunt|Ptyranidur|Balgoras|티고라스|Тайрант|จิโกรัส|टीनीरेक्स|jroma=Chigoras|kroma=|vi=Chigorasu}}
+{{pokelist/lang|697|怪顎龍|怪颚龙|cn=&mdash;|ガチゴラス|Tyrantrum|Rexillius|Monargoras|견고라스|Тайрантрам|กาจิโกรัส|हार्डरेक्स|jroma=Gachigoras|kroma=|vi=Gachigorasu}}
+{{pokelist/lang|698|冰雪龍|冰雪龙|cn=&mdash;|アマルス|Amaura|Amagara|Amarino|아마루스|Амаура|อมารุส|अमारगा|jroma=Amarus|kroma=|vi=Amarusu}}
+{{pokelist/lang|699|冰雪巨龍|冰雪巨龙|cn=&mdash;|アマルルガ|Aurorus|Dragmara|Amagarga|아마루르가|Аврорус|อมารูรูกา|अमार्गामस|jroma=Amaruruga|kroma=|vi=Amaruruga}}
+{{pokelist/lang|700|仙子伊布||tw=仙子精靈|hk=仙子伊貝|cn=&mdash;|ニンフィア|Sylveon|Nymphali|Feelinara|님피아|Сильвеон|นิมเฟีย|चार्मीवी|jroma=Nymphia|kroma=Nymphia|vi=Ninfia}}
+{{pokelist/lang|701|摔角鷹人|摔角鹰人|tw-hk=戰鬥飛鳥|cn=战斗飞鸟|ルチャブル|Hawlucha|Brutalibré|Resladero|루차불|Хавлуча|ลูจาบูล|हॉलूचा|jroma=Luchabull|kroma=|vi=Ruchaburu}}
+{{pokelist/lang|702|咚咚鼠||デデンネ|Dedenne|Dedenne|Dedenne|데덴네|Деденне|เดเด็นเนะ|डेडेन्ने|jroma=Dedenne|kroma=|vi=Dedenne}}
+{{pokelist/lang|703|小碎鑽|小碎钻|メレシー|Carbink|Strassie|Rocara|멜리시|Карбинк|เมเลซี|कार्बीरा|jroma=Melecie|kroma=|vi=Mereshi}}
+{{pokelist/lang|704|黏黏寶|黏黏宝|cn=&mdash;|ヌメラ|Goomy|Mucuscule|Viscora|미끄메라|Гуми|นูเมรา|स्लिसेरा|jroma=Numera|kroma=|vi=Numera}}
+{{pokelist/lang|705|黏美兒|黏美儿|tw=黏美伊兒|cn=&mdash;|ヌメイル|Sliggoo|Colimucus|Viscargot|미끄네일|Слиггу|นูเมล|स्नेलिसा|jroma=Numeil|kroma=|vi=Numeiru}}
+{{pokelist/lang|706|黏美龍|黏美龙|tw=黏美露龍|cn=&mdash;|ヌメルゴン|Goodra|Muplodocus|Viscogon|미끄래곤|Гудра|นูเมลกอน|लिसलीगॉन|jroma=Numelgon|kroma=|vi=Numerugon}}
+{{pokelist/lang|707|鑰圈兒|钥圈儿|hk=鎖圈兒|cn=&mdash;|クレッフィ|Klefki|Trousselin|Clavion|클레피|Клефки|เคลฟฟี|गुच्चाबी|jroma=Cleffy|kroma=|vi=Kurepphi}}
+{{pokelist/lang|708|小木靈|小木灵|cn=&mdash;|ボクレー|Phantump|Brocélôme|Paragoni|나목령|Фантамп|โบคุเร|रूहट्री|jroma=Bokurei|kroma=|vi=Bokure}}
+{{pokelist/lang|709|朽木妖||cn=&mdash;|オーロット|Trevenant|Desséliande|Trombork|대로트|Тревенант|โอร็อต|लार्जरॉट|jroma=Ohrot|kroma=|vi=Orotto}}
+{{pokelist/lang|710|南瓜精||バケッチャ|Pumpkaboo|Pitrouille|Irrbis|호바귀|Пампкабу|บาเค็จจะ|कब्बू|jroma=Bakeccha|kroma=|vi=Baketcha}}
+{{pokelist/lang|711|南瓜怪人||cn=&mdash;|パンプジン|Gourgeist|Banshitrouye|Pumpdjinn|펌킨인|Гургайст|พัมพ์จิน|कब्भूत|jroma=Pumpjin|kroma=|vi=Pampujin}}
+{{pokelist/lang|712|冰寶|冰宝|cn=&mdash;|カチコール|Bergmite|Grelaçon|Arktip|꽁어름|Бергмайт|คาจิคอล|बर्फ़ान्श|jroma=Kachikohru|kroma=|vi=Kachikoru}}
+{{pokelist/lang|713|冰岩怪||cn=&mdash;|クレベース|Avalugg|Séracrawl|Arktilas|크레베이스|Авалагг|เครเบส|हिमद्रार|jroma=Crebase|kroma=|vi=Kurebesu}}
+{{pokelist/lang|714|嗡蝠||cn=&mdash;|オンバット|Noibat|Sonistrelle|eF-eM|음뱃|Нойбат|ออนแบท|बैतरंग|jroma=Onbat|kroma=|vi=Onbatto}}
+{{pokelist/lang|715|音波龍|音波龙|hk=音波飛龍|cn=&mdash;|オンバーン|Noivern|Bruyverne|UHaFnir|음번|Нойверн|ออนเวิร์น|वायवरंग|jroma=Onvern|kroma=|vi=Onban}}
+{{pokelist/lang|716|哲爾尼亞斯|哲尔尼亚斯|ゼルネアス|Xerneas|Xerneas|Xerneas|제르네아스|Зирнис|เซอเนียส|ज़र्नियस|jroma=Xerneas|kroma=Xerneas|vi=Zeruneasu}}
+{{pokelist/lang|717|伊裴爾塔爾|伊裴尔塔尔|hk=伊秘魯塔路|イベルタル|Yveltal|Yveltal|Yveltal|이벨타르|Ивелтал|อีเวลทอล|इवेल्टाल|jroma=Yveltal|kroma=Yveltal|vi=Iberutaru}}
+{{pokelist/lang|718|基格爾德|基格尔德|cn=&mdash;|ジガルデ|Zygarde|Zygarde|Zygarde|지가르데|Зайгард|ซีการ์ด|ज़ाइगार्ड|jroma=Zygarde|kroma=Zygarde|vi=Zygarde}}
+{{pokelist/lang|719|蒂安希||ディアンシー|Diancie|Diancie|Diancie|디안시|Дианси|ดีแอนซี|डायंसी|jroma=Diancie|kroma=|vi=Diancie}}
+{{pokelist/lang|720|胡帕||cn=&mdash;|フーパ|Hoopa|Hoopa|Hoopa|후파|Хуппа|ฮูปา|हूपा|jroma=Hoopa|kroma=Hoopa|vi=Hoopa}}
+{{pokelist/lang|721|波爾凱尼恩|波尔凯尼恩|ボルケニオン|Volcanion|Volcanion|Volcanion|볼케니온|Вулканион|โวลเคเนียน|वोल्केनियन|jroma=Volcanion|kroma=|vi=Volkenion}}
+|-
+| colspan="17" |
+===<span class="t-阿罗拉">'''[[第七世代]]'''</span>===
+{{pokelist/lang|722|木木梟|木木枭|モクロー|Rowlet|Brindibou|Bauz|나몰빼미|Раулет|โมคุโร|वुडलू|jroma=Mokuroh|kroma=Namolppaemi|vi=Mokuro}}
+{{pokelist/lang|723|投羽梟|投羽枭|zh=&mdash;|フクスロー|Dartrix|Efflèche|Arboretoss|빼미스로우|Дартрикс|ฟุคุซึโร|डार्टूलू|jroma=Fukuthrow|kroma=|vi=Fukusuro}}
+{{pokelist/lang|724|狙射樹梟|狙射树枭|hk-cn=&mdash;|ジュナイパー|Decidueye|Archéduc|Silvarro|모크나이퍼|Десиджуай|จูไนเปอร์|स्नाइव्रिक|jroma=Junaiper|kroma=|vi=Junaipa}}
+{{pokelist/lang|725|火斑喵||ニャビー|Litten|Flamiaou|Flamiau|냐오불|Литтен|เนียบี|लिटन|jroma=Nyabby|kroma=|vi=Nyabi}}
+{{pokelist/lang|726|炎熱喵|炎热喵|hk-cn=&mdash;|ニャヒート|Torracat|Matoufeu|Miezunder|냐오히트|Торракат|เนียฮีท|फ़्लेम्याऊ|jroma=Nyaheat|kroma=|vi=Nyahito}}
+{{pokelist/lang|727|熾焰咆哮虎|炽焰咆哮虎|cn=&mdash;|ガオガエン|Incineroar|Félinferno|Fuegro|어흥염|Инсинероар|กาโอกาเอ็น|गरगुर्रा|jroma=Gaogaen|kroma=|vi=Gaogaen}}
+{{pokelist/lang|728|球球海獅|球球海狮|アシマリ|Popplio|Otaquin|Robball|누리공|Попплио|อชิมาริ|गोलसी|jroma=Ashimari|kroma=|vi=Ashimari}}
+{{pokelist/lang|729|花漾海獅|花漾海狮|hk-cn=&mdash;|オシャマリ|Brionne|Otarlette|Marikeck|키요공|Бриан|โอชามาริ|प्यारीलसी|jroma=Osyamari|kroma=|vi=Oshamari}}
+{{pokelist/lang|730|西獅海壬|西狮海壬|hk-cn=&mdash;|アシレーヌ|Primarina|Oratoria|Primarene|누리레느|Примарина|อชิเรเน<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>อชิเรน|सीलपरी|jroma=Ashirene|kroma=|vi=Ashirenu}}
+{{pokelist/lang|731|小篤兒|小笃儿|cn=&mdash;|ツツケラ|Pikipek|Picassaut|Peppeck|콕코구리|Пикипек|สึสึเคระ<br>{{tt|↓|官网图鉴}}<br>ชึชึเคระ<br>{{tt|↓|2022年7月7日宣布<ref name = 泰2207/>}}<br>สึสึเคระ|चोंचपेकर|jroma=Tsutsukera|kroma=|vi=Tsutsukera}}
+{{pokelist/lang|732|喇叭啄鳥|喇叭啄鸟|cn=&mdash;|ケララッパ|Trumbeak|Piclairon|Trompeck|크라파|Трамбик|เครารัปปา|हॉर्नपेकर|jroma=Kerarappa|kroma=|vi=Kerarappa}}
+{{pokelist/lang|733|銃嘴大鳥|铳嘴大鸟|cn=&mdash;|ドデカバシ|Toucannon|Bazoucan|Tukanon|왕큰부리|Туканнон|โดเดคาบาชิ|तोपुकान|jroma=Dodekabashi|kroma=|vi=Dodekabashi}}
+{{pokelist/lang|734|貓鼬少|猫鼬少|cn=&mdash;|ヤングース|Yungoos|Manglouton|Mangunior|영구스|Янгус|ยังกูส|यंगूस|jroma=Youngoose|kroma=|vi=Yangusu}}
+{{pokelist/lang|735|貓鼬探長|猫鼬探长|hk-cn=&mdash;|デカグース|Gumshoos|Argouste|Manguspektor|형사구스|Гамшус|เดคากูส|जासूगूस|jroma=Dekagoose|kroma=|vi=Dekagusu}}
+{{pokelist/lang|736|強顎雞母蟲|强颚鸡母虫|cn=&mdash;|アゴジムシ|Grubbin|Larvibule|Mabula|턱지충이|Граббин|อโกจิมูชิ|टस्कुला|jroma=Agojimushi|kroma=|vi=Agojimushi}}
+{{pokelist/lang|737|蟲電寶|虫电宝|hk-cn=&mdash;|デンヂムシ|Charjabug|Chrysapile|Akkup|전지충이|Чарьябаг|เด็นจิมูชิ|चार्जाबग|jroma=Dendimushi|kroma=|vi=Denjimushi}}
+{{pokelist/lang|738|鍬農炮蟲|锹农炮虫|zh=&mdash;|クワガノン|Vikavolt|Lucanon|Donarion|투구뿌논|Викаволт|คุวากานอน|इंसेक्टोप|jroma=Kuwagannon|kroma=|vi=Kuwaganon}}
+{{pokelist/lang|739|好勝蟹|好胜蟹|cn=&mdash;|マケンカニ|Crabrawler|Crabagarre|Krabbox|오기지게|Крабролер|มาเค็นคานิ|क्रैबॉक्स|jroma=Makenkani|kroma=|vi=Makenkani}}
+{{pokelist/lang|740|好勝毛蟹|好胜毛蟹|zh=&mdash;|ケケンカニ|Crabominable|Crabominable|Krawell|모단단게|Крабаминабл|เคเค็นคานิ|क्रैबरूड|jroma=Kekenkani|kroma=|vi=Kekenkani}}
+{{pokelist/lang|741|花舞鳥|花舞鸟|cn=&mdash;|オドリドリ|Oricorio|Plumeline|Choreogel|춤추새|Орикорио|โอโดริโดริ|परिन्डांस|jroma=Odoridori|kroma=|vi=Odoridori}}
+{{pokelist/lang|742|萌虻||zh=&mdash;|アブリー|Cutiefly|Bombydou|Wommel|에블리|Кьютифлай|อบูรี|क्यूटीफ़्लाई|jroma=Abuly|kroma=|vi=Aburi}}
+{{pokelist/lang|743|蝶結萌虻|蝶结萌虻|hk-cn=&mdash;|アブリボン|Ribombee|Rubombelle|Bandelby|에리본|Рибомби|อบูริบง|रिबनबी|jroma=Aburibbon|kroma=|vi=Aburibon}}
+{{pokelist/lang|744|岩狗狗||イワンコ|Rockruff|Rocabot|Wuffels|암멍이|Рокрафф|อิวังโค|पपरॉक|jroma=Iwanko|kroma=|vi=Iwanko}}
+{{pokelist/lang|745|鬃岩狼人||cn=&mdash;|ルガルガン|Lycanroc|Lougaroc|Wolwerock|루가루암|Лайканрок|ลูกาลูกัน|वेरवुल्डर|jroma=Lugarugan|kroma=|vi=Rugarugan}}
+{{pokelist/lang|746|弱丁魚|弱丁鱼|hk-cn=&mdash;|ヨワシ|Wishiwashi|Froussardine|Lusardin|약어리|Вишиваши|โยวาชิ|सहमीशी|jroma=Yowashi|kroma=|vi=Yowashi}}
+{{pokelist/lang|747|好壞星|好坏星|hk-cn=&mdash;|ヒドイデ|Mareanie|Vorastérie|Garstella|시마사리|Марини|ฮิโดอิเดะ|मीनटारा|jroma=Hidoide|kroma=|vi=Hidoide}}
+{{pokelist/lang|748|超壞星|超坏星|hk-cn=&mdash;|ドヒドイデ|Toxapex|Prédastérie|Aggrostella|더시마사리|Токсапекс|โดฮิโดอิเดะ|क्रूमीनटारा|jroma=Dohidoide|kroma=|vi=Dohidoide}}
+{{pokelist/lang|749|泥驢仔|泥驴仔|hk-cn=&mdash;|ドロバンコ|Mudbray|Tiboudet|Pampuli|머드나기|Мадбрей|โดโรบังโค|मिटीखर|jroma=Dorobanko|kroma=|vi=Dorobanko}}
+{{pokelist/lang|750|重泥挽馬|重泥挽马|hk-cn=&mdash;|バンバドロ|Mudsdale|Bourrinos|Pampross|만마드|Мадсдэйл|บัมบะโดโร|मडॉर्स|jroma=Banbadoro|kroma=|vi=Banbadoro}}
+{{pokelist/lang|751|滴蛛||hk-cn=&mdash;|シズクモ|Dewpider|Araqua|Araqua|물거미|Дупайдер|ชิซึคุโม|ड्रॉपमक|jroma=Shizukumo|kroma=|vi=Shizukumo}}
+{{pokelist/lang|752|滴蛛霸||hk-cn=&mdash;|オニシズクモ|Araquanid|Tarenbulle|Aranestro|깨비물거미|Аракванид|โอนิชิซึคุโม|डैड्रॉमक|jroma=Onishizukumo|kroma=|vi=Onishizukumo}}
+{{pokelist/lang|753|偽螳草|伪螳草|hk-cn=&mdash;|カリキリ|Fomantis|Mimantis|Imantis|짜랑랑|Фомантис|คาริคิริ|फ़ेन्टिस|jroma=Karikiri|kroma=|vi=Karikiri}}
+{{pokelist/lang|754|蘭螳花|兰螳花|hk-cn=&mdash;|ラランテス|Lurantis|Floramantis|Mantidea|라란티스|Лурантис|รารันเทส|ऑर्किडिस|jroma=Lalantes|kroma=|vi=Rarantesu}}
+{{pokelist/lang|755|睡睡菇||hk-cn=&mdash;|ネマシュ|Morelull|Spododo|Bubungus|자마슈|Морилулл|เนมาชู|निन्नीमश|jroma=Nemasyu|kroma=|vi=Nemashu}}
+{{pokelist/lang|756|燈罩夜菇|灯罩夜菇|hk-cn=&mdash;|マシェード|Shiinotic|Lampignon|Lamellux|마셰이드|Шинатик|มาเชโดะ|श्रूमशेड|jroma=Mashade|kroma=|vi=Mashedo}}
+{{pokelist/lang|757|夜盜火蜥|夜盗火蜥|cn=&mdash;|ヤトウモリ|Salandit|Tritox|Molunk|야도뇽|Саландит|ยาโทโมริ|लिज़ूटेरा|jroma=Yatoumori|kroma=|vi=Yatoumori}}
+{{pokelist/lang|758|焰后蜥||zh=&mdash;|エンニュート|Salazzle|Malamandre|Amfira|염뉴트|Салаззл|เอ็นนิวท์|लिज़ोग्लो|jroma=Ennewt|kroma=|vi=Ennyuto}}
+{{pokelist/lang|759|童偶熊||zh=&mdash;|ヌイコグマ|Stufful|Nounourson|Velursi|포곰곰|Стаффул|นุยโคกุมะ|सॉफ़्लू|jroma=Nuikoguma|kroma=|vi=Nuikoguma}}
+{{pokelist/lang|760|穿著熊|穿着熊|cn=&mdash;|キテルグマ|Bewear|Chelours|Kosturso|이븐곰|Бевеар|คิเทรุกุมะ|वेयरबेयर|jroma=Kiteruguma|kroma=|vi=Kiteruguma}}
+{{pokelist/lang|761|甜竹竹||cn=&mdash;|アマカジ|Bounsweet|Croquine|Frubberl|달콤아|Баунсвит|อมาคาจิ|फ़्रूशिरी|jroma=Amakaji|kroma=|vi=Amakaji}}
+{{pokelist/lang|762|甜舞妮||hk-cn=&mdash;|アママイコ|Steenee|Candine|Frubaila|달무리나|Стини|อมามาอิโกะ|डांसीरीनी|jroma=Amamaiko|kroma=|vi=Amamaiko}}
+{{pokelist/lang|763|甜冷美后||zh=&mdash;|アマージョ|Tsareena|Sucreine|Fruyal|달코퀸|Царина|อมาโจ|शीरीक्वीनी|jroma=Amajo|kroma=|vi=Amajo}}
+{{pokelist/lang|764|花療環環|花疗环环|hk-cn=&mdash;|キュワワー|Comfey|Guérilande|Curelei|큐아링|Комфей|คิววะวา|हारुप्चा|jroma=Cuwawa|kroma=|vi=Kyuwawa}}
+{{pokelist/lang|765|智揮猩|智挥猩|hk-cn=&mdash;|ヤレユータン|Oranguru|Gouroutan|Kommandutan|하랑우탄|Орангуру|ยาเรยูตัน|ओरैंगुरू|jroma=Yareyuutan|kroma=|vi=Yareyutan}}
+{{pokelist/lang|766|投擲猴|投掷猴|hk-cn=&mdash;|ナゲツケサル|Passimian|Quartermac|Quartermak|내던숭이|Пассимиан|นาเก็ทซึเกะซารุ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>นาเกสึเคซารุ|फेकाकिकी|jroma=Nagetukesaru|kroma=|vi=Nagetsukesaru}}
+{{pokelist/lang|767|膽小蟲|胆小虫|hk-cn=&mdash;|コソクムシ|Wimpod|Sovkipou|Reißlaus|꼬시레|Вимпод|โคโซคูมูชิ|डरकिट|jroma=Kosokumushi|kroma=|vi=Kosokumushi}}
+{{pokelist/lang|768|具甲武者||zh=&mdash;|グソクムシャ|Golisopod|Sarmuraï|Tectass|갑주무사|Голисопод|กูโซคูมูชะ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>กูโซคูมูฉะ|योद्धार्मर|jroma=Gusokumusha|kroma=|vi=Gusokumusha}}
+{{pokelist/lang|769|沙丘娃||hk-cn=&mdash;|スナバァ|Sandygast|Bacabouh|Sankabuh|모래꿍|Сэндигаст|ซึนาบา|रेताबु|jroma=Sunaba|kroma=|vi=Sunaba}}
+{{pokelist/lang|770|噬沙堡爺|噬沙堡爷|hk-cn=&mdash;|シロデスナ|Palossand|Trépassable|Colossand|모래성이당|Палоссэнд|ชิโรเดซึนะ|प्रेतफ़ोर्ट|jroma=Sirodethna|kroma=|vi=Shirodesuna}}
+{{pokelist/lang|771|拳海參|拳海参|cn=&mdash;|ナマコブシ|Pyukumuku|Concombaffe|Gufa|해무기|Пьюкумуку|นามาโคบูชิ|खीरामुका|jroma=Namakobushi|kroma=|vi=Namakobushi}}
+{{pokelist/lang|772|屬性：空|属性：空|zh=&mdash;|タイプ：ヌル|Type: Null|es=Código Cero|it=Tipo Zero|Type:0|Typ:Null|타입:널|Тип: Ноль|ไทป์: นูล<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>ไทป์: นัล|टाइप : ज़ीरो|jroma=Type: Null|kroma=|vi=Type: Null}}
+{{pokelist/lang|773|銀伴戰獸|银伴战兽|hk-cn=&mdash;|シルヴァディ|Silvally|Silvallié|Amigento|실버디|Силвалли|ซิลวาดี|सिल्वायार|jroma=Silvady|kroma=|vi=Shiruvadi}}
+{{pokelist/lang|774|小隕星|小陨星|hk-cn=&mdash;|メテノ|Minior|Météno|Meteno|메테노|Миниор|เมเทโน|छोटुल्का|jroma=Meteno|kroma=|vi=Meteno}}
+{{pokelist/lang|775|樹枕尾熊|树枕尾熊|hk-cn=&mdash;|ネッコアラ|Komala|Dodoala|Koalelu|자말라|Комала|เน็คโคอาลา|निनिआला|jroma=Nekkoara|kroma=|vi=Nekkoala}}
+{{pokelist/lang|776|爆焰龜獸|爆焰龟兽|cn=&mdash;|バクガメス|Turtonator|Boumata|Tortunator|폭거북스|Тартонэйтор|บาคุกาเมส|टर्टाब्लास्ट|jroma=Bakugames|kroma=|vi=Bakugamesu}}
+{{pokelist/lang|777|托戈德瑪爾|托戈德玛尔|cn=&mdash;|トゲデマル|Togedemaru|Togedemaru|Togedemaru|토게데마루|Тогедемару|โทเกะเดมารุ|टोगेडेमारू|jroma=Togedemaru|kroma=|vi=Togedemaru}}
+{{pokelist/lang|778|謎擬Ｑ|谜拟Ｑ<br>{{tt|↓|2020年3月23日宣布<ref name = 简2003/>}}<br>谜拟丘|cn=&mdash;|ミミッキュ|Mimikyu|Mimiqui|Mimigma|따라큐|Мимикью|มิมิคคิว|मिमिक्यू|jroma=Mimikkyu|kroma=Ttarakyu|vi=Mimikkyu}}
+{{pokelist/lang|779|磨牙彩皮魚|磨牙彩皮鱼|cn=&mdash;|ハギギシリ|Bruxish|Denticrisse|Knirfish|치갈기|Браксиш|ฮากิกิชิริ|ब्रकसिश|jroma=Hagigishiri|kroma=|vi=Hagigishiri}}
+{{pokelist/lang|780|老翁龍|老翁龙|cn=&mdash;|ジジーロン|Drampa|Draïeul|Sen-Long|할비롱|Дрампа|จิจีลอน|ड्रैगादा|jroma=Jijilong|kroma=|vi=Jijiron}}
+{{pokelist/lang|781|破破舵輪|破破舵轮|hk-cn=&mdash;|ダダリン|Dhelmise|Sinistrail|Moruda|타타륜|Делмайз|ดาดาริน|डिस्ट्रोवील|jroma=Dadarin|kroma=|vi=Dadarin}}
+{{pokelist/lang|782|心鱗寶|心鳞宝|hk-cn=&mdash;|ジャラコ|Jangmo-o|Bébécaille|Miniras|짜랑꼬|Джангмо-о|จาราโค|टिनीखन|jroma=Jyarako|kroma=|vi=Jarako}}
+{{pokelist/lang|783|鱗甲龍|鳞甲龙|hk-cn=&mdash;|ジャランゴ|Hakamo-o|Écaïd|Mediras|짜랑고우|Хакамо-о|จารังโก|खनखंडोरा|jroma=Jyarango|kroma=|vi=Jarango}}
+{{pokelist/lang|784|杖尾鱗甲龍|杖尾鳞甲龙|hk-cn=&mdash;|ジャラランガ|Kommo-o|Ékaïser|Grandiras|짜랑고우거|Коммо-о|จารารังกา|खनखंडॉन|jroma=Jyararanga|kroma=|vi=Jararanga}}
+{{pokelist/lang|785|卡璞・鳴鳴|卡璞・鸣鸣|cn=&mdash;|カプ・コケコ|Tapu Koko|Tokorico|Kapu-Riki|카푸꼬꼬꼭|Тапу Коко|คาปู โคเคโค|टापू कोको|jroma=Kapu-Kokeko|kroma=Kapukkokkokkok|vi=Kapu Kokeko}}
+{{pokelist/lang|786|卡璞・蝶蝶||hk-cn=&mdash;|カプ・テテフ|Tapu Lele|Tokopiyon|Kapu-Fala|카푸나비나|Тапу Леле|คาปู เทเทฟู|टापू लेले|jroma=Kapu-Tetefu|kroma=Kapunabina|vi=Kapu Tetefu}}
+{{pokelist/lang|787|卡璞・哞哞||hk-cn=&mdash;|カプ・ブルル|Tapu Bulu|Tokotoro|Kapu-Toro|카푸브루루|Тапу Булу|คาปู บูลูลู|टापू बूलू|jroma=Kapu-Bulul|kroma=Kapubueruru|vi=Kapu Bululu}}
+{{pokelist/lang|788|卡璞・鰭鰭|卡璞・鳍鳍|hk-cn=&mdash;|カプ・レヒレ|Tapu Fini|Tokopisco|Kapu-Kime|카푸느지느|Тапу Фини|คาปู เรฮิเร|टापू फ़िनी|jroma=Kapu-Rehire|kroma=Kapuneujineu|vi=Kapu Lehile}}
+{{pokelist/lang|789|科斯莫古||zh=&mdash;|コスモッグ|Cosmog|Cosmog|Cosmog|코스모그|Космог|คอสม็อก|कॉज़्मॉग|jroma=Cosmog|kroma=|vi=Kosumoggu}}
+{{pokelist/lang|790|科斯莫姆||zh=&mdash;|コスモウム|Cosmoem|Cosmovum|Cosmovum|코스모움|Космоем|คอสโมม|कॉज़्मोएम|jroma=Cosmovum|kroma=|vi=Kosumoumu}}
+{{pokelist/lang|791|索爾迦雷歐|索尔迦雷欧|cn=&mdash;|ソルガレオ|Solgaleo|Solgaleo|Solgaleo|솔가레오|Солгалео|โซลกาเลโอ|सोलग्लेयो|jroma=Solgaleo|kroma=Solgaleo|vi=Sorugareo}}
+{{pokelist/lang|792|露奈雅拉||hk-cn=&mdash;|ルナアーラ|Lunala|Lunala|Lunala|루나아라|Лунала|ลูนาอาลา|लूनाला|jroma=Lunala|kroma=Lunala|vi=Lunala}}
+{{pokelist/lang|793|虛吾伊德|虚吾伊德|hk-cn=&mdash;|ウツロイド|Nihilego|Zéroïd|Anego|텅비드|Нихилего|อุทซึรอยด์|निर्वाइड|jroma=Uturoid|kroma=|vi=Utsuroido}}
+{{pokelist/lang|794|爆肌蚊||hk-cn=&mdash;|マッシブーン|Buzzwole|Mouscoto|Masskito|매시붕|Баззвол|มัสชิบูน|मसलबज़|jroma=Massivoon|kroma=|vi=Masshibun}}
+{{pokelist/lang|795|費洛美螂|费洛美螂|zh=&mdash;|フェローチェ|Pheromosa|Cancrelove|Schabelle|페로코체|Феромоса|เฟโรเช|फ़ेरोचीए|jroma=Pheroache|kroma=|vi=Feroche}}
+{{pokelist/lang|796|電束木|电束木|hk-cn=&mdash;|デンジュモク|Xurkitree|Câblifère|Voltriant|전수목|Заркитри|เด็นจูโมคุ|ब्रिक्षली|jroma=Denjyumoku|kroma=|vi=Denjumoku}}
+{{pokelist/lang|797|鐵火輝夜|铁火辉夜|hk-cn=&mdash;|テッカグヤ|Celesteela|Bamboiselle|Kaguron|철화구야|Целестила|เท็คคากูยะ|सेलेस्टीला|jroma=Tekkaguya|kroma=|vi=Tekkaguya}}
+{{pokelist/lang|798|紙御劍|纸御剑|zh=&mdash;|カミツルギ|Kartana|Katagami|Katagami|종이신도|Картана|คามิทซึรูกิ|काटागामी|jroma=Kamiturugi|kroma=|vi=Kamitsurugi}}
+{{pokelist/lang|799|惡食大王|恶食大王|zh=&mdash;|アクジキング|Guzzlord|Engloutyran|Schlingking|악식킹|Газзлорд|อคูจิคิง|सबखाकिंग|jroma=Akuziking|kroma=|vi=Akujikingu}}
+{{pokelist/lang|800|奈克洛茲瑪|奈克洛兹玛|zh=&mdash;|ネクロズマ|Necrozma|Necrozma|Necrozma|네크로즈마|Некрозма|เนครอสมา|नैक्रॉज़्मा|jroma=Necrozma|kroma=|vi=Nekurozuma}}
+{{pokelist/lang|801|瑪機雅娜|玛机雅娜|マギアナ|Magearna|Magearna|Magearna|마기아나|Магирна|มาเกียนา|मगियरना|jroma=Magearna|kroma=|vi=Magiana}}
+{{pokelist/lang|802|瑪夏多|玛夏多|cn=&mdash;|マーシャドー|Marshadow|Marshadow|Marshadow|마샤도|Маршадоу|มาร์ชาโดว์|मार्शैडो|jroma=Marshadow|kroma=|vi=Marshadow}}
+{{pokelist/lang|803|毒貝比|毒贝比|hk-cn=&mdash;|ベベノム|Poipole|Vémini|Venicro|베베놈|Пойпол|เบเวนอม|विषिशू|jroma=Bevenom|kroma=Vevenom|vi=Bevenom}}
+{{pokelist/lang|804|四顎針龍|四颚针龙|zh=&mdash;|アーゴヨン|Naganadel|Mandrillon|Agoyon|아고용|Наганадел|อาโกโยง|सुईलॉन्ग|jroma=Agoyon|kroma=|vi=Agoyon}}
+{{pokelist/lang|805|壘磊石|垒磊石|zh=&mdash;|ツンデツンデ|Stakataka|Ama-Ama|Muramura|차곡차곡|Стакатака|สึนเดะสึนเดะ|चट्टाचट्टान|jroma=Tundetunde|kroma=|vi=Tundetunde}}
+{{pokelist/lang|806|砰頭小丑|砰头小丑|hk-cn=&mdash;|ズガドーン|Blacephalon|Pierroteknik|Kopplosio|두파팡|Бласефалон|ซุกะโด้ง|ललाबूम|jroma=Zugadoon|kroma=|vi=Zugadoon}}
+{{pokelist/lang|807|捷拉奧拉|捷拉奥拉|cn=&mdash;|ゼラオラ|Zeraora|Zeraora|Zeraora|제라오라|Зераора|เซราโอรา|ज़ेराऑरा|jroma=Zeraora|kroma=Zeraora|vi=Zeraora}}
+{{pokelist/lang|808|美錄坦|美录坦|zh=&mdash;|メルタン|Meltan|Meltan|Meltan|멜탄|Мелтан|เมลตัน|मेल्टन|jroma=Meltan|kroma=|vi=Meltan}}
+{{pokelist/lang|809|美錄梅塔|美录梅塔|zh=&mdash;|メルメタル|Melmetal|Melmetal|Melmetal|멜메탈|Мелметал|เมลเมทัล|मेलमेटल|jroma=Melmetal|kroma=|vi=Melmetal}}
+|-
+| colspan="17" |
+===<span class="t-伽勒尔">'''[[第八世代]]'''</span>===
+{{pokelist/lang|810|敲音猴||zh=&mdash;|サルノリ|Grookey|Ouistempo|Chimpep|흥나숭|Груки|ซารุโนริ|चिम्पॉप|jroma=Sarunori|kroma=|vi=Sarunori}}
+{{pokelist/lang|811|啪咚猴||zh=&mdash;|バチンキー|Thwackey|Badabouin|Chimstix|채키몽|Тваки|บาจินคี|चिमस्टिक|jroma=Bachinkey|kroma=|vi=Bachinki}}
+{{pokelist/lang|812|轟擂金剛猩|轰擂金刚猩|zh=&mdash;|ゴリランダー|Rillaboom|Gorythmic|Gortrom|고릴타|Риллабум|กอริลลันดา|रिलाबूम|jroma=Gorirander|kroma=|vi=Gorilander}}
+{{pokelist/lang|813|炎兔兒|炎兔儿|zh=&mdash;|ヒバニー|Scorbunny|Flambino|Hopplo|염버니|Скорбанни|ฮิบานี|बनीलप|jroma=Hibanny|kroma=|vi=Hibani}}
+{{pokelist/lang|814|騰蹴小將|腾蹴小将|zh=&mdash;|ラビフット|Raboot|Lapyro|Kickerlo|래비풋|Рабут|แรบบิฟุต|रैबिकिक|jroma=Rabbifuto|kroma=|vi=Rabifoot}}
+{{pokelist/lang|815|閃焰王牌|闪焰王牌|zh=&mdash;|エースバーン|Cinderace|Pyrobut|Liberlo|에이스번|Синдерэйс|เอสเบิร์น|स्ट्राइबर्न|jroma=Aceburn|kroma=|vi=Aceburn}}
+{{pokelist/lang|816|淚眼蜥|泪眼蜥|zh=&mdash;|メッソン|Sobble|Larméléon|Memmeon|울머기|Соббл|เมซซอน|क्युरोरा|jroma=Messon|kroma=|vi=Messon}}
+{{pokelist/lang|817|變澀蜥|变涩蜥|zh=&mdash;|ジメレオン|Drizzile|Arrozard|Phlegleon|누겔레온|Дриззайл|จิเมเลียน|नमीगिट|jroma=Jimereon|kroma=|vi=Jimeleon}}
+{{pokelist/lang|818|千面避役||zh=&mdash;|インテレオン|Inteleon|Lézargus|Intelleon|인텔리레온|Интелеон|อินเทเลียน|स्पाइगिट|jroma=Intereon|kroma=|vi=Inteleon}}
+{{pokelist/lang|819|貪心栗鼠|贪心栗鼠|zh=&mdash;|ホシガリス|Skwovet|Rongourmand|Raffel|탐리스|Сквовет|โฮชิกะริสึ|गिगोलू|jroma=Hoshigarisu|kroma=|vi=Hoshigarisu}}
+{{pokelist/lang|820|藏飽栗鼠|藏饱栗鼠|zh=&mdash;|ヨクバリス|Greedent|Rongrigou|Schlaraffel|요씽리스|Гридент|โยคุบะริสึ|गिगोला|jroma=Yokubarisu|kroma=|vi=Yokubarisu}}
+{{pokelist/lang|821|稚山雀||zh=&mdash;|ココガラ|Rookidee|Minisange|Meikro|파라꼬|Рукиди|โคโคการะ|क्रोवक|jroma=Kokogara|kroma=|vi=Kokogara}}
+{{pokelist/lang|822|藍鴉|蓝鸦|zh=&mdash;|アオガラス|Corvisquire|Bleuseille|Kranoviz|파크로우|Корвисквайр|อาโอคาราสึ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>อาโอการาสึ|क्रोनील|jroma=Aogarasu|kroma=|vi=Aogarasu}}
+{{pokelist/lang|823|鋼鎧鴉|钢铠鸦|zh=&mdash;|アーマーガア|Corviknight|Corvaillus|Krarmor|아머까오|Корвинайт|อาร์เมอร์การ์|क्रोआर्मर|jroma=Armorga|kroma=|vi=Amagaa}}
+{{pokelist/lang|824|索偵蟲|索侦虫|zh=&mdash;|サッチムシ|Blipbug|Larvadar|Sensect|두루지벌레|Блипбаг|ซัจจิมุชิ|खोजीबग|jroma=Sacchimushi|kroma=|vi=Sacchimushi}}
+{{pokelist/lang|825|天罩蟲|天罩虫|zh=&mdash;|レドームシ|Dottler|Coléodôme|Keradar|레돔벌레|Доттлер|เลโดมุชิ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เรโดมุชิ|रेडाकीट|jroma=Redomushi|kroma=|vi=Redomushi}}
+{{pokelist/lang|826|以歐路普|以欧路普|zh=&mdash;|イオルブ|Orbeetle|Astronelle|Maritellit|이올브|Орбитл|อิออร์บ|ऑर्बीटल|jroma=Eolb|kroma=|vi=Iorubu}}
+{{pokelist/lang|827|偷兒狐|偷儿狐<br>{{tt|↓|2020年10月20日宣布}}<br>狡小狐|zh=&mdash;|クスネ|Nickit|Goupilou|Kleptifux|훔처우|Никит|คุสุเนะ|फ़ॉक्सेरा|jroma=Kusune|kroma=|vi=Kusune}}
+{{pokelist/lang|828|狐大盜|狐大盗<br>{{tt|↓|2020年10月20日宣布}}<br>猾大狐|zh=&mdash;|フォクスライ|Thievul|Roublenard|Gaunux|폭슬라이|Тивул|ฟ็อกสไล|चालूफ़ॉक्स|jroma=Foxly|kroma=|vi=Fokusurai}}
+{{pokelist/lang|829|幼棉棉||zh=&mdash;|ヒメンカ|Gossifleur|Tournicoton|Cottini|꼬모카|Госсифлёр|ฮิเมงกะ|फ़्लारुई|jroma=Himenka|kroma=|vi=Himenka}}
+{{pokelist/lang|830|白蓬蓬||zh=&mdash;|ワタシラガ|Eldegoss|Blancoton|Cottomi|백솜모카|Эльдегосс|วาตะชิรากะ|बरीरुई|jroma=Watashiraga|kroma=|vi=Watashiraga}}
+{{pokelist/lang|831|毛辮羊|毛辫羊|zh=&mdash;|ウールー|Wooloo|Moumouton|Wolly|우르|Вулу|วูลู|ऊनू|jroma=Wooluu|kroma=|vi=Uru}}
+{{pokelist/lang|832|毛毛角羊||zh=&mdash;|バイウールー|Dubwool|Moumouflon|Zwollock|배우르|Дабвул|ไบวูลู|औरून|jroma=Baiwooluu|kroma=|vi=Baiuru}}
+{{pokelist/lang|833|咬咬龜|咬咬龟|zh=&mdash;|カムカメ|Chewtle|Khélocrok|Kamehaps|깨물부기|Чутл|คามุคาเมะ|च्यूटल|jroma=Kamukame|kroma=|vi=Kamukame}}
+{{pokelist/lang|834|暴噬龜|暴噬龟|zh=&mdash;|カジリガメ|Drednaw|Torgamord|Kamalm|갈가부기|Дрэдно|คาจิริกาเมะ|क्रंचटल|jroma=Kajirigame|kroma=|vi=Kajirigame}}
+{{pokelist/lang|835|來電汪|来电汪|zh=&mdash;|ワンパチ|Yamper|Voltoutou|Voldi|멍파치|Ямпер|วันปาจิ|वॉप्पी|jroma=Wanpachi|kroma=|vi=Wanpachi}}
+{{pokelist/lang|836|逐電犬|逐电犬|zh=&mdash;|パルスワン|Boltund|Fulgudog|Bellektro|펄스멍|Болтанд|พัลส์วัน|वोलश्वान|jroma=Pulsewan|kroma=|vi=Parusuwan}}
+{{pokelist/lang|837|小炭仔||zh=&mdash;|タンドン|Rolycoly|Charbi|Klonkett|탄동|Роликоли|ทันด้ง|कोयलार|jroma=Tandon|kroma=|vi=Tandon}}
+{{pokelist/lang|838|大炭車|大炭车|zh=&mdash;|トロッゴン|Carkol|Wagomine|Wagong|탄차곤|Каркол|โทร็อกกอน|कारकोल|jroma=Toroggon|kroma=|vi=Toroggon}}
+{{pokelist/lang|839|巨炭山||zh=&mdash;|セキタンザン|Coalossal|Monthracite|Montecarbo|석탄산|Коалоссал|เซคิทันซัง|कोयलार्ज|jroma=Sekitanzan|kroma=|vi=Sekitanzan}}
+{{pokelist/lang|840|啃果蟲|啃果虫|zh=&mdash;|カジッチュ|Applin|Verpom|Knapfel|과사삭벌레|Апплин|คาจิชชู|फ़्रूकीरा|jroma=Kajicchu|kroma=|vi=Kajicchu}}
+{{pokelist/lang|841|蘋裹龍|苹裹龙|zh=&mdash;|アップリュー|Flapple|Pomdrapi|Drapfel|애프룡|Флаппл|แอปปริว|फ़्लैपल|jroma=Appryu|kroma=|vi=Appuryu}}
+{{pokelist/lang|842|豐蜜龍|丰蜜龙|zh=&mdash;|タルップル|Appletun|Dratatin|Schlapfel|단지래플|Апплтун|ทารุปเปิล|ड्रमप्पल|jroma=Tarupple|kroma=|vi=Taruppuru}}
+{{pokelist/lang|843|沙包蛇||zh=&mdash;|スナヘビ|Silicobra|Dunaja|Salanga|모래뱀|Силикобра|ซึนะเฮบิ|सैंडसर्प|jroma=Sunahebi|kroma=|vi=Sunahebi}}
+{{pokelist/lang|844|沙螺蟒||zh=&mdash;|サダイジャ|Sandaconda|Dunaconda|Sanaconda|사다이사|Сандаконда|ซาไดจา|अजगरेत|jroma=Sadaija|kroma=|vi=Sadaija}}
+{{pokelist/lang|845|古月鳥|古月鸟|zh=&mdash;|ウッウ|Cramorant|Nigosier|Urgl|윽우지|Краморант|อุ๊อุ|लीलकाक|jroma=Uu|kroma=|vi=Woo}}
+{{pokelist/lang|846|刺梭魚|刺梭鱼|zh=&mdash;|サシカマス|Arrokuda|Embrochet|Pikuda|찌로꼬치|Аррокуда|ซาชิคามาสึ|ऐरोकुडा|jroma=Sasikamasu|kroma=|vi=Sashikamasu}}
+{{pokelist/lang|847|戽斗尖梭||zh=&mdash;|カマスジョー|Barraskewda|Hastacuda|Barrakiefa|꼬치조|Барраскюда|คามาสึโจ|स्पीराकुडा|jroma=Kamasujaw|kroma=|vi=Kamasujo}}
+{{pokelist/lang|848|毒電嬰|毒电婴<br>{{tt|↓|2020年10月20日宣布}}<br>电音婴|zh=&mdash;|エレズン|Toxel|Toxizap|Toxel|일레즌|Токсел|เอเลซัน|इलेज़न|jroma=Eleson|kroma=|vi=Erezun}}
+{{pokelist/lang|849|顫弦蠑螈|颤弦蝾螈|zh=&mdash;|ストリンダー|Toxtricity|Salarsen|Riffex|스트린더|Токстрисити|สตรินเดอร์|स्ट्रिंगडार|jroma=Strinder|kroma=|vi=Sutorinda}}
+{{pokelist/lang|850|燒火蚣|烧火蚣|zh=&mdash;|ヤクデ|Sizzlipede|Grillepattes|Thermopod|태우지네|Сиззлипед|ยาคุเดะ|जूराबर्न|jroma=Yakude|kroma=|vi=Yakude}}
+{{pokelist/lang|851|焚焰蚣||zh=&mdash;|マルヤクデ|Centiskorch|Scolocendre|Infernopod|다태우지네|Сентискорч|มารุยาคุเดะ|जूरारोस्ट|jroma=Maruyakude|kroma=|vi=Maruyakude}}
+{{pokelist/lang|852|拳拳蛸||zh=&mdash;|タタッコ|Clobbopus|Poulpaf|Klopptopus|때때무노|Клоббопус|ทาทักโกะ|ऑक्टोपीट|jroma=Tatakko|kroma=|vi=Tatakko}}
+{{pokelist/lang|853|八爪武師|八爪武师|zh=&mdash;|オトスパス|Grapploct|Krakos|Kaocto|케오퍼스|Грапплокт|โอโทสพัส|ऑक्टोचोक|jroma=Otosupus|kroma=|vi=Otosupasu}}
+{{pokelist/lang|854|來悲茶|来悲茶|zh=&mdash;|ヤバチャ|Sinistea|Théffroi|Fatalitee|데인차|Синисти|ยาบาฉะ|चायकिरू|jroma=Yabacha|kroma=|vi=Yabacha}}
+{{pokelist/lang|855|怖思壺|怖思壶|zh=&mdash;|ポットデス|Polteageist|Polthégeist|Mortipot|포트데스|Полтигейст|พอตเดธ|डैतली|jroma=Potdeath|kroma=|vi=Pottodesu}}
+{{pokelist/lang|856|迷布莉姆||zh=&mdash;|ミブリム|Hatenna|Bibichut|Brimova|몸지브림|Хатенна|มิบริม|हैटीना|jroma=Mibrim|kroma=|vi=Miburimu}}
+{{pokelist/lang|857|提布莉姆||zh=&mdash;|テブリム|Hattrem|Chapotus|Brimano|손지브림|Хаттрем|เทบริม|हैटीशारा|jroma=Tebrim|kroma=|vi=Teburimu}}
+{{pokelist/lang|858|布莉姆溫|布莉姆温|zh=&mdash;|ブリムオン|Hatterene|Sorcilence|Silembrim|브리무음|Хаттерин|บริมออน|हैटीमौन|jroma=Brimuon|kroma=|vi=Burimuon}}
+{{pokelist/lang|859|搗蛋小妖|捣蛋小妖|zh=&mdash;|ベロバー|Impidimp|Grimalin|Bähmon|메롱꿍|Импидимп|เบโรบา|शरापरा|jroma=Beroba|kroma=|vi=Beroba}}
+{{pokelist/lang|860|詐唬魔|诈唬魔|zh=&mdash;|ギモー|Morgrem|Fourbelin|Pelzebub|쏘겨모|Моргрем|กิโม|फ़ेराहेरी|jroma=Gimoh|kroma=|vi=Gimo}}
+{{pokelist/lang|861|長毛巨魔|长毛巨魔|zh=&mdash;|オーロンゲ|Grimmsnarl|Angoliath|Olangaar|오롱털|Гриммснарл|โอลองเกะ|हेरीओगर|jroma=Ohlonge|kroma=|vi=Oronge}}
+{{pokelist/lang|862|堵攔熊|堵拦熊|zh=&mdash;|タチフサグマ|Obstagoon|Ixon|Barrikadax|가로막구리|Обстагун|ทาจิฟุซากุมะ<br>{{tt|↓|官网图鉴2021年7月21日}}<br>ทาจิฟซากุมะ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>ทาจิฟุซากุมะ|बैरीगून|jroma=Tachifusaguma|kroma=|vi=Tachifusaguma}}
+{{pokelist/lang|863|喵頭目|喵头目|zh=&mdash;|ニャイキング|Perrserker|Berserkatt|Mauzinger|나이킹|Перрсеркер|เนียคิง|पर्ज़र्कर|jroma=Nyaiking|kroma=|vi=Nyaikingu}}
+{{pokelist/lang|864|魔靈珊瑚|魔灵珊瑚|zh=&mdash;|サニゴーン|Cursola|Corayôme|Gorgasonn|산호르곤|Курсола|ซานิกอน|श्रामूंगा|jroma=Sunigoon|kroma=|vi=Sanigon}}
+{{pokelist/lang|865|蔥遊兵|葱游兵|zh=&mdash;|ネギガナイト|Sirfetch'd|Palarticho|Lauchzelot|창파나이트|Сирфетчд|เนงิกะไนท์<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เนกิกะไนท์|सरफ़ेच|jroma=Negigaknight|kroma=|vi=Negiganaito}}
+{{pokelist/lang|866|踏冰人偶||zh=&mdash;|バリコオル|Mr. Rime|M. Glaquette|Pantifrost|마임꽁꽁|Мистер Райм|บาริโครุ<br>{{tt|↓|官网图鉴2021年7月21日}}<br>บาลิโคโอรุ<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>บาริโคโอ|मिस्टर राइम|jroma=Barrikohru|kroma=|vi=Barikooru}}
+{{pokelist/lang|867|死神板|死神板<br>{{tt|↓|2020年10月20日宣布}}<br>迭失板|zh=&mdash;|デスバーン|Runerigus|Tutétékri|Oghnatoll|데스판|Рунеригус|เดธเบิร์น<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>เดธบาน|डैमौशिल|jroma=Deathbarn|kroma=|vi=Desuban}}
+{{pokelist/lang|868|小仙奶||zh=&mdash;|マホミル|Milcery|Crèmy|Hokumil|마빌크|Милсери|มาโฮมิล|मैजीशीर|jroma=Mahomil|kroma=|vi=Mahomiru}}
+{{pokelist/lang|869|霜奶仙||zh=&mdash;|マホイップ|Alcremie|Charmilly|Pokusan|마휘핑|Алкреми|มาวิป|मैजीक्रीम|jroma=Mawhip|kroma=|vi=Mahoippu}}
+{{pokelist/lang|870|列陣兵|列阵兵|zh=&mdash;|タイレーツ|Falinks|Hexadron|Legios|대여르|Фалинкс|ไทเรสึ|पल्टून|jroma=Tairetsu|kroma=|vi=Tairetsu}}
+{{pokelist/lang|871|啪嚓海膽|啪嚓海胆|zh=&mdash;|バチンウニ|Pincurchin|Wattapik|Britzigel|찌르성게|Пинкурчин|บาจินอุนิ|ज़ैपर्चिन|jroma=Bachinuni|kroma=|vi=Bachinuni}}
+{{pokelist/lang|872|雪吞蟲|雪吞虫|zh=&mdash;|ユキハミ|Snom|Frissonille|Snomnom|누니머기|Сном|ยูกิฮามิ|बर्फ़ाखोर|jroma=Yukihami|kroma=|vi=Yukihami}}
+{{pokelist/lang|873|雪絨蛾|雪绒蛾|zh=&mdash;|モスノウ|Frosmoth|Beldeneige|Mottineva|모스노우|Фросмот|มอสโนว์|बर्फ़ामॉथ|jroma=Mothnow|kroma=|vi=Mosuno}}
+{{pokelist/lang|874|巨石丁||zh=&mdash;|イシヘンジン|Stonjourner|Dolman|Humanolith|돌헨진|Стонджорнер|อิชิเฮนจิน|स्टोनहेंजी|jroma=Ishihengin|kroma=|vi=Ishihenjin}}
+{{pokelist/lang|875|冰砌鵝|冰砌鹅|zh=&mdash;|コオリッポ|Eiscue|Bekaglaçon|Kubuin|빙큐보|Айскью|โคโอริปโปะ|पेंक्यूबाइस|jroma=Korippo|kroma=|vi=Koorippo}}
+{{pokelist/lang|876|愛管侍|爱管侍|zh=&mdash;|イエッサン|Indeedee|Wimessir|Servol|에써르|Индиди|อิเอซซัน|हानजी|jroma=Yessan|kroma=|vi=Iessan}}
+{{pokelist/lang|877|莫魯貝可|莫鲁贝可|zh=&mdash;|モルペコ|Morpeko|Morpeko|Morpeko|모르페코|Морпеко|โมรุเปโกะ|मोरपेको|jroma=Morpeko|kroma=|vi=Morupeko}}
+{{pokelist/lang|878|銅象|铜象|zh=&mdash;|ゾウドウ|Cufant|Charibari|Kupfanti|끼리동|Куфант|โซโด|कॉपाराती|jroma=Zoudou|kroma=|vi=Zodo}}
+{{pokelist/lang|879|大王銅象|大王铜象|zh=&mdash;|ダイオウドウ|Copperajah|Pachyradjah|Patinaraja|대왕끼리동|Коппераджа|ไดโอโด|कॉपाराजा|jroma=Daioudou|kroma=|vi=Daiodo}}
+{{pokelist/lang|880|雷鳥龍|雷鸟龙|zh=&mdash;|パッチラゴン|Dracozolt|Galvagon|Lectragon|파치래곤|Дракозолт|พัจจิรากอน|ड्रैगोस्पार्क|jroma=Patchiragon|kroma=|vi=Pacchiragon}}
+{{pokelist/lang|881|雷鳥海獸|雷鸟海兽|zh=&mdash;|パッチルドン|Arctozolt|Galvagla|Lecryodon|파치르돈|Арктозолт|พัจจิรุดอน|चिलोस्पार्क|jroma=Patchilldon|kroma=|vi=Pacchirudon}}
+{{pokelist/lang|882|鰓魚龍|鳃鱼龙|zh=&mdash;|ウオノラゴン|Dracovish|Hydragon|Pescragon|어래곤|Драковиш|อุโอโนรากอน|ड्रैगोफ़िश|jroma=Uonoragon|kroma=|vi=Uonoragon}}
+{{pokelist/lang|883|鰓魚海獸|鳃鱼海兽|zh=&mdash;|ウオチルドン|Arctovish|Hydragla|Pescryodon|어치르돈|Арктовиш|อุโอจิรุดอน|चिलोफ़िश|jroma=Uochilldon|kroma=|vi=Uochirudon}}
+{{pokelist/lang|884|鋁鋼龍|铝钢龙|zh=&mdash;|ジュラルドン|Duraludon|Duralugon|Duraludon|두랄루돈|Дюралюдон|ดิวรัลดอน|ड्रैगिनियम|jroma=Duraludon|kroma=|vi=Jurarudon}}
+{{pokelist/lang|885|多龍梅西亞|多龙梅西亚|zh=&mdash;|ドラメシヤ|Dreepy|Fantyrm|Grolldra|드라꼰|Дрипи|โดราเมชิยะ|ड्रैरू|jroma=Dorameshiya|kroma=|vi=Dorameshiya}}
+{{pokelist/lang|886|多龍奇|多龙奇|zh=&mdash;|ドロンチ|Drakloak|Dispareptil|Phandra|드래런치|Драклоак|โดรอนจิ|ड्रैगुल|jroma=Doronch|kroma=|vi=Doronchi}}
+{{pokelist/lang|887|多龍巴魯托|多龙巴鲁托|zh=&mdash;|ドラパルト|Dragapult|Lanssorien|Katapuldra|드래펄트|Драгапульт|โดราพัลท์|ड्रैगुलेर|jroma=Dorapult|kroma=|vi=Doraparuto}}
+{{pokelist/lang|888|蒼響|苍响|zh=&mdash;|ザシアン|Zacian|Zacian|Zacian|자시안|Зэйшиан|ซาเชียน|ज़ाशियन|jroma=Zacian|kroma=|vi=Zashian}}
+{{pokelist/lang|889|藏瑪然特|藏玛然特|zh=&mdash;|ザマゼンタ|Zamazenta|Zamazenta|Zamazenta|자마젠타|Земазента|ซามาเซนตา|ज़ामाज़ैंटा|jroma=Zamazenta|kroma=|vi=Zamazenta}}
+{{pokelist/lang|890|無極汰那|无极汰那|zh=&mdash;|ムゲンダイナ|Eternatus|Éthernatos|Endynalos|무한다이노|Этернатус|มุเก็นไดนา|डायनोनाइट|jroma=Mugendina|kroma=|vi=Mugendaina}}
+{{pokelist/lang|891|熊徒弟||zh=&mdash;|ダクマ|Kubfu|Wushours|Dakuma|치고마|Кабфу|ดาคุมะ|मार्शावू|jroma=Dakuma|kroma=|vi=Dakuma}}
+{{pokelist/lang|892|武道熊師|武道熊师|zh=&mdash;|ウーラオス|Urshifu|Shifours|Wulaosu|우라오스|Уршифу|วูลาโอส|मारशीफ़ू|jroma=Wulaosu|kroma=|vi=Ulaosu}}
+{{pokelist/lang|893|薩戮德|萨戮德|zh=&mdash;|ザルード|Zarude|Zarude|Zarude|자루도|Заруд|ซารู้ด|ज़ारूद|jroma=Zarude|kroma=|vi=Zarudo}}
+{{pokelist/lang|894|雷吉艾勒奇||zh=&mdash;|レジエレキ|Regieleki|Regieleki|Regieleki|레지에레키|Реджилеки|เรจิเอเลคิ|रेजिइलेकी|jroma=Regieleki|kroma=|vi=Regieleki}}
+{{pokelist/lang|895|雷吉鐸拉戈|雷吉铎拉戈|zh=&mdash;|レジドラゴ|Regidrago|Regidrago|Regidrago|레지드래고|Реджидраго|เรจิดราโก|रेजिड्रेगो|jroma=Regidorago|kroma=|vi=Regidrago}}
+{{pokelist/lang|896|雪暴馬|雪暴马|zh=&mdash;|ブリザポス|Glastrier|Blizzeval|Polaross|블리자포스|Гластрир|บลิซซาพอส|ब्लिज़ाश|jroma=Blizzapos|kroma=|vi=Blizzapos}}
+{{pokelist/lang|897|靈幽馬|灵幽马|zh=&mdash;|レイスポス|Spectrier|Spectreval|Phantoross|레이스포스|Спектрир|เรสพอส|स्पिराश|jroma=Wraithpos|kroma=|vi=Wraithpos}}
+{{pokelist/lang|898|蕾冠王||zh=&mdash;|バドレックス|Calyrex|Sylveroy|Coronospa|버드렉스|Калирекс|บัดเดร็กซ์|बडशाह|jroma=Budrex|kroma=|vi=Budrex}}
+{{pokelist/lang|899|詭角鹿|诡角鹿|zh=&mdash;|アヤシシ|Wyrdeer|Cerbyllin|Damythir|신비록|Вирдир|อายาชิชิ|मायाडीरा|jroma=Ayashishi|kroma=|vi=Ayashishi}}
+{{pokelist/lang|900|劈斧螳螂||zh=&mdash;|バサギリ|Kleavor|Hachécateur|Axantor|사마자르|Кливор|บาซากิริ|कुल्हार्डिस|jroma=Basagiri|kroma=|vi=Basagiri}}
+{{pokelist/lang|901|月月熊||zh=&mdash;|ガチグマ|Ursaluna|Ursaking|Ursaluna|다투곰|Урсалуна|กาจิกุมะ|मूनोरीछ|jroma=Gachiguma|kroma=|vi=Gachiguma}}
+{{pokelist/lang|902|幽尾玄魚|幽尾玄鱼|zh=&mdash;|イダイトウ|Basculegion|Paragruel|Salmagnis|대쓰여너|Баскулиджен|อิไดโต|महाडीन|jroma=Idaitou|kroma=|vi=Idaitou}}
+{{pokelist/lang|903|大狃拉||zh=&mdash;|オオニューラ|Sneasler|Farfurex|Snieboss|포푸니크|Снизлер|โอนิวลา|बिगरीला|jroma=Ohnyula|kroma=|vi=Oonyura}}
+{{pokelist/lang|904|萬針魚|万针鱼|zh=&mdash;|ハリーマン|Overqwil|Qwilpik|Myriador|장침바루|Оверквил|ฮารีมัน|हज़ारोसूई|jroma=Haryman|kroma=|vi=Hariman}}
+{{pokelist/lang|905|眷戀雲|眷恋云|zh=&mdash;|ラブトロス|Enamorus|Amovénus|Cupidos|러브로스|Энаморус|เลิฟโทลอส|लवटोरॉस|jroma=Lovetolos|kroma=|vi=Rabutorosu}}
+|-
+| colspan="17" |
+===<span class="t-帕底亚">'''[[第九世代]]'''</span>===
+{{pokelist/lang|906|新葉喵|新叶喵|zh=&mdash;|ニャオハ|Sprigatito|Poussacha|Felori|나오하|Спригатито|เนียวฮะ|म्याओहा|jroma=Nyahoja|kroma=Nahoja|vi=Nyaoha}}
+{{pokelist/lang|907|蒂蕾喵||zh=&mdash;|ニャローテ|Floragato|Matourgeon|Feliospa|나로테|Флорагато|เนียโรเต|म्याओकली|jroma=Nyarote|kroma=|vi=Nyarote}}
+{{pokelist/lang|908|魔幻假面喵||zh=&mdash;|マスカーニャ|Meowscarada|Miascarade|Maskagato|마스카나|Мяускарада|มาสเคอเนีย|म्यास्काफ़्लोरा|jroma=Masquernya|kroma=|vi=Masukanya}}
+{{pokelist/lang|909|呆火鱷|呆火鳄|zh=&mdash;|ホゲータ|Fuecoco|Chochodile|Krokel|뜨아거|Фуэкоко|โฮเกเตอร์|गरमच्छ|jroma=Hogator|kroma=Tteuager|vi=Hogeta}}
+{{pokelist/lang|910|炙燙鱷|炙烫鳄|zh=&mdash;|アチゲータ|Crocalor|Crocogril|Lokroko|악뜨거|Крокалор|อาจิเกเตอร์|फ़्लेमच्छ|jroma=Achigator|kroma=|vi=Achigeta}}
+{{pokelist/lang|911|骨紋巨聲鱷|骨纹巨声鳄|zh=&mdash;|ラウドボーン|Skeledirge|Flâmigator|Skelokrok|라우드본|Скеледирдж|ลาวด์โบน|बोनक्रोशोर|jroma=Laudbon|jromaold=Loudbone|kroma=|vi=Raudobon}}
+{{pokelist/lang|912|潤水鴨|润水鸭|zh=&mdash;|クワッス|Quaxly|Coiffeton|Kwaks|꾸왁스|Кваксли|แคว็กซ์|क्वैक्सी|jroma=Kuwassu|kroma=Kkuwax|vi=Kewassu}}
+{{pokelist/lang|913|湧躍鴨|涌跃鸭|zh=&mdash;|ウェルカモ|Quaxwell|Canarbello|Fuentente|아꾸왁|Кваксвелл|เวลคาโมะ|क्वैक्जल|jroma=Welkamo|kroma=|vi=Werukamo}}
+{{pokelist/lang|914|狂歡浪舞鴨|狂欢浪舞鸭|zh=&mdash;|ウェーニバル|Quaquaval|Palmaval|Bailonda|웨이니발|Квакуаваль|เวนิวัล|वेवार्निवल|jroma=Wanival|kroma=|vi=Wenibaru}}
+{{pokelist/lang|915|愛吃豚|爱吃豚|zh=&mdash;|グルトン|Lechonk|Gourmelet|Ferkuli|맛보돈|Лечонк|กูร์ตง|शौकीशुका|jroma=Gourton|kroma=|vi=Guruton}}
+{{pokelist/lang|916|飄香豚|飘香豚|zh=&mdash;|パフュートン|Oinkologne|Fragroin|Fragrunz|퍼퓨돈|Ойнкологн|เพอร์ฟูตง|पिगीसेंट|jroma=Perfuton|kroma=|vi=Perfuton}}
+{{pokelist/lang|917|團珠蛛|团珠蛛|zh=&mdash;|タマンチュラ|Tarountula|Tissenboule|Tarundel|타랜툴라|Тараунтула|ทามันทูล่า|टैरेंगोला|jroma=Tamantula|kroma=|vi=Tamanchula}}
+{{pokelist/lang|918|操陷蛛||zh=&mdash;|ワナイダー|Spidops|Filentrappe|Spinsidias|트래피더|Спидопс|วาไนเดอร์|जालाइडर|jroma=Wanaider|kroma=|vi=Wanaida}}
+{{pokelist/lang|919|豆蟋蟀||zh=&mdash;|マメバッタ|Nymble|Lilliterelle|Micrick|콩알뚜기|Нимбл|มาเมะบัตตะ|पिड्डा|jroma=Mamebatta|kroma=|vi=Mamebatta}}
+{{pokelist/lang|920|烈腿蝗||zh=&mdash;|エクスレッグ|Lokix|Gambex|Lextremo|엑스레그|Локикс|เอ็กซ์เลก|पैरेक्सट्रा|jroma=Exleg|kroma=|vi=Exleg}}
+{{pokelist/lang|921|布撥|布拨|zh=&mdash;|パモ|Pawmi|Pohm|Pamo|빠모|Пауми|พาโม|पंफ़ी|jroma=Pamo|kroma=Pamo|vi=Pamo}}
+{{pokelist/lang|922|布土撥|布土拨|zh=&mdash;|パモット|Pawmo|Pohmotte|Pamamo|빠모트|Павмо|พาม็อต|पंफ़िया|jroma=Pamot|kroma=|vi=Pamotto}}
+{{pokelist/lang|923|巴布土撥|巴布土拨|zh=&mdash;|パーモット|Pawmot|Pohmarmotte|Pamomamo|빠르모트|Павмот|เพอร์ม็อต|पाम्फ़िया|jroma=Parmot|kroma=|vi=Paamotto}}
+{{pokelist/lang|924|一對鼠|一对鼠|zh=&mdash;|ワッカネズミ|Tandemaus|Compagnol|Zwieps|두리쥐|Тандемаус|วักคาเนซูมิ|मूशीमूशी|jroma=Wakkanezumi|kroma=|vi=Wakkanezumi}}
+{{pokelist/lang|925|一家鼠||zh=&mdash;|イッカネズミ|Maushold|Famignol|Famieps|파밀리쥐|Маусхолд|อิกคาเนซูมิ|मूशीमोर|jroma=Ikkanezumi|kroma=|vi=Ikkanezumi}}
+{{pokelist/lang|926|狗仔包||zh=&mdash;|パピモッチ|Fidough|Pâtachiot|Hefel|쫀도기|Файдоу|พาปิม็อตจิ|पपीडो|jroma=Pupimocchi|kroma=|vi=Papimocchi}}
+{{pokelist/lang|927|麻花犬||zh=&mdash;|バウッツェル|Dachsbun|Briochien|Backel|바우첼|Дашбан|บัลซ์เซล|पाओपाओ|jroma=Bowtzel|kroma=|vi=Bauttseru}}
+{{pokelist/lang|928|迷你芙||zh=&mdash;|ミニーブ|Smoliv|Olivini|Olini|미니브|Смолив|มินีฟ|स्मॉलीव|jroma=Minive|kroma=|vi=Minibu}}
+{{pokelist/lang|929|奧利紐|奥利纽|zh=&mdash;|オリーニョ|Dolliv|Olivado|Olivinio|올리뇨|Доллив|โอลีเนียว|डॉलिव|jroma=Olinyo|kroma=|vi=Orinyo}}
+{{pokelist/lang|930|奧利瓦|奥利瓦|zh=&mdash;|オリーヴァ|Arboliva|Arboliva|Olithena|올리르바|Арболива|โอลีวา|ऑलीर्वा|jroma=Oliva|kroma=|vi=Oriva}}
+{{pokelist/lang|931|怒鸚哥|怒鹦哥|zh=&mdash;|イキリンコ|Squawkabilly|Tapatoès|Krawalloro|시비꼬|Сквокабилли|อิคิริงโกะ|मियांमिठू|jroma=Ikirinko|kroma=|vi=Ikirinko}}
+{{pokelist/lang|932|鹽石寶|盐石宝|zh=&mdash;|コジオ|Nacli|Selutin|Geosali|베베솔트|Накли|โคจีโอ|सॉल्टू|jroma=Kojio|kroma=|vi=Kojio}}
+{{pokelist/lang|933|鹽石壘|盐石垒|zh=&mdash;|ジオヅム|Naclstack|Amassel|Sedisal|스태솔트|Наклстак|จีโอซึมู|सॉल्टाडेर|jroma=Jiodumu|kroma=|vi=Jiodumu}}
+{{pokelist/lang|934|鹽石巨靈|盐石巨灵|zh=&mdash;|キョジオーン|Garganacl|Gigansel|Saltigant|콜로솔트|Гарганакл|เคียวจีโอน|नमकायडन|jroma=Kyojiohn|kroma=|vi=Kyojion}}
+{{pokelist/lang|935|炭小侍||zh=&mdash;|カルボウ|Charcadet|Charbambin|Knarbon|카르본|Чаркадет|คาร์โบ|कोयलाइट|jroma=Carbou|kroma=|vi=Karubou}}
+{{pokelist/lang|936|紅蓮鎧騎|红莲铠骑|zh=&mdash;|グレンアルマ|Armarouge|Carmadura|Crimanzo|카디나르마|Армарудж|กุเร็นอาร์มา|आरमारेड|jroma=Gurenarma|kroma=|vi=Gurenaruma}}
+{{pokelist/lang|937|蒼炎刃鬼|苍炎刃鬼|zh=&mdash;|ソウブレイズ|Ceruledge|Malvalame|Azugladis|파라블레이즈|Церулэйдж|โซเบลดส์|ब्लेनीलेड|jroma=Soublades|kroma=|vi=Soubureizu}}
+{{pokelist/lang|938|光蚪仔||zh=&mdash;|ズピカ|Tadbulb|Têtampoule|Blipp|빈나두|Тадбулб|ซุพีคา|टिमडिम|jroma=Zupika|kroma=|vi=Zupika}}
+{{pokelist/lang|939|電肚蛙|电肚蛙|zh=&mdash;|ハラバリー|Bellibolt|Ampibidou|Wampitz|찌리배리|Беллиболт|ฮาราบารี|बेलीबोल्ट|jroma=Harabarie|kroma=|vi=Harabari}}
+{{pokelist/lang|940|電海燕|电海燕|zh=&mdash;|カイデン|Wattrel|Zapétrel|Voltrel|찌리비|Ваттрел|ไคเด็น|इलैक्ट्रेल|jroma=Kaiden|kroma=|vi=Kaiden}}
+{{pokelist/lang|941|大電海燕|大电海燕|zh=&mdash;|タイカイデン|Kilowattrel|Fulgulairo|Voltrean|찌리비크|Киловаттрел|ไทไคเด็น|ईलैक्ट्रेलार|jroma=Taikaiden|kroma=|vi=Taikaiden}}
+{{pokelist/lang|942|偶叫獒||zh=&mdash;|オラチフ|Maschiff|Grondogue|Mobtiff|오라티프|Масчифф|โอราทิฟ|गुर्राटिफ़|jroma=Orachifu|kroma=|vi=Orachifu}}
+{{pokelist/lang|943|獒教父||zh=&mdash;|マフィティフ|Mabosstiff|Dogrino|Mastifioso|마피티프|Мабостифф|มาฟีทิฟ|डॉनोटिफ़|jroma=Mafitiff|kroma=|vi=Mafitifu}}
+{{pokelist/lang|944|滋汁鼴|滋汁鼹|zh=&mdash;|シルシュルー|Shroodle|Gribouraigne|Sproxi|땃쭈르|Шрудл|ชิรุชูลู|छछूंड्रॉ|jroma=Shirushrew|kroma=|vi=Shirushuru}}
+{{pokelist/lang|945|塗標客|涂标客|zh=&mdash;|タギングル|Grafaiai|Tag-Tag|Affiti|태깅구르|Графайай|ทากิงกูลู|ग्राफ़ीटीर|jroma=Taggingru|kroma=|vi=Taginguru}}
+{{pokelist/lang|946|納噬草|纳噬草|zh=&mdash;|アノクサ|Bramblin|Virovent|Weherba|그푸리|Брамблин|อาโนะคุสะ|येग्रास|jroma=Anokusa|kroma=|vi=Anokusa}}
+{{pokelist/lang|947|怖納噬草|怖纳噬草|zh=&mdash;|アノホラグサ|Brambleghast|Virevorreur|Horrerba|공푸리|Брамблгаст|อาโนะโฮรากุสะ|हॉरोग्रास|jroma=Anohoragusa|kroma=|vi=Anohoragusa}}
+{{pokelist/lang|948|原野水母||zh=&mdash;|ノノクラゲ|Toedscool|Terracool|Tentagra|들눈해|Тоедскул|โนโนะคุราเกะ|ज़मीन्टाकूल|jroma=Nonokurage|kroma=|vi=Nonokurage}}
+{{pokelist/lang|949|陸地水母|陆地水母|zh=&mdash;|リククラゲ|Toedscruel|Terracruel|Tenterra|육파리|Тоедскруэль|ริคุคุราเกะ|ज़मीन्टाक्रूअल|jroma=Rikukurage|kroma=|vi=Rikukurage}}
+{{pokelist/lang|950|毛崖蟹||zh=&mdash;|ガケガニ|Klawf|Craparoi|Klibbe|절벼게|Кловф|กาเคกานิ|क्रैक्लिफ़|jroma=Gakegani|kroma=|vi=Gakegani}}
+{{pokelist/lang|951|熱辣娃|热辣娃|zh=&mdash;|カプサイジ|Capsakid|Pimito|Chilingel|캡싸이|Капсакид|แคปไซจิ|कैपशिशु|jroma=Capsaiji|kroma=|vi=Kapusaiji}}
+{{pokelist/lang|952|狠辣椒||zh=&mdash;|スコヴィラン|Scovillain|Scovilain|Halupenjo|스코빌런|Сковиллейн|สโกวิลเลิน|चिलीफ़ंगा|jroma=Scovillain|kroma=|vi=Sukoviran}}
+{{pokelist/lang|953|蟲滾泥|虫滚泥|zh=&mdash;|シガロコ|Rellor|Léboulérou|Relluk|구르데|Реллор|ชิกาโรโค|लिरोलिरो|jroma=Shigaroko|kroma=|vi=Shigarogo}}
+{{pokelist/lang|954|蟲甲聖|虫甲圣|zh=&mdash;|ベラカス|Rabsca|Bérasca|Skarabaks|베라카스|Рабска|เบราคาสุ|लारैबगु|jroma=Beracas|kroma=|vi=Berakasu}}
+{{pokelist/lang|955|飄飄雛|飘飘雏|zh=&mdash;|ヒラヒナ|Flittle|Flotillon|Flattutu|하느라기|Флиттл|ฮิราฮินะ|फ़्रिलिचिक|jroma=Hirahina|kroma=|vi=Hirahina}}
+{{pokelist/lang|956|超能豔鴕|超能艳鸵|zh=&mdash;|クエスパトラ|Espathra|Cléopsytra|Psiopatra|클레스퍼트라|Эспатра|เควสพัตรา|टैलीपैथ्रा|jroma=Cuespatra|kroma=|vi=Kuesupatora}}
+{{pokelist/lang|957|小鍛匠|小锻匠|zh=&mdash;|カヌチャン|Tinkatink|Forgerette|Forgita|어리짱|Тинкатинк|คานุจัง|फ़ौलारीटा|jroma=Kanuchan|kroma=|vi=Kanuchan}}
+{{pokelist/lang|958|巧鍛匠|巧锻匠|zh=&mdash;|ナカヌチャン|Tinkatuff|Forgella|Tafforgita|벼리짱|Тинкатаф|นาคานุจัง|इस्पारीटा|jroma=Nakanuchan|kroma=|vi=Nakanuchan}}
+{{pokelist/lang|959|巨鍛匠|巨锻匠|zh=&mdash;|デカヌチャン|Tinkaton|Forgelina|Granforgita|두드리짱|Тинкатон|เดคานุจัง|टाइटेनीटा|jroma=Dekanuchan|kroma=|vi=Dekanuchan}}
+{{pokelist/lang|960|海地鼠||zh=&mdash;|ウミディグダ|Wiglett|Taupikeau|Schligda|바다그다|Виглетт|อุมิดิกดา|विग्लेट|jroma=Umidigda|kroma=|vi=Umidigda}}
+{{pokelist/lang|961|三海地鼠||zh=&mdash;|ウミトリオ|Wugtrio|Triopikeau|Schligdri|바닥트리오|Вагтрио|อุมิทริโอ|वॉट्रियो|jroma=Umitrio|kroma=|vi=Umitrio}}
+{{pokelist/lang|962|下石鳥|下石鸟|zh=&mdash;|オトシドリ|Bombirdier|Lestombaile|Adebom|떨구새|Бомбёрдир|โอโตชิโดริ|ड्रॉपारिंदा|jroma=Otoshidori|kroma=|vi=Otoshidori}}
+{{pokelist/lang|963|波普海豚||zh=&mdash;|ナミイルカ|Finizen|Dofin|Normifin|맨돌핀|Финизен|นามิอิรุกะ|वेवीफ़िन|jroma=Namiiruka|kroma=|vi=Namiruka}}
+{{pokelist/lang|964|海豚俠|海豚侠|zh=&mdash;|イルカマン|Palafin|Superdofin|Delfinator|돌핀맨|Палафин|อิรุกะแมน|डॉल्फ़िमान|jroma=Irukaman|kroma=|vi=Irukaman}}
+{{pokelist/lang|965|噗隆隆||zh=&mdash;|ブロロン|Varoom|Vrombi|Knattox|부르롱|Варум|โบรรอน|व्रूमू|jroma=Buroron|kroma=|vi=Buroron}}
+{{pokelist/lang|966|普隆隆姆||zh=&mdash;|ブロロローム|Revavroom|Vrombotor|Knattatox|부르르룸|Реваврум|โบรโรโรม|व्रूमरोर|jroma=Burororoom|kroma=|vi=Burororom}}
+{{pokelist/lang|967|摩托蜥||zh=&mdash;|モトトカゲ|Cyclizar|Motorizard|Mopex|모토마|Циклизард|โมโตโทคาเงะ|लिज़ाबाइक|jroma=Mototokage|kroma=|vi=Mototokage}}
+{{pokelist/lang|968|拖拖蚓||zh=&mdash;|ミミズズ|Orthworm|Ferdeter|Schlurm|꿈트렁|Ортформ|มิมิซึซึ|केचुक्रॉल|jroma=Mimizuzu|kroma=|vi=Mimizuzu}}
+{{pokelist/lang|969|晶光芽||zh=&mdash;|キラーメ|Glimmet|Germéclat|Lumispross|초롱순|Глиммет|คิราเมะ|चमकिलर|jroma=Kirame|kroma=|vi=Kirame}}
+{{pokelist/lang|970|晶光花||zh=&mdash;|キラフロル|Glimmora|Floréclat|Lumiflora|킬라플로르|Глиммора|คิราฟลอร์|ग्लोखिलार|jroma=Kiraflor|kroma=|vi=Kirafuroru}}
+{{pokelist/lang|971|墓仔狗||zh=&mdash;|ボチ|Greavard|Toutombe|Gruff|망망이|Глиммора|โบจิ|कब्रू|jroma=Bochi|kroma=|vi=Bochi}}
+{{pokelist/lang|972|墓揚犬|墓扬犬|zh=&mdash;|ハカドッグ|Houndstone|Tomberro|Friedwuff|묘두기|Хаундстоун|ฮากาด็อก|शमश्वान|jroma=Hakadog|kroma=|vi=Hakadog}}
+{{pokelist/lang|973|纏紅鶴|缠红鹤|zh=&mdash;|カラミンゴ|Flamigo|Flamenroule|Flaminkno|꼬이밍고|Фламиго|คลามิงโก้|फ़सामिंगो|jroma=Karamingo|kroma=|vi=Kalamingo}}
+{{pokelist/lang|974|走鯨|走鲸|zh=&mdash;|アルクジラ|Cetoddle|Piétacé|Flaniwal|터벅고래|Сетодл|อารุคุจิระ|वॉकीवेल|jroma=Arukujira|kroma=|vi=Arukujira}}
+{{pokelist/lang|975|浩大鯨|浩大鲸|zh=&mdash;|ハルクジラ|Cetitan|Balbalèze|Kolowal|우락고래|Цетитан|ฮัลค์จิระ|वेलार्जर|jroma=Hulkujira|kroma=|vi=Harukujira}}
+{{pokelist/lang|976|輕身鱈|轻身鳕|zh=&mdash;|ミガルーサ|Veluza|Délestin|Agiluza|가비루사|Велуза|มิกาลูซา|हेल्कामीन|jroma=Migalusa|kroma=|vi=Migarusa}}
+{{pokelist/lang|977|吃吼霸||zh=&mdash;|ヘイラッシャ|Dondozo|Oyacata|Heerashai|어써러셔|Дондозо|เฮรัชเชอร์|डॉनक्कम|jroma=Heyrusher|kroma=|vi=Heirassha}}
+{{pokelist/lang|978|米立龍|米立龙|zh=&mdash;|シャリタツ|Tatsugiri|Nigirigon|Nigiragi|싸리용|Татсугири|ชาริทัตสึ|ड्रैज़ूशी|jroma=Syaritatsu|kroma=|vi=Sharitatsu}}
+{{pokelist/lang|979|棄世猴|弃世猴|zh=&mdash;|コノヨザル|Annihilape|Courrousinge|Epitaff|저승갓숭|Аннихилап|โคโนะโยซารุ|परलौकेप|jroma=Konoyozaru|kroma=|vi=Konoyozaru}}
+{{pokelist/lang|980|土王||zh=&mdash;|ドオー|Clodsire|Terraiste|Suelord|토오|Клодсайр|โดะโอ|मडीलॉर्ड|jroma=Dooh|kroma=|vi=Dooh}}
+{{pokelist/lang|981|奇麒麟||zh=&mdash;|リキキリン|Farigiraf|Farigiraf|Farigiraf|키키링|Фаригираф|ริกิคิริน|फ़िराजिरा|jroma=Rikikirin|kroma=|vi=Rikikirin}}
+{{pokelist/lang|982|土龍節節|土龙节节|zh=&mdash;|ノココッチ|Dudunsparce|Deusolourdo|Dummimisel|노고고치|Даданспарс|โนโกก็อจจิ|विरीरेरेंग|jroma=Nokokocchi|kroma=|vi=Nokokocchi}}
+{{pokelist/lang|983|仆斬將軍|仆刀将军|zh=&mdash;|ドドゲザン|Kingambit|Scalpereur|Gladimperio|대도각참|Кингамбит|โดโดเกซัน|कतानाशाह|jroma=Dodogezan|kroma=|vi=Dodogezan}}
+{{pokelist/lang|984|雄偉牙|雄伟牙|zh=&mdash;|イダイナキバ|Great Tusk|es=Grandizanne|it=Colmilargo|Fort-Ivoire|Riesenzahn|위대한엄니|Великий Бивень|งายักษ์|महादंत|jroma=Idainakiba|kroma=|vi=Idainakiba}}
+{{pokelist/lang|985|吼叫尾||zh=&mdash;|サケブシッポ|Scream Tail|es=Codaurlante|it=Colagrito|Hurle-Queue|Brüllschweif|우렁찬꼬리|Кричащий Хвост|หางตะเบ็ง|चीखीदुम|jroma=Sakebushippo|kroma=|vi=Sakebushippo}}
+{{pokelist/lang|986|猛惡菇|猛恶菇|zh=&mdash;|アラブルタケ|Brute Bonnet|es=Fungofurioso|it=Furioseta|Fongus-Furie|Wutpilz|사나운버섯|Жестокая Шляпа|เห็ดคลุ้มคลั่ง|क्रोधीश्रूम|jroma=Araburutake|kroma=|vi=Araburutake}}
+{{pokelist/lang|987|振翼髮|振翼发|zh=&mdash;|ハバタクカミ|Flutter Mane|es=Crinealato|it=Melenaleteo|Flotte-Mèche|Flatterhaar|날개치는머리|Порхающая Грива|เกศากระพือ|लहराहेयर|jroma=Habatakukami|kroma=|vi=Habatakukami}}
+{{pokelist/lang|988|爬地翅||zh=&mdash;|チヲハウハネ|Slither Wing|es=Alirasenti|it=Reptalada|Rampe-Ailes|Kriechflügel|땅을기는날개|Скользкое Крыло|ปีกไล้พสุธา|रेंगापंख|jroma=Chiwohauhane|kroma=|vi=Chiohauhane}}
+{{pokelist/lang|989|沙鐵皮|沙铁皮|zh=&mdash;|スナノケガワ|Sandy Shocks|es=Peldisabbia|it=Pelarena|Pelage-Sablé|Sandfell|모래털가죽|Песчаный Шок|ขนทราย|रेतीफ़र|jroma=Sunanokegawa|kroma=|vi=Sunanokegawa}}
+{{pokelist/lang|990|鐵轍跡|铁辙迹|zh=&mdash;|テツノワダチ|Iron Treads|es=Solcoferreo|it=Ferrodada|Roue-de-Fer|Eisenrad|무쇠바퀴|Железные Гусеницы|รอยล้อเหล็ก|आइरनवील|jroma=Tetsunowadachi|kroma=|vi=Tetsunowadachi}}
+{{pokelist/lang|991|鐵包袱|铁包袱|zh=&mdash;|テツノツツミ|Iron Bundle|es=Saccoferreo|it=Ferrosaco|Hotte-de-Fer|Eisenbündel|무쇠보따리|Железная Сумка|ถุงเหล็ก|आइरनपोटली|jroma=Tetsunotsutsumi|kroma=|vi=Tetsunotsutsumi}}
+{{pokelist/lang|992|鐵臂膀|铁臂膀|zh=&mdash;|テツノカイナ|Iron Hands|es=Manoferrea|it=Ferropalmas|Paume-de-Fer|Eisenhand|무쇠손|Железные Руки|แขนเหล็ก|आइरनभुजा|jroma=Tetsunokaina|kroma=|vi=Tetsunokaina}}
+{{pokelist/lang|993|鐵脖頸|铁脖颈|zh=&mdash;|テツノコウベ|Iron Jugulis|es=Colloferreo|it=Ferrocuello|Têtes-de-Fer|Eisenhals|무쇠머리|Железная Шея|คอเหล็ก|आइरनहलक|jroma=Tetsunokoube|kroma=|vi=Tetsunokoube}}
+{{pokelist/lang|994|鐵毒蛾|铁毒蛾|zh=&mdash;|テツノドクガ|Iron Moth|es=Falenaferrea|it=Ferropolilla|Mite-de-Fer|Eisenfalter|무쇠독나방|Железная Моль|แมลงมอธเหล็ก|आइरनमॉथ|jroma=Tetsunodokuga|kroma=|vi=Tetsunodokuga}}
+{{pokelist/lang|995|鐵荊棘|铁荆棘|zh=&mdash;|テツノイバラ|Iron Thorns|es=Spineferree|it=Ferropúas|Épine-de-Fer|Eisendorn|무쇠가시|Железные Шипы|หนามเหล็ก|आइरनस्पाइक|jroma=Tetsunoibara|kroma=|vi=Tetsunoibara}}
+{{pokelist/lang|996|涼脊龍|凉脊龙|zh=&mdash;|セビエ|Frigibax|Frigodo|Frospino|드니차|Фриджибакс|เซบิเอะ|चिलबैक|jroma=Sebie|kroma=|vi=Sebie}}
+{{pokelist/lang|997|凍脊龍|冻脊龙|zh=&mdash;|セゴール|Arctibax|Cryodo|Cryospino|드니꽁|Арктибакс|เซโกล|हिमबैक|jroma=Segohru|kroma=|vi=Segoru}}
+{{pokelist/lang|998|戟脊龍|戟脊龙|zh=&mdash;|セグレイブ|Baxcalibur|Glaivodo|Espinodon|드닐레이브|Баксалибур|เซเกลฟ|बैकटार|jroma=Seglaive|kroma=|vi=Segureibu}}
+{{pokelist/lang|999|索財靈|索财灵|zh=&mdash;|コレクレー|Gimmighoul|Mordudor|Gierspenst|모으령|Гиммигул|คอลเลคเรย์|येबिलेरू|jroma=Collecurei|kroma=|vi=Korekuree}}
+{{pokelist/lang|1000|賽富豪|赛富豪|zh=&mdash;|サーフゴー|Gholdengo|Gromago|Monetigo|타부자고|Голденго|ซาร์ฟโก|अमीरगो|jroma=Surfugo|kroma=|vi=Safugo}}
+{{pokelist/lang|1001|古簡蝸|古简蜗|zh=&mdash;|チオンジェン|Wo-Chien|Chongjian|Chongjian|총지엔|Во-Чьен|ฉงเจี่ยน|वोचिएन|jroma=Chionjen|kroma=|vi=Chionjen}}
+{{pokelist/lang|1002|古劍豹|古剑豹|zh=&mdash;|パオジアン|Chien-Pao|Baojian|Baojian|파오젠|Чьен-Пао|เป้าเจี้ยน|चिएनपाओ|jroma=Paojian|kroma=Paozen|vi=Paojian}}
+{{pokelist/lang|1003|古鼎鹿||zh=&mdash;|ディンルー|Ting-Lu|Dinglu|Dinglu|딩루|Тинг-Лу|ติ่งลู่|डिंगलू|jroma=Dinlu|kroma=|vi=Dinru}}
+{{pokelist/lang|1004|古玉魚|古玉鱼|zh=&mdash;|イーユイ|Chi-Yu|Yuyu|Yuyu|위유이|Чи-Ю|อวี้อวี๋|चीयू|jroma=Yiyui|kroma=|vi=Iyui}}
+{{pokelist/lang|1005|轟鳴月|轰鸣月|zh=&mdash;|トドロクツキ|Roaring Moon|es=Lunaruggente|it=Bramaluna|Rugit-Lune|Donnersichel|고동치는달|Рычащая Луна|จันทร์คำรน|चाँदरोर|jroma=Todorokutsuki|kroma=|vi=Todorokutsuki}}
+{{pokelist/lang|1006|鐵武者|铁武者|zh=&mdash;|テツノブジン|Iron Valiant|es=Eroeferreo|it=Ferropaladín|Garde-de-Fer|Eisenkrieger|무쇠무인|Железная Доблесть|นักรบเหล็ก|आइरनयोद्धा|jroma=Tetsunobujin|kroma=|vi=Tetsunobujin}}
+{{pokelist/lang|1007|故勒頓|故勒顿|zh=&mdash;|コライドン|Koraidon|Koraidon|Koraidon|코라이돈|Корайдон|โคไรดอน|कोराईडॉन|jroma=Koraidon|kroma=|vi=Koraidon}}
+{{pokelist/lang|1008|密勒頓|密勒顿|zh=&mdash;|ミライドン|Miraidon|Miraidon|Miraidon|미라이돈|Мирайдон|มิไรดอน|मिराईडॉन|jroma=Miraidon|kroma=|vi=Miraidon}}
+{{pokelist/lang|1009|波盪水|波荡水|zh=&mdash;|ウネルミナモ|Walking Wake|es=Ondulagua|it=Acquecrespe|Serpente-Eau|Windewoge|굽이치는물결|Блуждающая Волна|คลื่นน้ำกระเพื่อม|वॉकिंगवेव|jroma=Uneruminamo|kroma=|vi=Uneruminamo}}
+{{pokelist/lang|1010|鐵斑葉|铁斑叶|zh=&mdash;|テツノイサハ|Iron Leaves|es=Ferroverdor|it=Fogliaferrea|Vert-de-Fer|Eisenblatt|무쇠잎새|Железные Листья|ใบด่างเหล็ก|आइरनलीफ़|jroma=Tetsunoisaha|kroma=|vi=Tetsunoisaha}}
+{{pokelist/lang|1011|裹蜜蟲|裹蜜虫|zh=&mdash;|カミッチュ|Dipplin|Pomdramour|Sirapfel|과미르|Диплин|คามิชชู|शीराकिरा|jroma=Kamicchu|kroma=|vi=Kamicchu}}
+{{pokelist/lang|1012|斯魔茶||zh=&mdash;|チャデス|Poltchageist|Poltchageist|Mortcha|차데스|Информация|ฉะเดธ||jroma=Chadeath|kroma=|vi=Chadesu}}
+{{pokelist/lang|1013|來悲粗茶|来悲粗茶|zh=&mdash;|ヤバソチャ|Sinistcha|Théffroyable|Fatalitcha|그우린차|Синистча|ยาบาโซฉะ||jroma=Yabasocha|kroma=|vi=Yabasocha}}
+{{pokelist/lang|1014|夠讚狗|够赞狗|zh=&mdash;|イイネイヌ|Okidogi|Félicanis|Boninu|조타구|Окидоги|อี้เนะอินุ||jroma=Iineinu|kroma=|vi=Iineinu}}
+{{pokelist/lang|1015|願增猿|愿增猿|zh=&mdash;|マシマシラ|Munkidori|Fortusimia|Benesaru|이야후|Мункидори|มาชิมาชิระ||jroma=Mashimashira|kroma=|vi=Mashimashira}}
+{{pokelist/lang|1016|吉雉雞|吉雉鸡|zh=&mdash;|キチキギス|Fezandipiti|Favianos|Beatori|기로치|Фезандипити|คิจิคิกิสึ||jroma=Kichikigisu|kroma=|vi=Kichikigisu}}
+{{pokelist/lang|1017|厄鬼椪|厄诡椪|zh=&mdash;|オーガポン|Ogerpon|Ogerpon|Ogerpon|오거폰|Огерпон|โอการ์ปอง||jroma=Ogerpon|kroma=|vi=Ogapon}}
+{{pokelist/lang|1018|鋁鋼橋龍|铝钢桥龙|zh=&mdash;|ブリジュラス|Archaludon|Pondralugon|Briduradon|브리두라스|Архалудон|บริดิวรัส||jroma=Briduras|kroma=|vi=Burijurasu}}
+{{pokelist/lang|1019|蜜集大蛇||zh=&mdash;|カミツオロチ|Hydrapple|Pomdorochi|Hydrapfel|과미드라|Гидрэпл|คามิสึโอโรจิ|शीरास्नेक्स|jroma=Kamitsuorochi|kroma=|vi=Kamitsuorochi}}
+{{pokelist/lang|1020|破空焰||zh=&mdash;|ウガツホムラ|Gouging Fire|es=Flamariete|it=Vampeaguzze|Feu-Perçant|Keilflamme|꿰뚫는화염|Выжигающий Огонь|เพลิงทะลวง||jroma=Ugatsuhomura|kroma=|vi=Ugatsuhomura}}
+{{pokelist/lang|1021|猛雷鼓||zh=&mdash;|タケルライコ|Raging Bolt|es=Electrofuria|it=Furiatonante|Ire-Foudre|Furienblitz|날뛰는우레|Яростный Болт|ฟ้าคะนองคลั่ง||jroma=Takeruraiko|kroma=|vi=Takeruraiko}}
+{{pokelist/lang|1022|鐵磐岩|铁磐岩|zh=&mdash;|テツノイワオ|Iron Boulder|es=Ferromole|it=Massoferreo|Roc-de-Fer|Eisenfels|무쇠암석|Железная Валун|ศิลาเหล็ก||jroma=Tetsunoiwao|kroma=|vi=Tetsunoiwao}}
+{{pokelist/lang|1023|鐵頭殼|铁头壳|zh=&mdash;|テツノカシラ|Iron Crown|es=Ferrotesta|it=Capoferreo|Chef-de-Fer|Eisenhaupt|무쇠감투|Железная Корона|หัวเหล็ก||jroma=Tetsunokashira|kroma=|vi=Tetsunokashira}}
+{{pokelist/lang|1024|太樂巴戈斯|太乐巴戈斯|zh=&mdash;|テラパゴス|Terapagos|Terapagos|Terapagos|테라파고스|Терапагос|เทราปากอส|टेरापागोस|jroma=Terapagos|kroma=|vi=Terapagos}}
+{{pokelist/lang|1025|桃歹郎||zh=&mdash;|モモワロウ|Pecharunt|Pêchaminus|Infamomo|복숭악동|Печарант|โมโมวาโร่||jroma=Momowarou|kroma=|vi=Momowarou}}
+|}
+{{-}}
+
+===全差异名称===
+{| class="bg-神奇宝贝百科 bd-神奇宝贝百科 eplist roundy"
+|-class="bgl-神奇宝贝百科"
+!class="roundytl-6" |编号
+!中文
+!日文
+!英文
+!西文
+!-{zh-hans:意;zh-hant:義}-文
+!法文
+!德文
+!巴葡
+!韓文
+!俄文
+!泰文
+!印地文
+!class="roundytr-6" |土耳其文
+|-
+| ||蛋||タマゴ||Egg||Huevo||Uovo||Œuf||Ei||Ovo||알||Яйца||ไข่||अंडा||Yumurta
+|-
+|0000||-{寶可夢<br>宝可梦}-||ポケモン||Pokémon||Pokémon||Pokémon||Pokémon||Pokémon||Pokémon||포켓몬||Покемон||โปเกมอน||पोकेमोन||Pokémon
+|-
+|0772||-{屬性：空<br>属性：空}-||タイプ：ヌル||Type: Null||Código Cero||Tipo Zero||Type:0||Typ:Null||Tipo Nulo||타입:널||Тип: Ноль||ไทป์: นูล<br>{{tt|↓|2023年2月3日宣布<ref name = 泰2303/>}}<br>ไทป์: นัล||टाइप : ज़ीरो||Tür: Sıfır
+|-
+|0984||-{雄偉牙<br>雄伟牙}-||イダイナキバ||Great Tusk||Grandizanne||Colmilargo||Fort-Ivoire||Riesenzahn||Presa Grande||위대한엄니||Великий Бивень||งายักษ์||महादंत||İri Diş
+|-
+|0985||吼叫尾||サケブシッポ||Scream Tail||Codaurlante||Colagrito||Hurle-Queue||Brüllschweif||Cauda Brado||우렁찬꼬리||Кричащий Хвост||หางตะเบ็ง||चीखीदुम||Kuyruklu Çığlık
+|-
+|0986||-{猛惡菇<br>猛恶菇}-||アラブルタケ||Brute Bonnet||Fungofurioso||Furioseta||Fongus-Furie||Wutpilz||Capuz Bruto||사나운버섯||Жестокая Шляпа||เห็ดคลุ้มคลั่ง||क्रोधीश्रूम||Kaba Şapka
+|-
+|0987||-{振翼髮<br>振翼发}-||ハバタクカミ||Flutter Mane||Crinealato||Melenaleteo||Flotte-Mèche||Flatterhaar||Juba Sopro||날개치는머리||Порхающая Грива||เกศากระพือ||लहराहेयर||Titrek Yele
+|-
+|0988||爬地翅||チヲハウハネ||Slither Wing||Alirasenti||Reptalada||Rampe-Ailes||Kriechflügel||Asa Rasteira||땅을기는날개||Скользкое Крыло||ปีกไล้พสุธา||रेंगापंख||Sürüngen Kanat
+|-
+|0989||-{沙鐵皮<br>沙铁皮}-||スナノケガワ||Sandy Shocks||Peldisabbia||Pelarena||Pelage-Sablé||Sandfell||Choque Areia||모래털가죽||Песчаный Шок||ขนทราย||रेतीफ़र||Kuru Şok
+|-
+|0990||-{鐵轍跡<br>铁辙迹}-||テツノワダチ||Iron Treads||Solcoferreo||Ferrodada||Roue-de-Fer||Eisenrad||Trilho Férreo||무쇠바퀴||Железные Гусеницы||รอยล้อเหล็ก||आइरनवील||Demir Palet
+|-
+|0991||-{鐵包袱<br>铁包袱}-||テツノツツミ||Iron Bundle||Saccoferreo||Ferrosaco||Hotte-de-Fer||Eisenbündel||Pacote Férreo||무쇠보따리|||Железная Сумка||ถุงเหล็ก||आइरनपोटली||Demir Kuyruk
+|-
+|0992||-{鐵臂膀<br>铁臂膀}-||テツノカイナ||Iron Hands||Manoferrea||Ferropalmas||Paume-de-Fer||Eisenhand||Mãos Férreas||무쇠손||Железные Руки||แขนเหล็ก||आइरनभुजा||Demir Avuç
+|-
+|0993||-{鐵脖頸<br>铁脖颈}-||テツノコウベ||Iron Jugulis||Colloferreo||Ferrocuello||Têtes-de-Fer||Eisenhals||Jugulares Férreas||무쇠머리||Железная Шея||คอเหล็ก||आइरनहलक||Demir Gerdan
+|-
+|0994||-{鐵毒蛾<br>铁毒蛾}-||テツノドクガ||Iron Moth||Falenaferrea||Ferropolilla||Mite-de-Fer||Eisenfalter||Mariposa Férrea||무쇠독나방||Железная Моль||แมลงมอธเหล็ก||आइरनमॉथ||Demir Güve
+|-
+|0995||-{鐵荊棘<br>铁荆棘}-||テツノイバラ||Iron Thorns||Spineferree||Ferropúas||Épine-de-Fer||Eisendorn||Espinhos Férreos||무쇠가시||Железные Шипы||หนามเหล็ก||आइरनस्पाइक||Demir Zırh
+|-
+|1005||-{轟鳴月<br>轰鸣月}-||トドロクツキ||Roaring Moon||Lunaruggente||Bramaluna||Rugit-Lune||Donnersichel||Lua Estrondo||고동치는달||Рычащая Луна||จันทร์คำรน||चाँदरोर||Kükreyen Hilal
+|-
+|1006||-{鐵武者<br>铁武者}-||テツノブジン||Iron Valiant||Eroeferreo||Ferropaladín||Garde-de-Fer||Eisenkrieger||Valentia Férrea||무쇠무인||Железная Доблесть||นักรบเหล็ก||आइरनयोद्धा||Demir Savaşçı
+|-
+|1009||-{波盪水<br>波荡水}-||ウネルミナモ||Walking Wake||Ondulagua||Acquecrespe||Serpente-Eau||Windewoge||Onda Ando||굽이치는물결||Блуждающая Волна||คลื่นน้ำกระเพื่อม||वॉकिंगवेव||
+|-
+|1010||-{鐡斑葉<br>铁斑叶}-||テツノイサハ||Iron Leaves||Ferroverdor|||Fogliaferrea||Vert-de-Fer||Eisenblatt||Folhas Férreas||무쇠잎새||Железные Листья||ใบด่างเหล็ก||आइरनलीफ़||
+|-
+|1020||破空焰||ウガツホムラ||Gouging Fire||Flamariete||Vampeaguzze||Feu-Perçant||Keilflamme||Fogo Corrosão||꿰뚫는화염|| ||เพลิงทะลวง|| ||
+|-
+|1021||猛雷鼓||タケルライコ||Raging Bolt||Electrofuria||Furiatonante||Ire-Foudre||Furienblitz||Raio Fúria||날뛰는우레|| ||ฟ้าคะนองคลั่ง|| ||
+|-
+|1022||-{鐵磐岩<br>铁磐岩}-||テツノイワオ||Iron Boulder||Ferromole||Massoferreo||Roc-de-Fer||Eisenfels||Rocha Férrea||무쇠암석|| ||ศิลาเหล็ก|| ||
+|-
+|1023||-{鐵頭殼<br>铁头壳}-||テツノカシラ||Iron Crown||Ferrotesta||Capoferreo||Chef-de-Fer||Eisenhaupt||Chifres Férreos||무쇠감투|| ||หัวเหล็ก|| ||
+|}
+
+== 参考资料 ==
+{{reflist}}
+
+{{宝可梦列表}}
+
+[[Category:译名列表]]
+
+[[ja:ポケモンの外国語名一覧]]
